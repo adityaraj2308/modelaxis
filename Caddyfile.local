@@ -1,0 +1,24 @@
+{
+  auto_https disable_redirects
+}
+https://localhost {
+  tls internal
+  header {
+    X-Content-Type-Options nosniff
+    Referrer-Policy no-referrer
+    -Server
+  }
+  @restricted path /metrics /backend/metrics /backend/health/* /backend/docs* /backend/openapi.json /backend/redoc*
+  handle @restricted {
+    respond 404
+  }
+  handle /v1/* {
+    reverse_proxy api:8000
+  }
+  handle_path /backend/* {
+    reverse_proxy api:8000
+  }
+  handle {
+    reverse_proxy web:3000
+  }
+}

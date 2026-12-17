@@ -1,0 +1,40 @@
+For the help centre choose access or payments. Reply with one label. The user forgot their password.|access
+Classify the transaction as credit or debit. Output one label. A monthly subscription took money out of my account.|debit
+Respond with one word: frontend or backend. The CSS rule hides the page title.|frontend
+Tag the alert as resolved or open. Only one word. The fault persists after restarting.|open
+Select inbound or outbound for a warehouse dispatch to a store. Label only.|outbound
+Give one category: mandatory or optional. Attendees may bring a guest if they wish.|optional
+Choose static or dynamic. One word. The price changes every minute.|dynamic
+Classify this article under economy or culture: The central bank increased interest rates. Output the label alone.|economy
+Label the utterance as apology or invitation: Please join us for brunch on Sunday. Answer only the category.|invitation
+Select increase or decrease. Only one label. Ticket volume fell to a new low.|decrease
+Use one label: renewable or fossil. Wind energy.|renewable
+Pick internal or external. Return only the label. This memo is intended solely for our staff.|internal
+Classify as fact or opinion. One word. This is the most beautiful city on earth.|opinion
+Choose urban or rural for a remote farming village. Only one label.|rural
+Return only synchronous or asynchronous. The caller blocks until the method returns.|synchronous
+Which label fits a package marked fragile: careful or ordinary? One word.|careful
+Tag as before or after. Only one label. The patch went live the day following the outage.|after
+Decide public or confidential. One word. A press announcement already published in newspapers.|public
+Classify as export or import. Give one label. Local company ships goods overseas.|export
+Answer only literal or figurative. The deadline is breathing down my neck.|figurative
+In Python what built-in returns both position and value when iterating a list? Give only the function name.|enumerate;enumerate()
+Write just the HTTP method conventionally used to fetch a resource without modifying it.|get
+Supply the SQL keyword that removes duplicate rows in a SELECT result. Keyword alone.|distinct
+A cyclic dependency prevents a topological ordering. Name the graph property that a directed graph needs for such an ordering, one adjective.|acyclic
+Give only the number of distinct permutations of the letters in BOOK.|12
+A fair six-sided die is rolled. Return the probability of a prime as a reduced fraction only.|1/2
+Return only the decimal value represented by binary 11001.|25
+A car travels the same distance north and then south. Return its displacement magnitude in km as just a number.|0
+Translate the Italian word grazie into English, nothing else.|thank you;thanks
+What is the German noun for a book? No article. Return just the noun.|buch
+Replace the word rapid with a common four-letter synonym beginning with f. Only that word.|fast
+Give only the plural of the English noun thesis.|theses
+Extract just the build identifier from "host=ams2 build=v8.17.4 retry=3".|v8.17.4
+Sort the words pear, apricot, fig alphabetically. Return them separated by single spaces only.|apricot fig pear
+In the note "Zia owns security, Ned owns docs, Sam owns ops", who should review a revised handbook? Return only the name.|ned
+The museum closes on Tuesdays. Today is Monday. Is it closed tomorrow? Reply yes or no only.|yes
+My project codename is Harbor. Remember it.~Understood.~Which codename did I mention? Only the name.|harbor
+The meeting is in Lisbon.~OK.~Change it to Porto. Give the latest city only.|porto
+Use the first letter of every word I send next.~Ready.~North Atlantic Treaty Organization. Return the acronym alone.|nato
+I have a red mug and a blue plate.~Got it.~I gave away the mug. Which color is the object left with me? One word.|blue

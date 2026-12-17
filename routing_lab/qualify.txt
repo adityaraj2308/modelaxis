@@ -1,0 +1,30 @@
+Classify sentiment as positive or negative. Only the label. Our order came broken again.|negative
+Label as spam or legitimate. Just one word. Win cash now by wiring a processing fee!|spam
+Choose only billing or technical for this ticket: My invoice is missing VAT.|billing
+Return only urgent or routine: All customer data stores are offline.|urgent
+Classify as question or statement: Will you send me the materials?|question
+Pick one label, indoor or outdoor: canoeing on a lake.|outdoor
+Label emotion as joy or sadness: I am thrilled we found my lost dog.|joy
+Is this a request or complaint? Answer only with the category. Please send the receipt.|request
+Categorize as food or transport. Return one word. Weekend bus pass.|transport
+Choose one of bug or feature: Please add an export button.|feature
+Classify the tone as formal or casual: Hey dude, wanna hang out?|casual
+Reply with only yes or no. Does this contain personal contact information? Call me at 555-0100.|yes
+Return one label: support or sales. The screen freezes on login.|support
+Label as fiction or fact: Water freezes at zero degrees Celsius at normal pressure.|fact
+Select refund or delivery. Give only the label. My package hasn't arrived.|delivery
+Classify as approval or rejection: We cannot accept this application.|rejection
+Tag this as animal or plant: hawk.|animal
+Classify weather as wet or dry. Only the label. It poured all afternoon.|wet
+Choose exactly one category: hardware or software. The compiler crashes.|software
+Classify as active or passive: The engineer tested the cable.|active
+Label as fruit or vegetable in culinary terms: carrot.|vegetable
+Choose one word, agree or disagree: I support the proposal completely.|agree
+Return one label, science or sports: Our team won the cricket match.|sports
+Classify as greeting or farewell: See you tomorrow.|farewell
+Select travel or health. Output just the label. Renew my boarding pass.|travel
+Label this as praise or criticism: Your presentation was excellent.|praise
+Choose supply or demand. Only the label. Buyers want more computers.|demand
+Classify as freshwater or marine: a mountain stream.|freshwater
+Is the text optimistic or pessimistic? Return only the label. We are doomed to fail.|pessimistic
+Classify intent as cancel or schedule: Remove tomorrow's appointment.|cancel

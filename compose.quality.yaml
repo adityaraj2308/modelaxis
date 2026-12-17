@@ -1,0 +1,9 @@
+# Apply only after independent approval. The default does not mount research files.
+services:
+  api:
+    volumes:
+      - ../approved:/run/modelaxis-policies:ro
+    environment:
+      QUALITY_VERSION: ${QUALITY_VERSION:?Pin an approved policy}
+      QUALITY_KEY: ${QUALITY_KEY:?Set a dedicated signing secret}
+

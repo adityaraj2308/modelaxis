@@ -1,0 +1,60 @@
+For a parcel delivered with a cracked screen choose damage or delay. Only the category.|damage
+One word, battery or network: My phone dies in minutes even while offline.|battery
+Classify the complaint as noise or odor. There's a smell of rotten eggs in the corridor.|odor
+The door reader rejects every badge. Choose physical or digital for the kind of access to the building. One word.|physical
+Label intent as upgrade or downgrade: We need the premium plan to support more seats.|upgrade
+Label a delayed flight announcement as aviation or rail. One word.|aviation
+This appointment is moving from noon to 10 am the same day. Choose earlier or later.|earlier
+Classify the print job as monochrome or color. It needs red and blue ink.|color
+Return only backlog or done. All checklist items are completed and signed off.|done
+One word: text or image. A scanned photograph stored as a JPEG.|image
+Classify this note as private or shared. Everyone on the team may read it.|shared
+Pick read or write for a database operation that inserts a record. Only the verb.|write
+Which environment should receive a prototype with dummy users? Choose staging or production.|staging
+Select urgent or normal. Only one word. Smoke is coming out of a server rack.|urgent
+Classify an API key as secret or publishable. The key authorizes full account access.|secret
+One word. A data analyst needs a total of all line items. Choose sum or average.|sum
+For an outage isolated to one customer, label the scope global or partial.|partial
+A factory assembles bicycles from parts. Choose manufacturing or retail for that activity.|manufacturing
+Label this message as reminder or thanks. Don't forget the report due at noon.|reminder
+Select permanent or temporary. A trial account will expire in seven days.|temporary
+Return only legal or marketing for the responsible team. Review a contract for liability clauses.|legal
+Classify a brand new issue with no earlier report as duplicate or original.|original
+A lender asks the applicant for proof of income. Choose finance or education.|finance
+Label the style as prose or poetry. A sonnet about winter.|poetry
+Select positive or negative for the sign of the temperature: ten degrees below zero.|negative
+Tag the animal as mammal or reptile. A crocodile is basking on the bank.|reptile
+Only the label: question or command. Close the browser window now.|command
+Choose theory or observation: The thermometer on my desk currently reads 21 degrees.|observation
+Classify as online or offline: The client has disconnected from the internet.|offline
+Pick passenger or freight. A train carries only coal from a mine.|freight
+Return just the name of the Python built-in that returns the length of a list.|len;len()
+Give only the command to print the current working directory in a POSIX shell.|pwd
+What does the S in HTTPS stand for? A single English word.|secure
+In Git which command creates a new empty repository? Give just the two-word command.|git init
+A database transaction either finishes completely or has no effect. Name that ACID property only.|atomicity
+Which data structure implements first in first out? Use only its English name.|queue;a queue
+Which network protocol resolves domain names to IP addresses? Just the abbreviation.|dns
+Give only the standard HTTP status number for Not Found.|404
+A server's response time fell from 200 to 150 milliseconds. Give the percentage reduction with the percent sign only.|25%
+If x plus seven equals twelve, return x in digits only.|5
+What is the median of 9, 3 and 6? Return only the digit.|6
+A square has area 81 square meters. Return the side length in meters, number only.|9
+Translate 'good morning' into Spanish. Return only the translation.|buenos días;buenos dias
+Give only the French word for the color blue in masculine singular.|bleu
+Translate the Portuguese word obrigado to English. Return only the translation.|thank you;thanks
+What is the opposite of scarce beginning with a? Only the adjective.|abundant
+Name the capital of Kenya in one word.|nairobi
+Which planet is commonly called the Red Planet? Return its name alone.|mars
+From the text "owner Mia, reviewer Omar, observer Lia", return the reviewer's name only.|omar
+Extract just the hostname from https://docs.example.org/help?id=9|docs.example.org
+Change the title 'release notes' to uppercase, no quotes.|RELEASE NOTES
+Rewrite the verb 'go' in simple past tense. Output one word.|went
+Remove all spaces in 'a b c d'. Reply only with the resulting string.|abcd
+Name only the latest month in this list: March, January, August.|august
+Our primary region is Dublin and the backup is Oslo.~Understood.~Return only the backup region.|oslo
+I'm choosing between tea and coffee.~Which do you prefer?~Tea, please. Reply only with the beverage I selected.|tea
+Remember this ticket number: 713.~Noted.~Which number did I give you? Digits only.|713
+The first draft is in English.~Understood.~The final version must be in Japanese. What language is the first draft? One word.|english
+I am called Noor and my manager is Kim.~Hello Noor.~Who manages me? Just the name.|kim
+We agreed to ship on Friday.~Confirmed.~Move shipment one day later. Return the weekday only.|saturday

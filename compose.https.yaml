@@ -1,0 +1,68 @@
+x-runtime: &runtime
+  DATABASE_URL: postgresql+psycopg://mx_runtime:${RUNTIME_PASSWORD:?Generate a dedicated runtime password}@database:5432/modelaxis
+  POSTGRES_PASSWORD: ""
+  GRAFANA_PASSWORD: ""
+services:
+  migrate:
+    command: [sh, -ec, "alembic upgrade head && python -m app.runtime_role"]
+  database:
+    restart: unless-stopped
+  redis:
+    restart: unless-stopped
+  api:
+    environment: *runtime
+    command: [uvicorn, app.main:app, --host, 0.0.0.0, --port, "8000", --workers, "2"]
+    ports: !reset []
+    restart: unless-stopped
+  web:
+    ports: !reset []
+    restart: unless-stopped
+  worker:
+    environment: *runtime
+    restart: unless-stopped
+    healthcheck:
+      test: [CMD-SHELL, 'celery -A app.workers:celery inspect ping -d celery@$$HOSTNAME --timeout 5 | grep -q pong']
+      interval: 45s
+      timeout: 15s
+      retries: 4
+  scheduler:
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+    environment: *runtime
+    restart: unless-stopped
+  ollama:
+    mem_limit: 5g
+    cpus: 12
+    restart: unless-stopped
+    environment:
+      OLLAMA_NUM_PARALLEL: '1'
+      OLLAMA_CONTEXT_LENGTH: '2048'
+      OLLAMA_MAX_LOADED_MODELS: '2'
+    healthcheck:
+      test: [CMD, ollama, list]
+      interval: 30s
+      timeout: 6s
+      retries: 4
+  grafana:
+    restart: unless-stopped
+    ports: !override ['127.0.0.1:20502:3000']
+  prometheus:
+    restart: unless-stopped
+    ports: !override ['127.0.0.1:20590:9090']
+  edge:
+    healthcheck:
+      test: [CMD, caddy, validate, --config, /etc/caddy/Caddyfile]
+      interval: 45s
+      timeout: 10s
+      retries: 4
+    image: caddy:2-alpine
+    profiles: [edge]
+    restart: unless-stopped
+    ports: ['127.0.0.1:20443:443']
+    volumes:
+      - ./Caddyfile.local:/etc/caddy/Caddyfile:ro
+      - local_ca:/data
+    depends_on:
+      web: {condition: service_healthy}
+volumes:
+  local_ca:

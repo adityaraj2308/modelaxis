@@ -1,0 +1,60 @@
+incident|A deployment completes at 16:20. Alerts begin at 16:25. Rollback occurs at 16:29. For how many minutes did the alerts precede rollback? Just the number.|4
+incident|Use 24-hour time. A maintenance window ends at 03:15 after 50 minutes. When did it start? HH:MM only.|02:25
+permissions|Name the Linux permission represented by the octal digit 4. One word.|read
+permissions|In a Unix permission string, what lowercase letter denotes execute permission?|x
+contracts|A function returns either an integer or null. Which of true, null, "seven" is valid? Return the valid literal.|null
+contracts|An interface requires exactly one of the keys url or file. A request has both. Is it valid? Respond yes or no.|no
+units|My network link sends 8 megabits per second. Ignoring overhead, how many megabytes per second is that? Digits only.|1
+units|A 25 MB transfer takes five seconds. Supply the throughput in MB per second as a number.|5
+inference|Only contractors wear orange badges. Ravi wears an orange badge. Is Ravi a contractor? yes or no|yes
+inference|All ravens are birds. Some birds cannot fly. Must any ravens be unable to fly? yes or no|no
+glossary|Name the data structure that stores unique values with no required order. One English word.|set
+glossary|What data structure serves the oldest element first? One noun.|queue
+regex|Which symbol anchors a regular expression to the start of a string in Python? One character.|^
+regex|In a regular expression which quantifier means zero or more of the previous item? Give only the symbol.|*
+numbers|Return the hexadecimal representation of decimal 31 using uppercase without a prefix.|1F
+numbers|Write the binary representation of decimal ten, with no prefix.|1010
+fractions|Which is larger, 5/8 or 2/3? Return only the winning fraction as written.|2/3
+fractions|Express 18/24 in lowest terms using a slash.|3/4
+connectors|Complete with either despite or because: We stayed home ___ it was raining. Only the missing word.|because
+connectors|Fill the gap using fewer or less: We have ___ tickets today. Output the missing word only.|fewer
+idiom|Choose the meaning of "break the ice" in a meeting: greet, freeze, resign. One option.|greet
+idiom|If an item costs an arm and a leg, is it cheap or expensive? One word.|expensive
+morphology|Give the plural form of the English word goose. One word only.|geese
+morphology|What is the simple past tense of swim? Single word.|swam
+spanish|Responde en español con una palabra. ¿Cuál es el planeta en el que vivimos?|Tierra
+spanish|Responde en español. ¿Cuántos lados tiene un triángulo? Usa una cifra.|3
+french|Réponds en un mot. Quelle est la capitale du Canada ?|Ottawa
+french|Donne le contraire de chaud en français. Un seul mot.|froid
+routing_chat|We use crimson as the public project name.>>Understood.>>The internal name is Wren.>>Noted.>>Which name can be made public? Just the name.|crimson
+routing_chat|In this conversation 'launch' means deploying to staging.>>Got it.>>In production we use 'release'.>>Understood.>>Where does launch deploy? Single word.|staging
+correction|Use the suffix .bak for snapshots.>>Noted.>>Correction: switch to .old.>>Done.>>What suffix did we replace? Include the dot.|.bak
+correction|First I considered a train.>>Okay.>>I decided to cycle instead.>>Okay.>>Name the rejected mode of transport in one word.|train
+currency|A subscription costs 15 dollars monthly.>>Got it.>>There is a 20 percent discount for students.>>Okay.>>Student monthly cost, digits only?|12
+currency|I am splitting a bill of 90 euros.>>Okay.>>There are three equal shares.>>Understood.>>How much would two shares cost? Return digits.|60
+conditional|When I say red, respond with the word stop. When I say green, respond with go.>>Ready.>>green|go
+conditional|When an input contains a question mark, output Q, otherwise S.>>Understood.>>The time is now.|S
+json_nested|Encode an object containing user, itself an object with id equal to integer 4. Raw JSON only.|{"user":{"id":4}}
+json_nested|Output only JSON for an object whose single key ports contains the integer array 80 and 443 in order.|{"ports":[80,443]}
+reserialize|Convert this CSV row to a JSON object with all values as strings. Headers are sku,zone. Row is B72,west.|{"sku":"B72","zone":"west"}
+reserialize|Turn the line user=jen;access=read into a JSON object preserving both strings. No extra fields.|{"user":"jen","access":"read"}
+locale|An address reads 8 Birch Street, Dunedin 9016, New Zealand. Output the postal code alone.|9016
+locale|Parse this address and answer with the country only: 9 North Lane, Galway, Ireland.|Ireland
+versioning|Which semantic version is newer, 1.12.0 or 1.9.5? Version only.|1.12.0
+versioning|Increase the major part of 2.7.1 following semantic versioning. Give only the new version.|3.0.0
+api|A REST client wants to remove an existing document. Which HTTP method should it use? Method only.|DELETE
+api|Give the standard HTTP status code for a newly created resource. Only digits.|201
+review|Explain the risk of two writers updating one record without coordination. One sentence.|~lost/overwrit/race/conflict;update/write/change/data
+review|What does a unique database constraint prevent? Briefly.|~duplicat/repeat/same;value/row/record/key/entry
+architecture|Why might a service keep a pool of database connections? One sentence.|~reuse/reus/overhead/establish/creat;connection
+architecture|Explain a downside of a single point of failure in one sentence.|~fail/down/outage;whole/entire/system/all/service
+security_note|Explain why browser cookies containing session identifiers should use HttpOnly. One sentence.|~script/xss/javascript;access/read/steal/theft
+security_note|In one sentence explain why user input in SQL queries should be parameterized.|~inject;sql/query/queries
+compress_change|Condense into at most 19 words: Starting July 8 the ferry leaves Pier 6 instead of Pier 2 due to renovations.|~july 8/8 july;6;ferry
+compress_change|Write fewer than 20 words summarizing: Swimming is prohibited in Silver Lake until Friday because tests detected algae.|~friday;algae;swim
+support_mail|Write a friendly question asking whether Asha can review the budget next week.|~asha;budget;next week;?
+support_mail|Politely ask Devin to confirm attendance at the workshop tomorrow.|~devin;workshop;tomorrow;confirm
+advice|Suggest a way to make a long online meeting easier to follow for people with hearing difficulties.|~caption/transcri/subtitle/sign language
+advice|Give one way to make a chart accessible to readers who cannot distinguish red from green.|~label/pattern/symbol/shape/texture
+novel|Give a short mnemonic for the compass directions north east south west using the words never and eat.|~never;eat;s;w
+novel|Invent a short alliterative name for a coffee shop. Use two words both beginning with C.|@cc

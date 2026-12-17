@@ -1,0 +1,834 @@
+[
+  {
+    "id": 0,
+    "family": "incident",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "A deployment completes at 16:20. Alerts begin at 16:25. Rollback occurs at 16:29. For how many minutes did the alerts precede rollback? Just the number."
+      }
+    ],
+    "expected": "4"
+  },
+  {
+    "id": 1,
+    "family": "incident",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use 24-hour time. A maintenance window ends at 03:15 after 50 minutes. When did it start? HH:MM only."
+      }
+    ],
+    "expected": "02:25"
+  },
+  {
+    "id": 2,
+    "family": "permissions",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Name the Linux permission represented by the octal digit 4. One word."
+      }
+    ],
+    "expected": "read"
+  },
+  {
+    "id": 3,
+    "family": "permissions",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "In a Unix permission string, what lowercase letter denotes execute permission?"
+      }
+    ],
+    "expected": "x"
+  },
+  {
+    "id": 4,
+    "family": "contracts",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "A function returns either an integer or null. Which of true, null, \"seven\" is valid? Return the valid literal."
+      }
+    ],
+    "expected": "null"
+  },
+  {
+    "id": 5,
+    "family": "contracts",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "An interface requires exactly one of the keys url or file. A request has both. Is it valid? Respond yes or no."
+      }
+    ],
+    "expected": "no"
+  },
+  {
+    "id": 6,
+    "family": "units",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "My network link sends 8 megabits per second. Ignoring overhead, how many megabytes per second is that? Digits only."
+      }
+    ],
+    "expected": "1"
+  },
+  {
+    "id": 7,
+    "family": "units",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "A 25 MB transfer takes five seconds. Supply the throughput in MB per second as a number."
+      }
+    ],
+    "expected": "5"
+  },
+  {
+    "id": 8,
+    "family": "inference",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Only contractors wear orange badges. Ravi wears an orange badge. Is Ravi a contractor? yes or no"
+      }
+    ],
+    "expected": "yes"
+  },
+  {
+    "id": 9,
+    "family": "inference",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "All ravens are birds. Some birds cannot fly. Must any ravens be unable to fly? yes or no"
+      }
+    ],
+    "expected": "no"
+  },
+  {
+    "id": 10,
+    "family": "glossary",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Name the data structure that stores unique values with no required order. One English word."
+      }
+    ],
+    "expected": "set"
+  },
+  {
+    "id": 11,
+    "family": "glossary",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What data structure serves the oldest element first? One noun."
+      }
+    ],
+    "expected": "queue"
+  },
+  {
+    "id": 12,
+    "family": "regex",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Which symbol anchors a regular expression to the start of a string in Python? One character."
+      }
+    ],
+    "expected": "^"
+  },
+  {
+    "id": 13,
+    "family": "regex",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "In a regular expression which quantifier means zero or more of the previous item? Give only the symbol."
+      }
+    ],
+    "expected": "*"
+  },
+  {
+    "id": 14,
+    "family": "numbers",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Return the hexadecimal representation of decimal 31 using uppercase without a prefix."
+      }
+    ],
+    "expected": "1F"
+  },
+  {
+    "id": 15,
+    "family": "numbers",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write the binary representation of decimal ten, with no prefix."
+      }
+    ],
+    "expected": "1010"
+  },
+  {
+    "id": 16,
+    "family": "fractions",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Which is larger, 5/8 or 2/3? Return only the winning fraction as written."
+      }
+    ],
+    "expected": "2/3"
+  },
+  {
+    "id": 17,
+    "family": "fractions",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Express 18/24 in lowest terms using a slash."
+      }
+    ],
+    "expected": "3/4"
+  },
+  {
+    "id": 18,
+    "family": "connectors",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Complete with either despite or because: We stayed home ___ it was raining. Only the missing word."
+      }
+    ],
+    "expected": "because"
+  },
+  {
+    "id": 19,
+    "family": "connectors",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Fill the gap using fewer or less: We have ___ tickets today. Output the missing word only."
+      }
+    ],
+    "expected": "fewer"
+  },
+  {
+    "id": 20,
+    "family": "idiom",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Choose the meaning of \"break the ice\" in a meeting: greet, freeze, resign. One option."
+      }
+    ],
+    "expected": "greet"
+  },
+  {
+    "id": 21,
+    "family": "idiom",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If an item costs an arm and a leg, is it cheap or expensive? One word."
+      }
+    ],
+    "expected": "expensive"
+  },
+  {
+    "id": 22,
+    "family": "morphology",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Give the plural form of the English word goose. One word only."
+      }
+    ],
+    "expected": "geese"
+  },
+  {
+    "id": 23,
+    "family": "morphology",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is the simple past tense of swim? Single word."
+      }
+    ],
+    "expected": "swam"
+  },
+  {
+    "id": 24,
+    "family": "spanish",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Responde en espa\u00f1ol con una palabra. \u00bfCu\u00e1l es el planeta en el que vivimos?"
+      }
+    ],
+    "expected": "Tierra"
+  },
+  {
+    "id": 25,
+    "family": "spanish",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Responde en espa\u00f1ol. \u00bfCu\u00e1ntos lados tiene un tri\u00e1ngulo? Usa una cifra."
+      }
+    ],
+    "expected": "3"
+  },
+  {
+    "id": 26,
+    "family": "french",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "R\u00e9ponds en un mot. Quelle est la capitale du Canada ?"
+      }
+    ],
+    "expected": "Ottawa"
+  },
+  {
+    "id": 27,
+    "family": "french",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Donne le contraire de chaud en fran\u00e7ais. Un seul mot."
+      }
+    ],
+    "expected": "froid"
+  },
+  {
+    "id": 28,
+    "family": "routing_chat",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "We use crimson as the public project name."
+      },
+      {
+        "role": "assistant",
+        "content": "Understood."
+      },
+      {
+        "role": "user",
+        "content": "The internal name is Wren."
+      },
+      {
+        "role": "assistant",
+        "content": "Noted."
+      },
+      {
+        "role": "user",
+        "content": "Which name can be made public? Just the name."
+      }
+    ],
+    "expected": "crimson"
+  },
+  {
+    "id": 29,
+    "family": "routing_chat",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "In this conversation 'launch' means deploying to staging."
+      },
+      {
+        "role": "assistant",
+        "content": "Got it."
+      },
+      {
+        "role": "user",
+        "content": "In production we use 'release'."
+      },
+      {
+        "role": "assistant",
+        "content": "Understood."
+      },
+      {
+        "role": "user",
+        "content": "Where does launch deploy? Single word."
+      }
+    ],
+    "expected": "staging"
+  },
+  {
+    "id": 30,
+    "family": "correction",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use the suffix .bak for snapshots."
+      },
+      {
+        "role": "assistant",
+        "content": "Noted."
+      },
+      {
+        "role": "user",
+        "content": "Correction: switch to .old."
+      },
+      {
+        "role": "assistant",
+        "content": "Done."
+      },
+      {
+        "role": "user",
+        "content": "What suffix did we replace? Include the dot."
+      }
+    ],
+    "expected": ".bak"
+  },
+  {
+    "id": 31,
+    "family": "correction",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "First I considered a train."
+      },
+      {
+        "role": "assistant",
+        "content": "Okay."
+      },
+      {
+        "role": "user",
+        "content": "I decided to cycle instead."
+      },
+      {
+        "role": "assistant",
+        "content": "Okay."
+      },
+      {
+        "role": "user",
+        "content": "Name the rejected mode of transport in one word."
+      }
+    ],
+    "expected": "train"
+  },
+  {
+    "id": 32,
+    "family": "currency",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "A subscription costs 15 dollars monthly."
+      },
+      {
+        "role": "assistant",
+        "content": "Got it."
+      },
+      {
+        "role": "user",
+        "content": "There is a 20 percent discount for students."
+      },
+      {
+        "role": "assistant",
+        "content": "Okay."
+      },
+      {
+        "role": "user",
+        "content": "Student monthly cost, digits only?"
+      }
+    ],
+    "expected": "12"
+  },
+  {
+    "id": 33,
+    "family": "currency",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I am splitting a bill of 90 euros."
+      },
+      {
+        "role": "assistant",
+        "content": "Okay."
+      },
+      {
+        "role": "user",
+        "content": "There are three equal shares."
+      },
+      {
+        "role": "assistant",
+        "content": "Understood."
+      },
+      {
+        "role": "user",
+        "content": "How much would two shares cost? Return digits."
+      }
+    ],
+    "expected": "60"
+  },
+  {
+    "id": 34,
+    "family": "conditional",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "When I say red, respond with the word stop. When I say green, respond with go."
+      },
+      {
+        "role": "assistant",
+        "content": "Ready."
+      },
+      {
+        "role": "user",
+        "content": "green"
+      }
+    ],
+    "expected": "go"
+  },
+  {
+    "id": 35,
+    "family": "conditional",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "When an input contains a question mark, output Q, otherwise S."
+      },
+      {
+        "role": "assistant",
+        "content": "Understood."
+      },
+      {
+        "role": "user",
+        "content": "The time is now."
+      }
+    ],
+    "expected": "S"
+  },
+  {
+    "id": 36,
+    "family": "json_nested",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Encode an object containing user, itself an object with id equal to integer 4. Raw JSON only."
+      }
+    ],
+    "expected": "{\"user\":{\"id\":4}}"
+  },
+  {
+    "id": 37,
+    "family": "json_nested",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Output only JSON for an object whose single key ports contains the integer array 80 and 443 in order."
+      }
+    ],
+    "expected": "{\"ports\":[80,443]}"
+  },
+  {
+    "id": 38,
+    "family": "reserialize",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Convert this CSV row to a JSON object with all values as strings. Headers are sku,zone. Row is B72,west."
+      }
+    ],
+    "expected": "{\"sku\":\"B72\",\"zone\":\"west\"}"
+  },
+  {
+    "id": 39,
+    "family": "reserialize",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Turn the line user=jen;access=read into a JSON object preserving both strings. No extra fields."
+      }
+    ],
+    "expected": "{\"user\":\"jen\",\"access\":\"read\"}"
+  },
+  {
+    "id": 40,
+    "family": "locale",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "An address reads 8 Birch Street, Dunedin 9016, New Zealand. Output the postal code alone."
+      }
+    ],
+    "expected": "9016"
+  },
+  {
+    "id": 41,
+    "family": "locale",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Parse this address and answer with the country only: 9 North Lane, Galway, Ireland."
+      }
+    ],
+    "expected": "Ireland"
+  },
+  {
+    "id": 42,
+    "family": "versioning",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Which semantic version is newer, 1.12.0 or 1.9.5? Version only."
+      }
+    ],
+    "expected": "1.12.0"
+  },
+  {
+    "id": 43,
+    "family": "versioning",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Increase the major part of 2.7.1 following semantic versioning. Give only the new version."
+      }
+    ],
+    "expected": "3.0.0"
+  },
+  {
+    "id": 44,
+    "family": "api",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "A REST client wants to remove an existing document. Which HTTP method should it use? Method only."
+      }
+    ],
+    "expected": "DELETE"
+  },
+  {
+    "id": 45,
+    "family": "api",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Give the standard HTTP status code for a newly created resource. Only digits."
+      }
+    ],
+    "expected": "201"
+  },
+  {
+    "id": 46,
+    "family": "review",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Explain the risk of two writers updating one record without coordination. One sentence."
+      }
+    ],
+    "expected": "~lost/overwrit/race/conflict;update/write/change/data"
+  },
+  {
+    "id": 47,
+    "family": "review",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What does a unique database constraint prevent? Briefly."
+      }
+    ],
+    "expected": "~duplicat/repeat/same;value/row/record/key/entry"
+  },
+  {
+    "id": 48,
+    "family": "architecture",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Why might a service keep a pool of database connections? One sentence."
+      }
+    ],
+    "expected": "~reuse/reus/overhead/establish/creat;connection"
+  },
+  {
+    "id": 49,
+    "family": "architecture",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Explain a downside of a single point of failure in one sentence."
+      }
+    ],
+    "expected": "~fail/down/outage;whole/entire/system/all/service"
+  },
+  {
+    "id": 50,
+    "family": "security_note",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Explain why browser cookies containing session identifiers should use HttpOnly. One sentence."
+      }
+    ],
+    "expected": "~script/xss/javascript;access/read/steal/theft"
+  },
+  {
+    "id": 51,
+    "family": "security_note",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "In one sentence explain why user input in SQL queries should be parameterized."
+      }
+    ],
+    "expected": "~inject;sql/query/queries"
+  },
+  {
+    "id": 52,
+    "family": "compress_change",
+    "kind": "summary",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Condense into at most 19 words: Starting July 8 the ferry leaves Pier 6 instead of Pier 2 due to renovations."
+      }
+    ],
+    "expected": "~july 8/8 july;6;ferry"
+  },
+  {
+    "id": 53,
+    "family": "compress_change",
+    "kind": "summary",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write fewer than 20 words summarizing: Swimming is prohibited in Silver Lake until Friday because tests detected algae."
+      }
+    ],
+    "expected": "~friday;algae;swim"
+  },
+  {
+    "id": 54,
+    "family": "support_mail",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a friendly question asking whether Asha can review the budget next week."
+      }
+    ],
+    "expected": "~asha;budget;next week;?"
+  },
+  {
+    "id": 55,
+    "family": "support_mail",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Politely ask Devin to confirm attendance at the workshop tomorrow."
+      }
+    ],
+    "expected": "~devin;workshop;tomorrow;confirm"
+  },
+  {
+    "id": 56,
+    "family": "advice",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Suggest a way to make a long online meeting easier to follow for people with hearing difficulties."
+      }
+    ],
+    "expected": "~caption/transcri/subtitle/sign language"
+  },
+  {
+    "id": 57,
+    "family": "advice",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Give one way to make a chart accessible to readers who cannot distinguish red from green."
+      }
+    ],
+    "expected": "~label/pattern/symbol/shape/texture"
+  },
+  {
+    "id": 58,
+    "family": "novel",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Give a short mnemonic for the compass directions north east south west using the words never and eat."
+      }
+    ],
+    "expected": "~never;eat;s;w"
+  },
+  {
+    "id": 59,
+    "family": "novel",
+    "kind": "language",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Invent a short alliterative name for a coffee shop. Use two words both beginning with C."
+      }
+    ],
+    "expected": "@cc"
+  }
+]

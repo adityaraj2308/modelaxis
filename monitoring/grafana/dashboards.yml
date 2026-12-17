@@ -1,0 +1,7 @@
+apiVersion: 1
+providers:
+  - name: ModelAxis
+    folder: ModelAxis
+    type: file
+    options:
+      path: /var/lib/grafana/dashboards

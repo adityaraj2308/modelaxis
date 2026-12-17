@@ -1,0 +1,15 @@
+services:
+  edge:
+    ports: !override ['127.0.0.1:19444:443']
+  api:
+    environment:
+      FRONTEND_ORIGIN: https://localhost:19444
+      OLLAMA_MODELS: ""
+  worker:
+    environment:
+      FRONTEND_ORIGIN: https://localhost:19444
+      OLLAMA_MODELS: ""
+  scheduler:
+    environment:
+      FRONTEND_ORIGIN: https://localhost:19444
+      OLLAMA_MODELS: ""

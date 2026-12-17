@@ -1,0 +1,25 @@
+{$MODELAXIS_DOMAIN} {
+    header {
+        X-Content-Type-Options nosniff
+        Referrer-Policy no-referrer
+        Strict-Transport-Security "max-age=31536000"
+        -Server
+    }
+    @internal path /metrics /backend/metrics /backend/health/* /backend/docs* /backend/redoc* /backend/openapi.json
+    handle @internal {
+        respond 404
+    }
+    handle /v1/* {
+        reverse_proxy 127.0.0.1:8000 {
+            flush_interval -1
+        }
+    }
+    handle_path /backend/* {
+        reverse_proxy 127.0.0.1:8000 {
+            flush_interval -1
+        }
+    }
+    handle {
+        reverse_proxy 127.0.0.1:3000
+    }
+}

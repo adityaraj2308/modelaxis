@@ -1,0 +1,113 @@
+name: modelaxis
+services:
+  database:
+    image: pgvector/pgvector@sha256:5b07d56d9dff59b4dcfa6bb385f1870c9c4a2f30389bab4444e8d361e0739061
+    environment:
+      POSTGRES_DB: modelaxis
+      POSTGRES_USER: modelaxis
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    volumes: [database:/var/lib/postgresql/data]
+    healthcheck:
+      test: [CMD-SHELL, "pg_isready -U modelaxis -d modelaxis"]
+      interval: 5s
+      timeout: 3s
+      retries: 15
+  redis:
+    image: redis@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
+    command: [redis-server, --appendonly, 'yes']
+    volumes: [redis:/data]
+    healthcheck:
+      test: [CMD, redis-cli, ping]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+  migrate:
+    build: ./backend
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://modelaxis:${POSTGRES_PASSWORD}@database:5432/modelaxis
+    command: [alembic, upgrade, head]
+    depends_on:
+      database: {condition: service_healthy}
+  api:
+    build: ./backend
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://modelaxis:${POSTGRES_PASSWORD}@database:5432/modelaxis
+      REDIS_URL: redis://redis:6379/0
+      OLLAMA_URL: ${OLLAMA_URL:-http://host.docker.internal:11434/v1}
+    extra_hosts: [host.docker.internal:host-gateway]
+    ports: ['127.0.0.1:8000:8000']
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+      redis: {condition: service_healthy}
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://localhost:8000/health/ready')"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+  worker:
+    build: ./backend
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://modelaxis:${POSTGRES_PASSWORD}@database:5432/modelaxis
+      REDIS_URL: redis://redis:6379/0
+    stop_grace_period: 120s
+    command: [celery, -A, app.workers.celery, worker, --loglevel=info, --concurrency=2]
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+      redis: {condition: service_healthy}
+  scheduler:
+    build: ./backend
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://modelaxis:${POSTGRES_PASSWORD}@database:5432/modelaxis
+      REDIS_URL: redis://redis:6379/0
+    command: [celery, -A, app.workers.celery, beat, --loglevel=info, --schedule=/tmp/celerybeat-schedule]
+    depends_on:
+      redis: {condition: service_healthy}
+  web:
+    build: ./frontend
+    ports: ['127.0.0.1:3000:3000']
+    healthcheck:
+      test: [CMD, node, -e, "fetch('http://127.0.0.1:3000/').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 20s
+      timeout: 8s
+      retries: 5
+    depends_on:
+      api: {condition: service_healthy}
+  ollama:
+    image: ollama/ollama@sha256:8079c3b9ed3c128e1eb2f5f59157f5ad895b7050eb8a9fcd4c06f496b282c3fd
+    profiles: [local-models]
+    volumes: [ollama:/root/.ollama]
+  prometheus:
+    image: prom/prometheus@sha256:63805ebb8d2b3920190daf1cb14a60871b16fd38bed42b857a3182bc621f4996
+    profiles: [monitoring]
+    volumes:
+      - ./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ./.secrets/metrics_token:/run/secrets/metrics_token:ro
+      - prometheus:/prometheus
+    ports: ['127.0.0.1:9090:9090']
+    depends_on:
+      api: {condition: service_healthy}
+  grafana:
+    image: grafana/grafana@sha256:6ac590e7cabc2fbe8d7b8fc1ce9c9f0582177b334e0df9c927ebd9670469440f
+    profiles: [monitoring]
+    environment:
+      GF_AUTH_ANONYMOUS_ENABLED: 'false'
+      GF_AUTH_ANONYMOUS_ORG_ROLE: Viewer
+      GF_AUTH_DISABLE_LOGIN_FORM: 'false'
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_PASSWORD:?Run scripts/configure.py or add a unique Grafana password}
+    volumes:
+      - grafana_data:/var/lib/grafana
+      - ./monitoring/grafana/datasources.yml:/etc/grafana/provisioning/datasources/modelaxis.yml:ro
+      - ./monitoring/grafana/dashboards.yml:/etc/grafana/provisioning/dashboards/modelaxis.yml:ro
+      - ./monitoring/grafana/dashboard.json:/var/lib/grafana/dashboards/modelaxis.json:ro
+    ports: ['127.0.0.1:3002:3000']
+
+volumes:
+  database:
+  redis:
+  ollama:
+  prometheus:
+  grafana_data:
