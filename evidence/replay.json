@@ -1,0 +1,8002 @@
+[
+  {
+    "id": "v3-classification-3-0",
+    "family": "v3-classification-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 849.7742999999218,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-0",
+    "family": "v3-classification-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 492.34039999987544,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-0",
+    "family": "v3-classification-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 768.6886000001323,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-0",
+    "family": "v3-classification-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 849.7742999999218,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-0",
+    "family": "v3-classification-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 849.7742999999218,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-0",
+    "family": "v3-classification-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 768.6886000001323,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-0",
+    "family": "v3-classification-family-3",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 492.34039999987544,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-0",
+    "family": "v3-classification-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 849.7742999999218,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-0",
+    "family": "v3-classification-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 492.34039999987544,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-0",
+    "family": "v3-classification-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.4714
+  },
+  {
+    "id": "v3-classification-3-1",
+    "family": "v3-classification-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 139.0827000000172,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-1",
+    "family": "v3-classification-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 266.1166000000321,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-1",
+    "family": "v3-classification-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 507.41169999992053,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-1",
+    "family": "v3-classification-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 139.0827000000172,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-1",
+    "family": "v3-classification-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 139.0827000000172,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-1",
+    "family": "v3-classification-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 139.0827000000172,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-1",
+    "family": "v3-classification-family-3",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 139.0827000000172,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-1",
+    "family": "v3-classification-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 139.0827000000172,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-1",
+    "family": "v3-classification-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 266.1166000000321,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-1",
+    "family": "v3-classification-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.4248
+  },
+  {
+    "id": "v3-classification-3-2",
+    "family": "v3-classification-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 258.0369999999448,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-2",
+    "family": "v3-classification-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 391.2949999999,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-2",
+    "family": "v3-classification-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 457.73989999997866,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-2",
+    "family": "v3-classification-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 258.0369999999448,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-2",
+    "family": "v3-classification-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 258.0369999999448,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-2",
+    "family": "v3-classification-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 258.0369999999448,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-2",
+    "family": "v3-classification-family-3",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 258.0369999999448,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-2",
+    "family": "v3-classification-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 258.0369999999448,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-2",
+    "family": "v3-classification-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 391.2949999999,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-2",
+    "family": "v3-classification-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.4617
+  },
+  {
+    "id": "v3-classification-3-3",
+    "family": "v3-classification-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 136.63439999993443,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-3",
+    "family": "v3-classification-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 307.32450000004974,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-3",
+    "family": "v3-classification-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 532.4633000000176,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-3",
+    "family": "v3-classification-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 136.63439999993443,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-3",
+    "family": "v3-classification-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 136.63439999993443,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-3",
+    "family": "v3-classification-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 532.4633000000176,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-3",
+    "family": "v3-classification-family-3",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 136.63439999993443,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-3",
+    "family": "v3-classification-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 136.63439999993443,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-3",
+    "family": "v3-classification-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 307.32450000004974,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-3-3",
+    "family": "v3-classification-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3888
+  },
+  {
+    "id": "v3-classification-4-0",
+    "family": "v3-classification-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 311.0991999999442,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-0",
+    "family": "v3-classification-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 578.3037000001059,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-0",
+    "family": "v3-classification-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 765.2290000000903,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-0",
+    "family": "v3-classification-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 311.0991999999442,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-0",
+    "family": "v3-classification-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 311.0991999999442,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-0",
+    "family": "v3-classification-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 578.3037000001059,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-0",
+    "family": "v3-classification-family-4",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 578.3037000001059,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-0",
+    "family": "v3-classification-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 311.0991999999442,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-0",
+    "family": "v3-classification-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 578.3037000001059,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-0",
+    "family": "v3-classification-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.4242
+  },
+  {
+    "id": "v3-classification-4-1",
+    "family": "v3-classification-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 233.54959999994662,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-1",
+    "family": "v3-classification-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 386.1168999999336,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-1",
+    "family": "v3-classification-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 562.3725000000377,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-1",
+    "family": "v3-classification-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 233.54959999994662,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-1",
+    "family": "v3-classification-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 233.54959999994662,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-1",
+    "family": "v3-classification-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 233.54959999994662,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-1",
+    "family": "v3-classification-family-4",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 386.1168999999336,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-1",
+    "family": "v3-classification-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 233.54959999994662,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-1",
+    "family": "v3-classification-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 386.1168999999336,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-1",
+    "family": "v3-classification-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3924
+  },
+  {
+    "id": "v3-classification-4-2",
+    "family": "v3-classification-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 262.54310000001624,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-2",
+    "family": "v3-classification-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 372.12670000008075,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-2",
+    "family": "v3-classification-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 555.8632000002035,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-2",
+    "family": "v3-classification-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 262.54310000001624,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-2",
+    "family": "v3-classification-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 262.54310000001624,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-2",
+    "family": "v3-classification-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 262.54310000001624,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-2",
+    "family": "v3-classification-family-4",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 372.12670000008075,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-2",
+    "family": "v3-classification-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 262.54310000001624,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-2",
+    "family": "v3-classification-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 372.12670000008075,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-2",
+    "family": "v3-classification-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3537
+  },
+  {
+    "id": "v3-classification-4-3",
+    "family": "v3-classification-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 242.3347000000149,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-3",
+    "family": "v3-classification-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 345.79970000004323,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-3",
+    "family": "v3-classification-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 482.06290000007357,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-3",
+    "family": "v3-classification-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 242.3347000000149,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-3",
+    "family": "v3-classification-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 242.3347000000149,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-3",
+    "family": "v3-classification-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 242.3347000000149,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-3",
+    "family": "v3-classification-family-4",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 345.79970000004323,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-3",
+    "family": "v3-classification-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 242.3347000000149,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-3",
+    "family": "v3-classification-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 345.79970000004323,
+    "overhead": null
+  },
+  {
+    "id": "v3-classification-4-3",
+    "family": "v3-classification-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3895
+  },
+  {
+    "id": "v3-debugging-3-0",
+    "family": "v3-debugging-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 589.9454000000333,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-0",
+    "family": "v3-debugging-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 930.7107000001906,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-0",
+    "family": "v3-debugging-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 542.6555999999891,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-0",
+    "family": "v3-debugging-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 589.9454000000333,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-0",
+    "family": "v3-debugging-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 589.9454000000333,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-0",
+    "family": "v3-debugging-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 542.6555999999891,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-0",
+    "family": "v3-debugging-family-3",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 542.6555999999891,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-0",
+    "family": "v3-debugging-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 542.6555999999891,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-0",
+    "family": "v3-debugging-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 542.6555999999891,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-0",
+    "family": "v3-debugging-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3234
+  },
+  {
+    "id": "v3-debugging-3-1",
+    "family": "v3-debugging-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 489.5847000000231,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-1",
+    "family": "v3-debugging-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 891.9267000001128,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-1",
+    "family": "v3-debugging-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 511.4886999999726,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-1",
+    "family": "v3-debugging-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 489.5847000000231,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-1",
+    "family": "v3-debugging-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 489.5847000000231,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-1",
+    "family": "v3-debugging-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 489.5847000000231,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-1",
+    "family": "v3-debugging-family-3",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 511.4886999999726,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-1",
+    "family": "v3-debugging-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 511.4886999999726,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-1",
+    "family": "v3-debugging-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 511.4886999999726,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-1",
+    "family": "v3-debugging-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3475
+  },
+  {
+    "id": "v3-debugging-3-2",
+    "family": "v3-debugging-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 496.92689999994855,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-2",
+    "family": "v3-debugging-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 3155.486200000041,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-2",
+    "family": "v3-debugging-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 528.4910000000309,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-2",
+    "family": "v3-debugging-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 496.92689999994855,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-2",
+    "family": "v3-debugging-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 496.92689999994855,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-2",
+    "family": "v3-debugging-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 528.4910000000309,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-2",
+    "family": "v3-debugging-family-3",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 528.4910000000309,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-2",
+    "family": "v3-debugging-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 528.4910000000309,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-2",
+    "family": "v3-debugging-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 528.4910000000309,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-2",
+    "family": "v3-debugging-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3366
+  },
+  {
+    "id": "v3-debugging-3-3",
+    "family": "v3-debugging-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 512.273900000082,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-3",
+    "family": "v3-debugging-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 3214.647799999966,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-3",
+    "family": "v3-debugging-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 470.4092000001765,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-3",
+    "family": "v3-debugging-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 512.273900000082,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-3",
+    "family": "v3-debugging-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 512.273900000082,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-3",
+    "family": "v3-debugging-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 470.4092000001765,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-3",
+    "family": "v3-debugging-family-3",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 470.4092000001765,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-3",
+    "family": "v3-debugging-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 470.4092000001765,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-3",
+    "family": "v3-debugging-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 470.4092000001765,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-3-3",
+    "family": "v3-debugging-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3407
+  },
+  {
+    "id": "v3-debugging-4-0",
+    "family": "v3-debugging-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 415.6385,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-0",
+    "family": "v3-debugging-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 1956.116800000018,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-0",
+    "family": "v3-debugging-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 555.2999000001364,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-0",
+    "family": "v3-debugging-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 415.6385,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-0",
+    "family": "v3-debugging-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 415.6385,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-0",
+    "family": "v3-debugging-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 555.2999000001364,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-0",
+    "family": "v3-debugging-family-4",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 555.2999000001364,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-0",
+    "family": "v3-debugging-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 555.2999000001364,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-0",
+    "family": "v3-debugging-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 555.2999000001364,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-0",
+    "family": "v3-debugging-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3356
+  },
+  {
+    "id": "v3-debugging-4-1",
+    "family": "v3-debugging-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 380.03230000003896,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-1",
+    "family": "v3-debugging-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 5480.697199999895,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-1",
+    "family": "v3-debugging-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 498.47619999991366,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-1",
+    "family": "v3-debugging-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 380.03230000003896,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-1",
+    "family": "v3-debugging-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 380.03230000003896,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-1",
+    "family": "v3-debugging-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 380.03230000003896,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-1",
+    "family": "v3-debugging-family-4",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 498.47619999991366,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-1",
+    "family": "v3-debugging-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 498.47619999991366,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-1",
+    "family": "v3-debugging-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 498.47619999991366,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-1",
+    "family": "v3-debugging-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3416
+  },
+  {
+    "id": "v3-debugging-4-2",
+    "family": "v3-debugging-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 362.7677000000631,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-2",
+    "family": "v3-debugging-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 464.33460000002924,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-2",
+    "family": "v3-debugging-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 487.5125000000935,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-2",
+    "family": "v3-debugging-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 362.7677000000631,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-2",
+    "family": "v3-debugging-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 362.7677000000631,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-2",
+    "family": "v3-debugging-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 487.5125000000935,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-2",
+    "family": "v3-debugging-family-4",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 487.5125000000935,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-2",
+    "family": "v3-debugging-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 487.5125000000935,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-2",
+    "family": "v3-debugging-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 487.5125000000935,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-2",
+    "family": "v3-debugging-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3375
+  },
+  {
+    "id": "v3-debugging-4-3",
+    "family": "v3-debugging-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 387.0964999999842,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-3",
+    "family": "v3-debugging-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 6312.808800000084,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-3",
+    "family": "v3-debugging-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 549.4646999998167,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-3",
+    "family": "v3-debugging-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 387.0964999999842,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-3",
+    "family": "v3-debugging-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 387.0964999999842,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-3",
+    "family": "v3-debugging-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 6312.808800000084,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-3",
+    "family": "v3-debugging-family-4",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 549.4646999998167,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-3",
+    "family": "v3-debugging-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 549.4646999998167,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-3",
+    "family": "v3-debugging-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 549.4646999998167,
+    "overhead": null
+  },
+  {
+    "id": "v3-debugging-4-3",
+    "family": "v3-debugging-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3548
+  },
+  {
+    "id": "v3-extraction-3-0",
+    "family": "v3-extraction-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 307.1568999999954,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-0",
+    "family": "v3-extraction-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 2004.1095999999925,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-0",
+    "family": "v3-extraction-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 739.9090000001252,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-0",
+    "family": "v3-extraction-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 307.1568999999954,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-0",
+    "family": "v3-extraction-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 307.1568999999954,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-0",
+    "family": "v3-extraction-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 307.1568999999954,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-0",
+    "family": "v3-extraction-family-3",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 307.1568999999954,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-0",
+    "family": "v3-extraction-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 307.1568999999954,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-0",
+    "family": "v3-extraction-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 739.9090000001252,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-0",
+    "family": "v3-extraction-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3874
+  },
+  {
+    "id": "v3-extraction-3-1",
+    "family": "v3-extraction-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 302.9430000000275,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-1",
+    "family": "v3-extraction-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 1795.5975999998373,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-1",
+    "family": "v3-extraction-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 592.9951000002802,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-1",
+    "family": "v3-extraction-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 302.9430000000275,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-1",
+    "family": "v3-extraction-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 302.9430000000275,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-1",
+    "family": "v3-extraction-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 302.9430000000275,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-1",
+    "family": "v3-extraction-family-3",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 302.9430000000275,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-1",
+    "family": "v3-extraction-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 302.9430000000275,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-1",
+    "family": "v3-extraction-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 592.9951000002802,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-1",
+    "family": "v3-extraction-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3577
+  },
+  {
+    "id": "v3-extraction-3-2",
+    "family": "v3-extraction-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 307.4660000000904,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-2",
+    "family": "v3-extraction-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 784.8715999998603,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-2",
+    "family": "v3-extraction-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 609.9263000000974,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-2",
+    "family": "v3-extraction-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 307.4660000000904,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-2",
+    "family": "v3-extraction-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 307.4660000000904,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-2",
+    "family": "v3-extraction-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 307.4660000000904,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-2",
+    "family": "v3-extraction-family-3",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 307.4660000000904,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-2",
+    "family": "v3-extraction-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 307.4660000000904,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-2",
+    "family": "v3-extraction-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 609.9263000000974,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-2",
+    "family": "v3-extraction-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.4789
+  },
+  {
+    "id": "v3-extraction-3-3",
+    "family": "v3-extraction-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 289.998100000048,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-3",
+    "family": "v3-extraction-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 816.3604000001214,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-3",
+    "family": "v3-extraction-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 596.0460000001149,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-3",
+    "family": "v3-extraction-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 289.998100000048,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-3",
+    "family": "v3-extraction-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 289.998100000048,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-3",
+    "family": "v3-extraction-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 289.998100000048,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-3",
+    "family": "v3-extraction-family-3",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 289.998100000048,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-3",
+    "family": "v3-extraction-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 289.998100000048,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-3",
+    "family": "v3-extraction-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 596.0460000001149,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-3-3",
+    "family": "v3-extraction-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3602
+  },
+  {
+    "id": "v3-extraction-4-0",
+    "family": "v3-extraction-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 728.183999999942,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-0",
+    "family": "v3-extraction-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 1199.5402000000013,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-0",
+    "family": "v3-extraction-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 1642.9792000003545,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-0",
+    "family": "v3-extraction-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 728.183999999942,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-0",
+    "family": "v3-extraction-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 728.183999999942,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-0",
+    "family": "v3-extraction-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 728.183999999942,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-0",
+    "family": "v3-extraction-family-4",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-0",
+    "family": "v3-extraction-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 1642.9792000003545,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-0",
+    "family": "v3-extraction-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 1642.9792000003545,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-0",
+    "family": "v3-extraction-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3954
+  },
+  {
+    "id": "v3-extraction-4-1",
+    "family": "v3-extraction-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 709.4517000000451,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-1",
+    "family": "v3-extraction-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 606.622199999947,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-1",
+    "family": "v3-extraction-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 1546.1958000000777,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-1",
+    "family": "v3-extraction-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 709.4517000000451,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-1",
+    "family": "v3-extraction-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 709.4517000000451,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-1",
+    "family": "v3-extraction-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 1546.1958000000777,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-1",
+    "family": "v3-extraction-family-4",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-1",
+    "family": "v3-extraction-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 1546.1958000000777,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-1",
+    "family": "v3-extraction-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 1546.1958000000777,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-1",
+    "family": "v3-extraction-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3549
+  },
+  {
+    "id": "v3-extraction-4-2",
+    "family": "v3-extraction-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 685.9079000000747,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-2",
+    "family": "v3-extraction-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 772.2831999999471,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-2",
+    "family": "v3-extraction-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 1576.6509999998561,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-2",
+    "family": "v3-extraction-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 685.9079000000747,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-2",
+    "family": "v3-extraction-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 685.9079000000747,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-2",
+    "family": "v3-extraction-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 1576.6509999998561,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-2",
+    "family": "v3-extraction-family-4",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-2",
+    "family": "v3-extraction-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 1576.6509999998561,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-2",
+    "family": "v3-extraction-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 1576.6509999998561,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-2",
+    "family": "v3-extraction-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3611
+  },
+  {
+    "id": "v3-extraction-4-3",
+    "family": "v3-extraction-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 705.0963000000365,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-3",
+    "family": "v3-extraction-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 613.6518000000706,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-3",
+    "family": "v3-extraction-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2141.227400000389,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-3",
+    "family": "v3-extraction-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 705.0963000000365,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-3",
+    "family": "v3-extraction-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 705.0963000000365,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-3",
+    "family": "v3-extraction-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 705.0963000000365,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-3",
+    "family": "v3-extraction-family-4",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-3",
+    "family": "v3-extraction-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2141.227400000389,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-3",
+    "family": "v3-extraction-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2141.227400000389,
+    "overhead": null
+  },
+  {
+    "id": "v3-extraction-4-3",
+    "family": "v3-extraction-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.361
+  },
+  {
+    "id": "v3-instruction-3-0",
+    "family": "v3-instruction-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 310.2760000000444,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-0",
+    "family": "v3-instruction-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 824.5431000000281,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-0",
+    "family": "v3-instruction-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 704.6672999999828,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-0",
+    "family": "v3-instruction-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 310.2760000000444,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-0",
+    "family": "v3-instruction-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 310.2760000000444,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-0",
+    "family": "v3-instruction-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 704.6672999999828,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-0",
+    "family": "v3-instruction-family-3",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 310.2760000000444,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-0",
+    "family": "v3-instruction-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 310.2760000000444,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-0",
+    "family": "v3-instruction-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 704.6672999999828,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-0",
+    "family": "v3-instruction-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3922
+  },
+  {
+    "id": "v3-instruction-3-1",
+    "family": "v3-instruction-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 276.2662000000091,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-1",
+    "family": "v3-instruction-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 475.27289999993627,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-1",
+    "family": "v3-instruction-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 570.8881000000474,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-1",
+    "family": "v3-instruction-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 276.2662000000091,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-1",
+    "family": "v3-instruction-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 276.2662000000091,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-1",
+    "family": "v3-instruction-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 276.2662000000091,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-1",
+    "family": "v3-instruction-family-3",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 276.2662000000091,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-1",
+    "family": "v3-instruction-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 276.2662000000091,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-1",
+    "family": "v3-instruction-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 570.8881000000474,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-1",
+    "family": "v3-instruction-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3933
+  },
+  {
+    "id": "v3-instruction-3-2",
+    "family": "v3-instruction-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 291.91450000007535,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-2",
+    "family": "v3-instruction-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 293.0774000001293,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-2",
+    "family": "v3-instruction-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 497.65460000025996,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-2",
+    "family": "v3-instruction-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 291.91450000007535,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-2",
+    "family": "v3-instruction-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 291.91450000007535,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-2",
+    "family": "v3-instruction-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 497.65460000025996,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-2",
+    "family": "v3-instruction-family-3",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 291.91450000007535,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-2",
+    "family": "v3-instruction-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 291.91450000007535,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-2",
+    "family": "v3-instruction-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 497.65460000025996,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-2",
+    "family": "v3-instruction-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.405
+  },
+  {
+    "id": "v3-instruction-3-3",
+    "family": "v3-instruction-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 269.0084000000752,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-3",
+    "family": "v3-instruction-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 308.50340000006327,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-3",
+    "family": "v3-instruction-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 567.37000000021,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-3",
+    "family": "v3-instruction-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 269.0084000000752,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-3",
+    "family": "v3-instruction-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 269.0084000000752,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-3",
+    "family": "v3-instruction-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 567.37000000021,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-3",
+    "family": "v3-instruction-family-3",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 269.0084000000752,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-3",
+    "family": "v3-instruction-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 269.0084000000752,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-3",
+    "family": "v3-instruction-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 567.37000000021,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-3-3",
+    "family": "v3-instruction-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.4018
+  },
+  {
+    "id": "v3-instruction-4-0",
+    "family": "v3-instruction-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 345.31809999998586,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-0",
+    "family": "v3-instruction-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 467.7050000000236,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-0",
+    "family": "v3-instruction-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 698.9017000000786,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-0",
+    "family": "v3-instruction-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 345.31809999998586,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-0",
+    "family": "v3-instruction-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 345.31809999998586,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-0",
+    "family": "v3-instruction-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 698.9017000000786,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-0",
+    "family": "v3-instruction-family-4",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-0",
+    "family": "v3-instruction-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 345.31809999998586,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-0",
+    "family": "v3-instruction-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 698.9017000000786,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-0",
+    "family": "v3-instruction-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.4106
+  },
+  {
+    "id": "v3-instruction-4-1",
+    "family": "v3-instruction-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 281.7882000000509,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-1",
+    "family": "v3-instruction-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 267.3889000000145,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-1",
+    "family": "v3-instruction-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 584.3582000002243,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-1",
+    "family": "v3-instruction-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 281.7882000000509,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-1",
+    "family": "v3-instruction-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 281.7882000000509,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-1",
+    "family": "v3-instruction-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 584.3582000002243,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-1",
+    "family": "v3-instruction-family-4",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-1",
+    "family": "v3-instruction-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 281.7882000000509,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-1",
+    "family": "v3-instruction-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 584.3582000002243,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-1",
+    "family": "v3-instruction-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.4137
+  },
+  {
+    "id": "v3-instruction-4-2",
+    "family": "v3-instruction-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 270.34969999999703,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-2",
+    "family": "v3-instruction-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 239.42670000019461,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-2",
+    "family": "v3-instruction-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 553.6704999999529,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-2",
+    "family": "v3-instruction-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 270.34969999999703,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-2",
+    "family": "v3-instruction-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 270.34969999999703,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-2",
+    "family": "v3-instruction-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 239.42670000019461,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-2",
+    "family": "v3-instruction-family-4",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-2",
+    "family": "v3-instruction-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 270.34969999999703,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-2",
+    "family": "v3-instruction-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 553.6704999999529,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-2",
+    "family": "v3-instruction-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.4098
+  },
+  {
+    "id": "v3-instruction-4-3",
+    "family": "v3-instruction-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 294.3877999999813,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-3",
+    "family": "v3-instruction-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 202.6335000000472,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-3",
+    "family": "v3-instruction-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 502.480199999809,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-3",
+    "family": "v3-instruction-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 294.3877999999813,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-3",
+    "family": "v3-instruction-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 294.3877999999813,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-3",
+    "family": "v3-instruction-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 294.3877999999813,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-3",
+    "family": "v3-instruction-family-4",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-3",
+    "family": "v3-instruction-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 294.3877999999813,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-3",
+    "family": "v3-instruction-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 502.480199999809,
+    "overhead": null
+  },
+  {
+    "id": "v3-instruction-4-3",
+    "family": "v3-instruction-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.7904
+  },
+  {
+    "id": "v3-json-3-0",
+    "family": "v3-json-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 673.2843999999432,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-0",
+    "family": "v3-json-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 4478.716099999929,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-0",
+    "family": "v3-json-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 1983.8577000000441,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-0",
+    "family": "v3-json-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 673.2843999999432,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-0",
+    "family": "v3-json-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 673.2843999999432,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-0",
+    "family": "v3-json-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 4478.716099999929,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-0",
+    "family": "v3-json-family-3",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 1983.8577000000441,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-0",
+    "family": "v3-json-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 673.2843999999432,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-0",
+    "family": "v3-json-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 1983.8577000000441,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-0",
+    "family": "v3-json-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3506
+  },
+  {
+    "id": "v3-json-3-1",
+    "family": "v3-json-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 463.649900000064,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-1",
+    "family": "v3-json-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 1668.5231999999814,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-1",
+    "family": "v3-json-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 1810.342799999944,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-1",
+    "family": "v3-json-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 463.649900000064,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-1",
+    "family": "v3-json-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 463.649900000064,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-1",
+    "family": "v3-json-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 1810.342799999944,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-1",
+    "family": "v3-json-family-3",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 1810.342799999944,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-1",
+    "family": "v3-json-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 463.649900000064,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-1",
+    "family": "v3-json-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 1810.342799999944,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-1",
+    "family": "v3-json-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.4232
+  },
+  {
+    "id": "v3-json-3-2",
+    "family": "v3-json-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 533.7044999999989,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-2",
+    "family": "v3-json-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 4502.399799999921,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-2",
+    "family": "v3-json-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 1838.2041999998364,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-2",
+    "family": "v3-json-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 533.7044999999989,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-2",
+    "family": "v3-json-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 533.7044999999989,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-2",
+    "family": "v3-json-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 4502.399799999921,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-2",
+    "family": "v3-json-family-3",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 1838.2041999998364,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-2",
+    "family": "v3-json-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 533.7044999999989,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-2",
+    "family": "v3-json-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 1838.2041999998364,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-2",
+    "family": "v3-json-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3871
+  },
+  {
+    "id": "v3-json-3-3",
+    "family": "v3-json-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 570.2500999999529,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-3",
+    "family": "v3-json-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 1611.4494000000832,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-3",
+    "family": "v3-json-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2198.2452000002013,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-3",
+    "family": "v3-json-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 570.2500999999529,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-3",
+    "family": "v3-json-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 570.2500999999529,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-3",
+    "family": "v3-json-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 570.2500999999529,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-3",
+    "family": "v3-json-family-3",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-3",
+    "family": "v3-json-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 570.2500999999529,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-3",
+    "family": "v3-json-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2198.2452000002013,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-3-3",
+    "family": "v3-json-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3906
+  },
+  {
+    "id": "v3-json-4-0",
+    "family": "v3-json-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 609.1720999999097,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-0",
+    "family": "v3-json-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 1808.1030000000737,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-0",
+    "family": "v3-json-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 2043.2098999999653,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-0",
+    "family": "v3-json-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 609.1720999999097,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-0",
+    "family": "v3-json-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 609.1720999999097,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-0",
+    "family": "v3-json-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 609.1720999999097,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-0",
+    "family": "v3-json-family-4",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 2043.2098999999653,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-0",
+    "family": "v3-json-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 609.1720999999097,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-0",
+    "family": "v3-json-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 2043.2098999999653,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-0",
+    "family": "v3-json-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3935
+  },
+  {
+    "id": "v3-json-4-1",
+    "family": "v3-json-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 548.8973999999871,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-1",
+    "family": "v3-json-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 1568.064800000002,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-1",
+    "family": "v3-json-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 1637.0273000002271,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-1",
+    "family": "v3-json-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 548.8973999999871,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-1",
+    "family": "v3-json-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 548.8973999999871,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-1",
+    "family": "v3-json-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 1637.0273000002271,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-1",
+    "family": "v3-json-family-4",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 1637.0273000002271,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-1",
+    "family": "v3-json-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 548.8973999999871,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-1",
+    "family": "v3-json-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 1637.0273000002271,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-1",
+    "family": "v3-json-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3575
+  },
+  {
+    "id": "v3-json-4-2",
+    "family": "v3-json-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 583.6669999999913,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-2",
+    "family": "v3-json-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2402.4845999999798,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-2",
+    "family": "v3-json-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 1722.077200000058,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-2",
+    "family": "v3-json-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 583.6669999999913,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-2",
+    "family": "v3-json-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 583.6669999999913,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-2",
+    "family": "v3-json-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2402.4845999999798,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-2",
+    "family": "v3-json-family-4",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-2",
+    "family": "v3-json-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 583.6669999999913,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-2",
+    "family": "v3-json-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 1722.077200000058,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-2",
+    "family": "v3-json-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3426
+  },
+  {
+    "id": "v3-json-4-3",
+    "family": "v3-json-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 516.2659000000076,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-3",
+    "family": "v3-json-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 2289.60700000016,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-3",
+    "family": "v3-json-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 2140.6260999997357,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-3",
+    "family": "v3-json-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 516.2659000000076,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-3",
+    "family": "v3-json-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 516.2659000000076,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-3",
+    "family": "v3-json-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 2289.60700000016,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-3",
+    "family": "v3-json-family-4",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 2140.6260999997357,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-3",
+    "family": "v3-json-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 516.2659000000076,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-3",
+    "family": "v3-json-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 2140.6260999997357,
+    "overhead": null
+  },
+  {
+    "id": "v3-json-4-3",
+    "family": "v3-json-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3588
+  },
+  {
+    "id": "v3-knowledge-3-0",
+    "family": "v3-knowledge-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 386.0889000000043,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-0",
+    "family": "v3-knowledge-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 596.913000000086,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-0",
+    "family": "v3-knowledge-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 758.5434000002351,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-0",
+    "family": "v3-knowledge-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 386.0889000000043,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-0",
+    "family": "v3-knowledge-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 386.0889000000043,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-0",
+    "family": "v3-knowledge-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 596.913000000086,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-0",
+    "family": "v3-knowledge-family-3",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 758.5434000002351,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-0",
+    "family": "v3-knowledge-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 386.0889000000043,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-0",
+    "family": "v3-knowledge-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 758.5434000002351,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-0",
+    "family": "v3-knowledge-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3635
+  },
+  {
+    "id": "v3-knowledge-3-1",
+    "family": "v3-knowledge-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 436.47039999996196,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-1",
+    "family": "v3-knowledge-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 299.005999999963,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-1",
+    "family": "v3-knowledge-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 588.9157000001433,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-1",
+    "family": "v3-knowledge-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 436.47039999996196,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-1",
+    "family": "v3-knowledge-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 436.47039999996196,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-1",
+    "family": "v3-knowledge-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 436.47039999996196,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-1",
+    "family": "v3-knowledge-family-3",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 299.005999999963,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-1",
+    "family": "v3-knowledge-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 436.47039999996196,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-1",
+    "family": "v3-knowledge-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 588.9157000001433,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-1",
+    "family": "v3-knowledge-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3649
+  },
+  {
+    "id": "v3-knowledge-3-2",
+    "family": "v3-knowledge-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 275.6564999999682,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-2",
+    "family": "v3-knowledge-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 320.4639999999017,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-2",
+    "family": "v3-knowledge-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 407.15259999979025,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-2",
+    "family": "v3-knowledge-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 275.6564999999682,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-2",
+    "family": "v3-knowledge-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 275.6564999999682,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-2",
+    "family": "v3-knowledge-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 275.6564999999682,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-2",
+    "family": "v3-knowledge-family-3",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 275.6564999999682,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-2",
+    "family": "v3-knowledge-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 275.6564999999682,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-2",
+    "family": "v3-knowledge-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 407.15259999979025,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-2",
+    "family": "v3-knowledge-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3532
+  },
+  {
+    "id": "v3-knowledge-3-3",
+    "family": "v3-knowledge-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 263.6540999999397,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-3",
+    "family": "v3-knowledge-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 318.0164999998851,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-3",
+    "family": "v3-knowledge-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 498.89699999994264,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-3",
+    "family": "v3-knowledge-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 263.6540999999397,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-3",
+    "family": "v3-knowledge-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 263.6540999999397,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-3",
+    "family": "v3-knowledge-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 318.0164999998851,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-3",
+    "family": "v3-knowledge-family-3",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-3",
+    "family": "v3-knowledge-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 263.6540999999397,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-3",
+    "family": "v3-knowledge-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 498.89699999994264,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-3-3",
+    "family": "v3-knowledge-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3477
+  },
+  {
+    "id": "v3-knowledge-4-0",
+    "family": "v3-knowledge-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 299.4045999998889,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-0",
+    "family": "v3-knowledge-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 395.37579999978334,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-0",
+    "family": "v3-knowledge-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 611.4103999998406,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-0",
+    "family": "v3-knowledge-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 299.4045999998889,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-0",
+    "family": "v3-knowledge-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 299.4045999998889,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-0",
+    "family": "v3-knowledge-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 299.4045999998889,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-0",
+    "family": "v3-knowledge-family-4",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 299.4045999998889,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-0",
+    "family": "v3-knowledge-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 611.4103999998406,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-0",
+    "family": "v3-knowledge-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 611.4103999998406,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-0",
+    "family": "v3-knowledge-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.6358
+  },
+  {
+    "id": "v3-knowledge-4-1",
+    "family": "v3-knowledge-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 282.740600000011,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-1",
+    "family": "v3-knowledge-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 257.0301999999174,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-1",
+    "family": "v3-knowledge-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 598.1265999998868,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-1",
+    "family": "v3-knowledge-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 282.740600000011,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-1",
+    "family": "v3-knowledge-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 282.740600000011,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-1",
+    "family": "v3-knowledge-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 282.740600000011,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-1",
+    "family": "v3-knowledge-family-4",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 282.740600000011,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-1",
+    "family": "v3-knowledge-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 598.1265999998868,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-1",
+    "family": "v3-knowledge-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 598.1265999998868,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-1",
+    "family": "v3-knowledge-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.4379
+  },
+  {
+    "id": "v3-knowledge-4-2",
+    "family": "v3-knowledge-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 323.0990000000702,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-2",
+    "family": "v3-knowledge-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 376.7061000000922,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-2",
+    "family": "v3-knowledge-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 548.6258999999336,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-2",
+    "family": "v3-knowledge-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 323.0990000000702,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-2",
+    "family": "v3-knowledge-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 323.0990000000702,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-2",
+    "family": "v3-knowledge-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 376.7061000000922,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-2",
+    "family": "v3-knowledge-family-4",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 323.0990000000702,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-2",
+    "family": "v3-knowledge-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 548.6258999999336,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-2",
+    "family": "v3-knowledge-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 548.6258999999336,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-2",
+    "family": "v3-knowledge-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3683
+  },
+  {
+    "id": "v3-knowledge-4-3",
+    "family": "v3-knowledge-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 286.7754999999761,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-3",
+    "family": "v3-knowledge-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 389.80930000002445,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-3",
+    "family": "v3-knowledge-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 510.81539999995584,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-3",
+    "family": "v3-knowledge-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 286.7754999999761,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-3",
+    "family": "v3-knowledge-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 286.7754999999761,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-3",
+    "family": "v3-knowledge-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 286.7754999999761,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-3",
+    "family": "v3-knowledge-family-4",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 286.7754999999761,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-3",
+    "family": "v3-knowledge-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 510.81539999995584,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-3",
+    "family": "v3-knowledge-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 510.81539999995584,
+    "overhead": null
+  },
+  {
+    "id": "v3-knowledge-4-3",
+    "family": "v3-knowledge-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3721
+  },
+  {
+    "id": "v3-logic-3-0",
+    "family": "v3-logic-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 1895.7763999999315,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-0",
+    "family": "v3-logic-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 448.32399999995687,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-0",
+    "family": "v3-logic-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 1373.2491000000664,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-0",
+    "family": "v3-logic-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 1895.7763999999315,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-0",
+    "family": "v3-logic-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 1895.7763999999315,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-0",
+    "family": "v3-logic-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 448.32399999995687,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-0",
+    "family": "v3-logic-family-3",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-0",
+    "family": "v3-logic-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 1373.2491000000664,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-0",
+    "family": "v3-logic-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 1373.2491000000664,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-0",
+    "family": "v3-logic-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3627
+  },
+  {
+    "id": "v3-logic-3-1",
+    "family": "v3-logic-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2054.204200000072,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-1",
+    "family": "v3-logic-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 498.7986000001001,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-1",
+    "family": "v3-logic-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 799.5074999998906,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-1",
+    "family": "v3-logic-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2054.204200000072,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-1",
+    "family": "v3-logic-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2054.204200000072,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-1",
+    "family": "v3-logic-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 498.7986000001001,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-1",
+    "family": "v3-logic-family-3",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-1",
+    "family": "v3-logic-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 799.5074999998906,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-1",
+    "family": "v3-logic-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 799.5074999998906,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-1",
+    "family": "v3-logic-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3721
+  },
+  {
+    "id": "v3-logic-3-2",
+    "family": "v3-logic-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2183.2852000000003,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-2",
+    "family": "v3-logic-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 511.1979999999221,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-2",
+    "family": "v3-logic-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 760.0563999999395,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-2",
+    "family": "v3-logic-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2183.2852000000003,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-2",
+    "family": "v3-logic-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2183.2852000000003,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-2",
+    "family": "v3-logic-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 760.0563999999395,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-2",
+    "family": "v3-logic-family-3",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-2",
+    "family": "v3-logic-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 760.0563999999395,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-2",
+    "family": "v3-logic-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 760.0563999999395,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-2",
+    "family": "v3-logic-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.394
+  },
+  {
+    "id": "v3-logic-3-3",
+    "family": "v3-logic-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 3376.6825000000154,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-3",
+    "family": "v3-logic-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 445.46909999985473,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-3",
+    "family": "v3-logic-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 859.3710000000101,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-3",
+    "family": "v3-logic-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 3376.6825000000154,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-3",
+    "family": "v3-logic-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 3376.6825000000154,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-3",
+    "family": "v3-logic-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 445.46909999985473,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-3",
+    "family": "v3-logic-family-3",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-3",
+    "family": "v3-logic-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 859.3710000000101,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-3",
+    "family": "v3-logic-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 859.3710000000101,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-3-3",
+    "family": "v3-logic-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3718
+  },
+  {
+    "id": "v3-logic-4-0",
+    "family": "v3-logic-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 777.287900000033,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-0",
+    "family": "v3-logic-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 5211.131400000113,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-0",
+    "family": "v3-logic-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 759.9863999998888,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-0",
+    "family": "v3-logic-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 777.287900000033,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-0",
+    "family": "v3-logic-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 777.287900000033,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-0",
+    "family": "v3-logic-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 777.287900000033,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-0",
+    "family": "v3-logic-family-4",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 759.9863999998888,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-0",
+    "family": "v3-logic-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 777.287900000033,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-0",
+    "family": "v3-logic-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 759.9863999998888,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-0",
+    "family": "v3-logic-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3788
+  },
+  {
+    "id": "v3-logic-4-1",
+    "family": "v3-logic-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 1520.5776999999898,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-1",
+    "family": "v3-logic-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 3694.5332999998755,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-1",
+    "family": "v3-logic-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 8201.391999999942,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-1",
+    "family": "v3-logic-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 1520.5776999999898,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-1",
+    "family": "v3-logic-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 1520.5776999999898,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-1",
+    "family": "v3-logic-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 8201.391999999942,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-1",
+    "family": "v3-logic-family-4",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-1",
+    "family": "v3-logic-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 1520.5776999999898,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-1",
+    "family": "v3-logic-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 8201.391999999942,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-1",
+    "family": "v3-logic-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3632
+  },
+  {
+    "id": "v3-logic-4-2",
+    "family": "v3-logic-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2025.9189000000788,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-2",
+    "family": "v3-logic-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 7609.530500000119,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-2",
+    "family": "v3-logic-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 4779.2577000000165,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-2",
+    "family": "v3-logic-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2025.9189000000788,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-2",
+    "family": "v3-logic-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2025.9189000000788,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-2",
+    "family": "v3-logic-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 7609.530500000119,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-2",
+    "family": "v3-logic-family-4",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-2",
+    "family": "v3-logic-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2025.9189000000788,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-2",
+    "family": "v3-logic-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 4779.2577000000165,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-2",
+    "family": "v3-logic-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3863
+  },
+  {
+    "id": "v3-logic-4-3",
+    "family": "v3-logic-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2037.3098000000027,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-3",
+    "family": "v3-logic-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 7532.915199999934,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-3",
+    "family": "v3-logic-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 10673.031400000127,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-3",
+    "family": "v3-logic-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2037.3098000000027,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-3",
+    "family": "v3-logic-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2037.3098000000027,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-3",
+    "family": "v3-logic-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 10673.031400000127,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-3",
+    "family": "v3-logic-family-4",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-3",
+    "family": "v3-logic-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2037.3098000000027,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-3",
+    "family": "v3-logic-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 10673.031400000127,
+    "overhead": null
+  },
+  {
+    "id": "v3-logic-4-3",
+    "family": "v3-logic-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3682
+  },
+  {
+    "id": "v3-math-3-0",
+    "family": "v3-math-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2053.3259000000044,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-0",
+    "family": "v3-math-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 5544.633599999997,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-0",
+    "family": "v3-math-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 9377.84240000019,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-0",
+    "family": "v3-math-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2053.3259000000044,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-0",
+    "family": "v3-math-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2053.3259000000044,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-0",
+    "family": "v3-math-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2053.3259000000044,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-0",
+    "family": "v3-math-family-3",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-0",
+    "family": "v3-math-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 9377.84240000019,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-0",
+    "family": "v3-math-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 9377.84240000019,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-0",
+    "family": "v3-math-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3645
+  },
+  {
+    "id": "v3-math-3-1",
+    "family": "v3-math-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2947.6346999999805,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-1",
+    "family": "v3-math-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 9748.156899999913,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-1",
+    "family": "v3-math-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 10787.761399999908,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-1",
+    "family": "v3-math-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2947.6346999999805,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-1",
+    "family": "v3-math-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2947.6346999999805,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-1",
+    "family": "v3-math-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 9748.156899999913,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-1",
+    "family": "v3-math-family-3",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-1",
+    "family": "v3-math-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 10787.761399999908,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-1",
+    "family": "v3-math-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 10787.761399999908,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-1",
+    "family": "v3-math-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3581
+  },
+  {
+    "id": "v3-math-3-2",
+    "family": "v3-math-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2121.6572999999244,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-2",
+    "family": "v3-math-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 9315.735599999925,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-2",
+    "family": "v3-math-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 8225.279499999942,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-2",
+    "family": "v3-math-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2121.6572999999244,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-2",
+    "family": "v3-math-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2121.6572999999244,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-2",
+    "family": "v3-math-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2121.6572999999244,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-2",
+    "family": "v3-math-family-3",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-2",
+    "family": "v3-math-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 8225.279499999942,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-2",
+    "family": "v3-math-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 8225.279499999942,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-2",
+    "family": "v3-math-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.386
+  },
+  {
+    "id": "v3-math-3-3",
+    "family": "v3-math-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2075.682499999971,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-3",
+    "family": "v3-math-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 7950.029099999938,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-3",
+    "family": "v3-math-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 10165.001900000334,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-3",
+    "family": "v3-math-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2075.682499999971,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-3",
+    "family": "v3-math-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2075.682499999971,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-3",
+    "family": "v3-math-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 10165.001900000334,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-3",
+    "family": "v3-math-family-3",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-3",
+    "family": "v3-math-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 10165.001900000334,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-3",
+    "family": "v3-math-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 10165.001900000334,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-3-3",
+    "family": "v3-math-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.4314
+  },
+  {
+    "id": "v3-math-4-0",
+    "family": "v3-math-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 316.83620000001156,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-0",
+    "family": "v3-math-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 437.02200000006997,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-0",
+    "family": "v3-math-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 563.950400000067,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-0",
+    "family": "v3-math-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 316.83620000001156,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-0",
+    "family": "v3-math-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 316.83620000001156,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-0",
+    "family": "v3-math-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 437.02200000006997,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-0",
+    "family": "v3-math-family-4",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 437.02200000006997,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-0",
+    "family": "v3-math-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 563.950400000067,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-0",
+    "family": "v3-math-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 563.950400000067,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-0",
+    "family": "v3-math-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3888
+  },
+  {
+    "id": "v3-math-4-1",
+    "family": "v3-math-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 658.6594999999988,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-1",
+    "family": "v3-math-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 332.38200000005236,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-1",
+    "family": "v3-math-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 581.3711000000694,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-1",
+    "family": "v3-math-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 658.6594999999988,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-1",
+    "family": "v3-math-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 658.6594999999988,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-1",
+    "family": "v3-math-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 581.3711000000694,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-1",
+    "family": "v3-math-family-4",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 332.38200000005236,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-1",
+    "family": "v3-math-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 581.3711000000694,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-1",
+    "family": "v3-math-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 581.3711000000694,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-1",
+    "family": "v3-math-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3964
+  },
+  {
+    "id": "v3-math-4-2",
+    "family": "v3-math-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 261.8714999999838,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-2",
+    "family": "v3-math-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 389.3117000000075,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-2",
+    "family": "v3-math-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 614.7717000003468,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-2",
+    "family": "v3-math-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 261.8714999999838,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-2",
+    "family": "v3-math-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 261.8714999999838,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-2",
+    "family": "v3-math-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 614.7717000003468,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-2",
+    "family": "v3-math-family-4",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 389.3117000000075,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-2",
+    "family": "v3-math-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 614.7717000003468,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-2",
+    "family": "v3-math-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 614.7717000003468,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-2",
+    "family": "v3-math-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3494
+  },
+  {
+    "id": "v3-math-4-3",
+    "family": "v3-math-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 282.0968000000903,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-3",
+    "family": "v3-math-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 329.3862000000445,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-3",
+    "family": "v3-math-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 598.3539000003475,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-3",
+    "family": "v3-math-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 282.0968000000903,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-3",
+    "family": "v3-math-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 282.0968000000903,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-3",
+    "family": "v3-math-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 329.3862000000445,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-3",
+    "family": "v3-math-family-4",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 329.3862000000445,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-3",
+    "family": "v3-math-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 598.3539000003475,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-3",
+    "family": "v3-math-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 598.3539000003475,
+    "overhead": null
+  },
+  {
+    "id": "v3-math-4-3",
+    "family": "v3-math-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3666
+  },
+  {
+    "id": "v3-programming-3-0",
+    "family": "v3-programming-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 284.1758000001846,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-0",
+    "family": "v3-programming-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 343.4409000001324,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-0",
+    "family": "v3-programming-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 672.3637000000053,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-0",
+    "family": "v3-programming-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 284.1758000001846,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-0",
+    "family": "v3-programming-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 284.1758000001846,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-0",
+    "family": "v3-programming-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 672.3637000000053,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-0",
+    "family": "v3-programming-family-3",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-0",
+    "family": "v3-programming-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 672.3637000000053,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-0",
+    "family": "v3-programming-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 672.3637000000053,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-0",
+    "family": "v3-programming-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3431
+  },
+  {
+    "id": "v3-programming-3-1",
+    "family": "v3-programming-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 452.2878000000219,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-1",
+    "family": "v3-programming-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2086.6934000000583,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-1",
+    "family": "v3-programming-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 606.3371000000188,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-1",
+    "family": "v3-programming-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 452.2878000000219,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-1",
+    "family": "v3-programming-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 452.2878000000219,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-1",
+    "family": "v3-programming-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 452.2878000000219,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-1",
+    "family": "v3-programming-family-3",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-1",
+    "family": "v3-programming-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 606.3371000000188,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-1",
+    "family": "v3-programming-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 606.3371000000188,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-1",
+    "family": "v3-programming-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3192
+  },
+  {
+    "id": "v3-programming-3-2",
+    "family": "v3-programming-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 445.3568000001269,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-2",
+    "family": "v3-programming-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 1853.1046999999035,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-2",
+    "family": "v3-programming-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 532.9111999999441,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-2",
+    "family": "v3-programming-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 445.3568000001269,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-2",
+    "family": "v3-programming-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 445.3568000001269,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-2",
+    "family": "v3-programming-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 532.9111999999441,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-2",
+    "family": "v3-programming-family-3",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-2",
+    "family": "v3-programming-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 532.9111999999441,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-2",
+    "family": "v3-programming-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 532.9111999999441,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-2",
+    "family": "v3-programming-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3179
+  },
+  {
+    "id": "v3-programming-3-3",
+    "family": "v3-programming-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 295.0951000000259,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-3",
+    "family": "v3-programming-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 1936.8792000000212,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-3",
+    "family": "v3-programming-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 614.2039999999724,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-3",
+    "family": "v3-programming-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 295.0951000000259,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-3",
+    "family": "v3-programming-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 295.0951000000259,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-3",
+    "family": "v3-programming-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 295.0951000000259,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-3",
+    "family": "v3-programming-family-3",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-3",
+    "family": "v3-programming-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 614.2039999999724,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-3",
+    "family": "v3-programming-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 614.2039999999724,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-3-3",
+    "family": "v3-programming-family-3",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3551
+  },
+  {
+    "id": "v3-programming-4-0",
+    "family": "v3-programming-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 376.32299999995666,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-0",
+    "family": "v3-programming-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 689.3746000000647,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-0",
+    "family": "v3-programming-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 520.2520999996523,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-0",
+    "family": "v3-programming-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 376.32299999995666,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-0",
+    "family": "v3-programming-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 376.32299999995666,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-0",
+    "family": "v3-programming-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 376.32299999995666,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-0",
+    "family": "v3-programming-family-4",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-0",
+    "family": "v3-programming-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 520.2520999996523,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-0",
+    "family": "v3-programming-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 520.2520999996523,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-0",
+    "family": "v3-programming-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.316
+  },
+  {
+    "id": "v3-programming-4-1",
+    "family": "v3-programming-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 374.98299999992923,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-1",
+    "family": "v3-programming-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 3524.7382999998536,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-1",
+    "family": "v3-programming-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 415.3129999999692,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-1",
+    "family": "v3-programming-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 374.98299999992923,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-1",
+    "family": "v3-programming-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.0,
+    "latency": 374.98299999992923,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-1",
+    "family": "v3-programming-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 415.3129999999692,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-1",
+    "family": "v3-programming-family-4",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 415.3129999999692,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-1",
+    "family": "v3-programming-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 415.3129999999692,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-1",
+    "family": "v3-programming-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 415.3129999999692,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-1",
+    "family": "v3-programming-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": true,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3261
+  },
+  {
+    "id": "v3-programming-4-2",
+    "family": "v3-programming-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 382.31519999999364,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-2",
+    "family": "v3-programming-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2282.992800000102,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-2",
+    "family": "v3-programming-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 293.7704999999369,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-2",
+    "family": "v3-programming-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 382.31519999999364,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-2",
+    "family": "v3-programming-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 382.31519999999364,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-2",
+    "family": "v3-programming-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 382.31519999999364,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-2",
+    "family": "v3-programming-family-4",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-2",
+    "family": "v3-programming-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 293.7704999999369,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-2",
+    "family": "v3-programming-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 293.7704999999369,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-2",
+    "family": "v3-programming-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3274
+  },
+  {
+    "id": "v3-programming-4-3",
+    "family": "v3-programming-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 379.541700000118,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-3",
+    "family": "v3-programming-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2357.9600000000482,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-3",
+    "family": "v3-programming-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 375.06189999976414,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-3",
+    "family": "v3-programming-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 379.541700000118,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-3",
+    "family": "v3-programming-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 379.541700000118,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-3",
+    "family": "v3-programming-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 2357.9600000000482,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-3",
+    "family": "v3-programming-family-4",
+    "policy": "oracle",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-3",
+    "family": "v3-programming-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 375.06189999976414,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-3",
+    "family": "v3-programming-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": false,
+    "quality": 0.0,
+    "latency": 375.06189999976414,
+    "overhead": null
+  },
+  {
+    "id": "v3-programming-4-3",
+    "family": "v3-programming-family-4",
+    "policy": "adaptive",
+    "model": null,
+    "feasible": false,
+    "quality": null,
+    "latency": null,
+    "overhead": 0.3147
+  },
+  {
+    "id": "v3-summarization-3-0",
+    "family": "v3-summarization-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 667.4459999999272,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-0",
+    "family": "v3-summarization-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 953.9551000000301,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-0",
+    "family": "v3-summarization-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 2479.037199999766,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-0",
+    "family": "v3-summarization-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 667.4459999999272,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-0",
+    "family": "v3-summarization-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 667.4459999999272,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-0",
+    "family": "v3-summarization-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 667.4459999999272,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-0",
+    "family": "v3-summarization-family-3",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 667.4459999999272,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-0",
+    "family": "v3-summarization-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 667.4459999999272,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-0",
+    "family": "v3-summarization-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 667.4459999999272,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-0",
+    "family": "v3-summarization-family-3",
+    "policy": "adaptive",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 667.4459999999272,
+    "overhead": 0.4014
+  },
+  {
+    "id": "v3-summarization-3-1",
+    "family": "v3-summarization-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 618.6371000001145,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-1",
+    "family": "v3-summarization-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 991.0721999999623,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-1",
+    "family": "v3-summarization-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 1749.0391999999702,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-1",
+    "family": "v3-summarization-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 618.6371000001145,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-1",
+    "family": "v3-summarization-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 618.6371000001145,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-1",
+    "family": "v3-summarization-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 618.6371000001145,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-1",
+    "family": "v3-summarization-family-3",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 618.6371000001145,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-1",
+    "family": "v3-summarization-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 618.6371000001145,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-1",
+    "family": "v3-summarization-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 618.6371000001145,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-1",
+    "family": "v3-summarization-family-3",
+    "policy": "adaptive",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 618.6371000001145,
+    "overhead": 0.467
+  },
+  {
+    "id": "v3-summarization-3-2",
+    "family": "v3-summarization-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 622.5798999998915,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-2",
+    "family": "v3-summarization-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 912.9109000000426,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-2",
+    "family": "v3-summarization-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 1723.4169000003021,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-2",
+    "family": "v3-summarization-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 622.5798999998915,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-2",
+    "family": "v3-summarization-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 622.5798999998915,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-2",
+    "family": "v3-summarization-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 622.5798999998915,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-2",
+    "family": "v3-summarization-family-3",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 622.5798999998915,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-2",
+    "family": "v3-summarization-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 622.5798999998915,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-2",
+    "family": "v3-summarization-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 622.5798999998915,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-2",
+    "family": "v3-summarization-family-3",
+    "policy": "adaptive",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 622.5798999998915,
+    "overhead": 0.4096
+  },
+  {
+    "id": "v3-summarization-3-3",
+    "family": "v3-summarization-family-3",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 714.0658000000712,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-3",
+    "family": "v3-summarization-family-3",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 1014.86019999993,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-3",
+    "family": "v3-summarization-family-3",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 2088.905699999941,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-3",
+    "family": "v3-summarization-family-3",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 714.0658000000712,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-3",
+    "family": "v3-summarization-family-3",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 714.0658000000712,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-3",
+    "family": "v3-summarization-family-3",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 1014.86019999993,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-3",
+    "family": "v3-summarization-family-3",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 714.0658000000712,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-3",
+    "family": "v3-summarization-family-3",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 714.0658000000712,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-3",
+    "family": "v3-summarization-family-3",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 714.0658000000712,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-3-3",
+    "family": "v3-summarization-family-3",
+    "policy": "adaptive",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 0.8,
+    "latency": 714.0658000000712,
+    "overhead": 0.3965
+  },
+  {
+    "id": "v3-summarization-4-0",
+    "family": "v3-summarization-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 627.735199999961,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-0",
+    "family": "v3-summarization-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 1057.125299999825,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-0",
+    "family": "v3-summarization-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 2068.4854999999516,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-0",
+    "family": "v3-summarization-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 627.735199999961,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-0",
+    "family": "v3-summarization-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 627.735199999961,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-0",
+    "family": "v3-summarization-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 1057.125299999825,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-0",
+    "family": "v3-summarization-family-4",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 627.735199999961,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-0",
+    "family": "v3-summarization-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 627.735199999961,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-0",
+    "family": "v3-summarization-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 627.735199999961,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-0",
+    "family": "v3-summarization-family-4",
+    "policy": "adaptive",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 627.735199999961,
+    "overhead": 0.4592
+  },
+  {
+    "id": "v3-summarization-4-1",
+    "family": "v3-summarization-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 632.0091000000048,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-1",
+    "family": "v3-summarization-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 965.0067999998555,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-1",
+    "family": "v3-summarization-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 1765.6241999998201,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-1",
+    "family": "v3-summarization-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 632.0091000000048,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-1",
+    "family": "v3-summarization-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 632.0091000000048,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-1",
+    "family": "v3-summarization-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 965.0067999998555,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-1",
+    "family": "v3-summarization-family-4",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 632.0091000000048,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-1",
+    "family": "v3-summarization-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 632.0091000000048,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-1",
+    "family": "v3-summarization-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 632.0091000000048,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-1",
+    "family": "v3-summarization-family-4",
+    "policy": "adaptive",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 632.0091000000048,
+    "overhead": 0.4199
+  },
+  {
+    "id": "v3-summarization-4-2",
+    "family": "v3-summarization-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 495.17770000011296,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-2",
+    "family": "v3-summarization-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 1025.6844999998975,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-2",
+    "family": "v3-summarization-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 1784.0910999998414,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-2",
+    "family": "v3-summarization-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 495.17770000011296,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-2",
+    "family": "v3-summarization-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 495.17770000011296,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-2",
+    "family": "v3-summarization-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 1784.0910999998414,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-2",
+    "family": "v3-summarization-family-4",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 495.17770000011296,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-2",
+    "family": "v3-summarization-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 495.17770000011296,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-2",
+    "family": "v3-summarization-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 495.17770000011296,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-2",
+    "family": "v3-summarization-family-4",
+    "policy": "adaptive",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 495.17770000011296,
+    "overhead": 0.497
+  },
+  {
+    "id": "v3-summarization-4-3",
+    "family": "v3-summarization-family-4",
+    "policy": "ollama/qwen2.5:0.5b",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 558.3647000000838,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-3",
+    "family": "v3-summarization-family-4",
+    "policy": "ollama/qwen2.5:1.5b",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 1302.4069000000509,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-3",
+    "family": "v3-summarization-family-4",
+    "policy": "ollama/qwen2.5:3b",
+    "model": "ollama/qwen2.5:3b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 1904.2874000001575,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-3",
+    "family": "v3-summarization-family-4",
+    "policy": "cheapest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 558.3647000000838,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-3",
+    "family": "v3-summarization-family-4",
+    "policy": "fastest",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 558.3647000000838,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-3",
+    "family": "v3-summarization-family-4",
+    "policy": "uniform",
+    "model": "ollama/qwen2.5:1.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 1302.4069000000509,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-3",
+    "family": "v3-summarization-family-4",
+    "policy": "oracle",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 558.3647000000838,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-3",
+    "family": "v3-summarization-family-4",
+    "policy": "rule",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 558.3647000000838,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-3",
+    "family": "v3-summarization-family-4",
+    "policy": "quality",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 558.3647000000838,
+    "overhead": null
+  },
+  {
+    "id": "v3-summarization-4-3",
+    "family": "v3-summarization-family-4",
+    "policy": "adaptive",
+    "model": "ollama/qwen2.5:0.5b",
+    "feasible": true,
+    "quality": 1.0,
+    "latency": 558.3647000000838,
+    "overhead": 0.3979
+  }
+]

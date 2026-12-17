@@ -1,0 +1,75 @@
+
+> modelaxis-web@0.1.0 test:e2e
+> playwright test
+
+[WebServer] INFO:     Started server process [24852]
+[WebServer] INFO:     Waiting for application startup.
+[WebServer] INFO:     Application startup complete.
+[WebServer] INFO:     Uvicorn running on http://127.0.0.1:8401 (Press CTRL+C to quit)
+[WebServer] {"event": "http_request", "request_id": "e3685b0f4277411da0bfe6fe9a4173ee", "route": "/api/status", "method": "GET", "status": 200, "duration_ms": 17.66}
+[WebServer] (node:20916) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:30544) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:30732) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:30240) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:16072) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:25000) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:25140) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:14448) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:25992) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] ⚠ "next start" does not work with "output: standalone" configuration. Use "node .next/standalone/server.js" instead.
+
+Running 2 tests using 1 worker
+
+(node:10940) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] {"event": "http_request", "request_id": "605cbba2fccf469aa816d072a602c3df", "route": "/api/models", "method": "GET", "status": 200, "duration_ms": 3.53}
+  ok 1 [chromium] › tests\e2e\app.spec.ts:4:1 › public navigation, keyboard palette, themes and mobile layout (2.4s)
+[WebServer] {"event": "http_request", "request_id": "94ad570c0e4149c4bb0534ce486f3fad", "route": "/api/auth/options", "method": "GET", "status": 200, "duration_ms": 2.7}
+[WebServer] {"event": "http_request", "request_id": "30053d329951455ca40e251124dd9a03", "route": "/api/auth/register", "method": "POST", "status": 201, "duration_ms": 130.8}
+[WebServer] {"event": "http_request", "request_id": "0fc9336c112943ada71d7479b7433135", "route": "/api/workspaces", "method": "GET", "status": 200, "duration_ms": 17.44}
+[WebServer] {"event": "http_request", "request_id": "c9635d18ee814aa5ac497505ba6fbe4e", "route": "/api/me", "method": "GET", "status": 200, "duration_ms": 19.99}
+[WebServer] {"event": "http_request", "request_id": "dc2ffb81e8e145338e325c948f536100", "route": "/api/workspaces/{workspace_id}/overview", "method": "GET", "status": 200, "duration_ms": 28.29}
+[WebServer] {"event": "http_request", "request_id": "ca62d25b0e3f4bafb1ab4126611760ee", "route": "/api/workspaces/{workspace_id}/logs", "method": "GET", "status": 200, "duration_ms": 24.99}
+[WebServer] {"event": "http_request", "request_id": "d1ecaf9c9cd84b00a3a76e9e622c1a10", "route": "/api/workspaces", "method": "GET", "status": 200, "duration_ms": 9.43}
+[WebServer] {"event": "http_request", "request_id": "27eb1759f20e40e0bb4835dc5d526d3f", "route": "/api/workspaces", "method": "GET", "status": 200, "duration_ms": 7.76}
+[WebServer] {"event": "http_request", "request_id": "06af606fa953438d82c460210efb4433", "route": "/api/me", "method": "GET", "status": 200, "duration_ms": 7.34}
+[WebServer] {"event": "http_request", "request_id": "d0f9ff328ccb481d87bef7a8d12fd513", "route": "/api/workspaces/{workspace_id}/keys", "method": "GET", "status": 200, "duration_ms": 6.26}
+[WebServer] {"event": "http_request", "request_id": "b522a908a8c046dca07166f4de242116", "route": "/api/workspaces", "method": "GET", "status": 200, "duration_ms": 5.33}
+[WebServer] {"event": "http_request", "request_id": "5f794e55e969411bb3d2ba156807dd1e", "route": "/api/workspaces/{workspace_id}/keys", "method": "POST", "status": 201, "duration_ms": 21.2}
+[WebServer] {"event": "http_request", "request_id": "71a7dbf4daae47718090b251b5abef55", "route": "/api/workspaces/{workspace_id}/keys", "method": "GET", "status": 200, "duration_ms": 4.87}
+[WebServer] {"event": "http_request", "request_id": "24e0ffd47259469a93b4df45f331fc38", "route": "/api/workspaces", "method": "GET", "status": 200, "duration_ms": 5.7}
+[WebServer] {"event": "http_request", "request_id": "92033b08f13147a29c2063849dee20b6", "route": "/api/workspaces/{workspace_id}/keys/{key_id}", "method": "DELETE", "status": 204, "duration_ms": 18.65}
+[WebServer] {"event": "http_request", "request_id": "f4fe32b03c5149ab84996f8b22265ecd", "route": "/api/workspaces/{workspace_id}/keys", "method": "GET", "status": 200, "duration_ms": 6.68}
+[WebServer] {"event": "http_request", "request_id": "aca62ccbb1034a3595b3e517dd481492", "route": "/api/workspaces", "method": "GET", "status": 200, "duration_ms": 4.97}
+[WebServer] {"event": "http_request", "request_id": "5b271192ad464b819dfe600aaf6b1ab4", "route": "/api/me", "method": "GET", "status": 200, "duration_ms": 7.1}
+[WebServer] {"event": "http_request", "request_id": "de570dc96c9e4b4dad9b748c9f395378", "route": "/api/workspaces", "method": "GET", "status": 200, "duration_ms": 8.59}
+[WebServer] {"event": "http_request", "request_id": "2a3c188ce4ed42779f690d24b9b5b620", "route": "/api/models", "method": "GET", "status": 200, "duration_ms": 1.78}
+[WebServer] {"event": "http_request", "request_id": "e95281724cd8405283dc6a31ced26cc6", "route": "/api/workspaces", "method": "GET", "status": 200, "duration_ms": 5.3}
+[WebServer] {"event": "http_request", "request_id": "9ccdc8bc18494aef8c67ca3cd31fcfee", "route": "/fixture/v1/chat/completions", "method": "POST", "status": 200, "duration_ms": 76.33}
+[WebServer] {"event": "http_request", "request_id": "3f35f9596f51486a91085f47feaea91f", "route": "/v1/chat/completions", "method": "POST", "status": 200, "duration_ms": 267.95}
+[WebServer] {"event": "http_request", "request_id": "c6a56a36a81f455fb6a7eb245d378a3a", "route": "/fixture/v1/chat/completions", "method": "POST", "status": 200, "duration_ms": 89.86}
+[WebServer] {"event": "http_request", "request_id": "33e531bad13d469eb9f41427e58e00c6", "route": "/v1/chat/completions", "method": "POST", "status": 200, "duration_ms": 268.35}
+[WebServer] {"event": "http_request", "request_id": "fa9826a28ad342c4b9a531be4ed1a029", "route": "/api/workspaces/{workspace_id}/conversations", "method": "POST", "status": 201, "duration_ms": 41.95}
+[WebServer] {"event": "http_request", "request_id": "4d5cb046dc3f4abba21b54afc169c89f", "route": "/api/me", "method": "GET", "status": 200, "duration_ms": 8.26}
+[WebServer] {"event": "http_request", "request_id": "87d805d321c24897aeed1acaca46c62f", "route": "/api/workspaces", "method": "GET", "status": 200, "duration_ms": 9.52}
+[WebServer] {"event": "http_request", "request_id": "c495346b58554db489e0c3dffc3693c8", "route": "/api/workspaces/{workspace_id}/conversations", "method": "GET", "status": 200, "duration_ms": 8.33}
+[WebServer] {"event": "http_request", "request_id": "f86bf6d96648495a93309e58593257e9", "route": "/api/workspaces", "method": "GET", "status": 200, "duration_ms": 5.54}
+[WebServer] {"event": "http_request", "request_id": "e4ddbe20c94e400fb5d5071a7ea3e199", "route": "/api/workspaces/{workspace_id}/conversations/{conversation_id}", "method": "DELETE", "status": 204, "duration_ms": 14.45}
+[WebServer] {"event": "http_request", "request_id": "10bd62d98eeb4da09a0fa2d4b9d375c1", "route": "/api/workspaces/{workspace_id}/conversations", "method": "GET", "status": 200, "duration_ms": 7.65}
+[WebServer] {"event": "http_request", "request_id": "ec1d8f458ab740aba0afe27826d809c4", "route": "/api/workspaces", "method": "GET", "status": 200, "duration_ms": 5.23}
+[WebServer] {"event": "http_request", "request_id": "346d9411c73442d88267ac84d8eee9aa", "route": "/api/me", "method": "GET", "status": 200, "duration_ms": 9.35}
+[WebServer] {"event": "http_request", "request_id": "cf04d0e39467480ea5e5f12ba0d23c29", "route": "/api/workspaces", "method": "GET", "status": 200, "duration_ms": 10.4}
+[WebServer] {"event": "http_request", "request_id": "e28499cca58b4c159ddb087a0da749fc", "route": "/api/workspaces/{workspace_id}/logs", "method": "GET", "status": 200, "duration_ms": 5.59}
+[WebServer] {"event": "http_request", "request_id": "bb5755538f0347afb94ce214cc3143d9", "route": "/api/workspaces", "method": "GET", "status": 200, "duration_ms": 5.08}
+[WebServer] {"event": "http_request", "request_id": "baed1b06e26d46b2869f5f093db6c90e", "route": "/api/auth/logout", "method": "POST", "status": 204, "duration_ms": 22.62}
+[WebServer] {"event": "http_request", "request_id": "a13b190479984c99bb74bb80571a4f2c", "route": "/api/auth/options", "method": "GET", "status": 200, "duration_ms": 2.04}
+  ok 2 [chromium] › tests\e2e\app.spec.ts:61:1 › register, create and revoke a key, compare streams and save history (3.2s)

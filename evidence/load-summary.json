@@ -1,0 +1,89 @@
+{
+  "kind": "SIMULATED 20ms service, SQLite, no Redis",
+  "environment": "Windows-10-10.0.26300-SP0",
+  "phases": [
+    {
+      "concurrency": 1,
+      "requests": 60,
+      "successes": 60,
+      "duration_s": 6.726907299998857,
+      "requests_per_second": 8.91940342332504,
+      "p50_ms": 105.71980000167969,
+      "p95_ms": 184.33004000034995,
+      "p99_ms": 198.1439329981367
+    },
+    {
+      "concurrency": 10,
+      "requests": 60,
+      "successes": 60,
+      "duration_s": 3.65816640000412,
+      "requests_per_second": 16.40165958550503,
+      "p50_ms": 518.1098499997461,
+      "p95_ms": 976.5264549998391,
+      "p99_ms": 1038.1542740014263
+    },
+    {
+      "concurrency": 30,
+      "requests": 60,
+      "successes": 60,
+      "duration_s": 3.6075127000003704,
+      "requests_per_second": 16.631958080145868,
+      "p50_ms": 1585.3325000025507,
+      "p95_ms": 2073.012555000969,
+      "p99_ms": 2159.840079999558
+    }
+  ],
+  "controlled_outage_recovery": [
+    {
+      "status": 200,
+      "model": "ollama/stable",
+      "latency_ms": 685.1271000050474
+    },
+    {
+      "status": 200,
+      "model": "ollama/stable",
+      "latency_ms": 604.0604000008898
+    },
+    {
+      "status": 200,
+      "model": "ollama/stable",
+      "latency_ms": 555.810300000303
+    },
+    {
+      "status": 200,
+      "model": "ollama/stable",
+      "latency_ms": 598.0844999940018
+    },
+    {
+      "status": 200,
+      "model": "ollama/stable",
+      "latency_ms": 551.6337000008207
+    },
+    {
+      "status": 200,
+      "model": "ollama/stable",
+      "latency_ms": 624.1960000043036
+    },
+    {
+      "status": 200,
+      "model": "ollama/stable",
+      "latency_ms": 651.9716999973753
+    },
+    {
+      "status": 200,
+      "model": "ollama/stable",
+      "latency_ms": 575.8107000001473
+    },
+    {
+      "status": 200,
+      "model": "ollama/stable",
+      "latency_ms": 736.1473999990267
+    },
+    {
+      "status": 200,
+      "model": "ollama/stable",
+      "latency_ms": 628.7069999962114
+    }
+  ],
+  "limitations": "single-machine closed-loop load, no multi-node or long soak test"
+}

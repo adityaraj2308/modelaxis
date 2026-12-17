@@ -1,0 +1,3 @@
+{'concurrency': 1, 'requests': 60, 'successes': 60, 'duration_s': 5.365304999999353, 'requests_per_second': 11.182961639647186, 'p50_ms': 77.30559999981779, 'p95_ms': 150.3994349957793, 'p99_ms': 204.98201999842405}
+{'concurrency': 10, 'requests': 60, 'successes': 60, 'duration_s': 2.9517430999985663, 'requests_per_second': 20.326972221948836, 'p50_ms': 417.14649999994435, 'p95_ms': 794.9632899988501, 'p99_ms': 808.6592989992641}
+{'concurrency': 30, 'requests': 60, 'successes': 60, 'duration_s': 2.3139924999995856, 'requests_per_second': 25.929211092953302, 'p50_ms': 1023.9270999991277, 'p95_ms': 1228.9001450029898, 'p99_ms': 1281.8235769994499}

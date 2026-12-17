@@ -1,0 +1,206 @@
+{
+  "ollama/qwen2.5:0.5b": {
+    "served": 80,
+    "passed": 25,
+    "violations": 55,
+    "coverage95": [
+      0.9542,
+      1.0
+    ],
+    "violation95": [
+      0.5793,
+      0.7785
+    ],
+    "unnecessary": 0,
+    "latency_ms": [
+      440.9136,
+      2077.9812,
+      3037.7347
+    ],
+    "overhead_ms": null
+  },
+  "ollama/qwen2.5:1.5b": {
+    "served": 80,
+    "passed": 30,
+    "violations": 50,
+    "coverage95": [
+      0.9542,
+      1.0
+    ],
+    "violation95": [
+      0.5155,
+      0.7231
+    ],
+    "unnecessary": 0,
+    "latency_ms": [
+      858.2349,
+      7536.746,
+      9406.5441
+    ],
+    "overhead_ms": null
+  },
+  "ollama/qwen2.5:3b": {
+    "served": 80,
+    "passed": 46,
+    "violations": 34,
+    "coverage95": [
+      0.9542,
+      1.0
+    ],
+    "violation95": [
+      0.3226,
+      0.5343
+    ],
+    "unnecessary": 0,
+    "latency_ms": [
+      614.4879,
+      8282.9076,
+      10697.1247
+    ],
+    "overhead_ms": null
+  },
+  "cheapest": {
+    "served": 80,
+    "passed": 25,
+    "violations": 55,
+    "coverage95": [
+      0.9542,
+      1.0
+    ],
+    "violation95": [
+      0.5793,
+      0.7785
+    ],
+    "unnecessary": 0,
+    "latency_ms": [
+      440.9136,
+      2077.9812,
+      3037.7347
+    ],
+    "overhead_ms": null
+  },
+  "fastest": {
+    "served": 80,
+    "passed": 25,
+    "violations": 55,
+    "coverage95": [
+      0.9542,
+      1.0
+    ],
+    "violation95": [
+      0.5793,
+      0.7785
+    ],
+    "unnecessary": 0,
+    "latency_ms": [
+      440.9136,
+      2077.9812,
+      3037.7347
+    ],
+    "overhead_ms": null
+  },
+  "uniform": {
+    "served": 80,
+    "passed": 35,
+    "violations": 45,
+    "coverage95": [
+      0.9542,
+      1.0
+    ],
+    "violation95": [
+      0.4534,
+      0.6659
+    ],
+    "unnecessary": 0,
+    "latency_ms": [
+      568.8101,
+      7639.1236,
+      10271.6881
+    ],
+    "overhead_ms": null
+  },
+  "oracle": {
+    "served": 51,
+    "passed": 51,
+    "violations": 0,
+    "coverage95": [
+      0.5281,
+      0.7343
+    ],
+    "violation95": [
+      0.0,
+      0.07
+    ],
+    "unnecessary": 0,
+    "latency_ms": [
+      470.4092,
+      1911.0309,
+      2091.918
+    ],
+    "overhead_ms": null
+  },
+  "rule": {
+    "served": 80,
+    "passed": 33,
+    "violations": 47,
+    "coverage95": [
+      0.9542,
+      1.0
+    ],
+    "violation95": [
+      0.478,
+      0.6889
+    ],
+    "unnecessary": 0,
+    "latency_ms": [
+      548.7616,
+      2445.43,
+      10295.7814
+    ],
+    "overhead_ms": null
+  },
+  "quality": {
+    "served": 80,
+    "passed": 46,
+    "violations": 34,
+    "coverage95": [
+      0.9542,
+      1.0
+    ],
+    "violation95": [
+      0.3226,
+      0.5343
+    ],
+    "unnecessary": 0,
+    "latency_ms": [
+      602.3455,
+      8282.9076,
+      10697.1247
+    ],
+    "overhead_ms": null
+  },
+  "adaptive": {
+    "served": 8,
+    "passed": 8,
+    "violations": 0,
+    "coverage95": [
+      0.0515,
+      0.1851
+    ],
+    "violation95": [
+      0.0,
+      0.3244
+    ],
+    "unnecessary": 43,
+    "latency_ms": [
+      625.1575,
+      697.7489,
+      710.8024
+    ],
+    "overhead_ms": [
+      0.3721,
+      0.4718,
+      0.6683
+    ]
+  }
+}
