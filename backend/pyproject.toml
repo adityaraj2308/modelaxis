@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "modelaxis"
+version = "0.2.0"
+requires-python = ">=3.11"
+dependencies = ["certifi", "fastapi>=0.115,<1", "uvicorn[standard]>=0.30,<1", "sqlalchemy>=2.0,<3", "alembic>=1.13,<2", "psycopg[binary]>=3.2,<4", "httpx>=0.27,<1", "pydantic-settings>=2.6,<3", "argon2-cffi>=23,<26", "cryptography>=43", "redis>=5,<7", "celery>=5.4,<6", "scikit-learn>=1.5,<2", "pgvector>=0.3,<1", "prometheus-client>=0.26,<1"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10", "pytest-asyncio>=0.24,<2", "pytest-cov>=6,<8", "ruff>=0.9,<1"]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+

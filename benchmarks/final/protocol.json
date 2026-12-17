@@ -1,0 +1,16 @@
+{
+  "sha256": "834258ae97ac2884db546f3fa909dd6b5ba3c4d2d12a0475b4cac47095e0c0ad",
+  "floor": 0.7,
+  "coverage_target": 0.5,
+  "max_violation_rate": 0.1,
+  "temperature": 0,
+  "max_tokens": 32,
+  "exact": "strip casefold only",
+  "json": "parsed JSON equal type and value, object order irrelevant",
+  "unit": "family",
+  "bootstrap": 10000,
+  "seed": 71,
+  "primary": "balanced",
+  "comparator": "highest development success, matched accepted prompts",
+  "advantage": "report paired quality and latency differences with family bootstrap intervals; no superiority if quality loss or inconclusive"
+}

@@ -1,0 +1,40 @@
+lexical|Which word means rapid, swift or still?|swift|Choose a synonym for silent, noisy or quiet.|quiet
+tone|Label "What a wonderful surprise" as joy or anger.|joy|Classify "I am furious about the delay" as joy or anger.|anger
+security|Classify "send your password now" as safe or risky.|risky|Classify "use a unique password" as safe or risky.|safe
+biology|Is a fern a plant or animal?|plant|Is a penguin an animal or plant?|animal
+geography|Select the continent of Kenya from Asia or Africa.|Africa|Select the continent of Japan from Asia or Africa.|Asia
+grammar|Is quickly a noun or adverb?|adverb|Is bicycle usually a noun or adverb?|noun
+logic|If all singers hum and Jo sings, must Jo hum? Reply yes or no.|yes|If no blue bead is glass and X is a blue bead, is X glass? Reply yes or no.|no
+calendar|Does April have 31 days? Answer yes or no.|no|Does July have 31 days? Answer yes or no.|yes
+package|Extract only the version in release atlas@4.7.2 from the tag.|4.7.2|Extract the version from agent@1.0.8.|1.0.8
+speaker|Extract the speaker in "Priya: It is time".|Priya|Read just the speaker name in "Hugo: It is over".|Hugo
+ledger|Read the debit field from credit=63 debit=17 total=80.|17|Extract debit in debit=44 balance=51 credit=95.|44
+weatherdata|Extract the wind speed as a number from humidity 60%, wind 12 knots.|12|Read the numeric wind speed in wind 25 knots, rain 4 mm.|25
+path|Extract the filename from /tmp/logs/build.txt.|build.txt|Read the filename in /srv/api/items.csv.|items.csv
+pair|Extract the value paired with violet in violet:ivy, amber:sun.|ivy|Extract the value paired with violet in gold:leaf, violet:sky.|sky
+timezone|Read the time zone abbreviation in 07:15 UTC.|UTC|Extract the zone abbreviation from 11:32 GMT.|GMT
+bounds|Extract the upper bound from range 14 through 37.|37|Extract the upper bound in the inclusive range 6 to 23.|23
+jsonflag|Read the JSON field verified in {"verified":true,"age":30}.|true|Read the JSON field verified in {"age":21,"verified":false}.|false
+array|Read the second item in JSON ["ship","boat","raft"].|boat|Read the second item in JSON ["hill","ridge","peak"].|ridge
+schema|Return JSON with only the key ok set to true.|{"ok":true}|Return JSON with only the key ok set to false.|{"ok":false}
+list|Output a JSON array of the integers 3 then 9.|[3,9]|Output a JSON array of the integers 8 then 2.|[8,2]
+codecase|What does Python print for print("Ice".lower())?|ice|What does Python print for print("nova".upper())?|NOVA
+index|What does Python print for print("moon"[-1])?|n|What does Python print for print("storm"[0])?|s
+modulo|What does Python print for print(17 % 5)?|2|What does Python print for print(14 % 4)?|2
+length|What does Python print for print(len([2,2,8]))?|3|What does Python print for print(len("honey"))?|5
+time|Calculate minutes in three hours.|180|Calculate minutes in seven hours.|420
+square|Calculate the square of 13.|169|Calculate the square of 17.|289
+shopping|Calculate change from 50 after buying two books at 14 each.|22|Calculate change from 100 after buying four cups at 12 each.|52
+circle|Calculate the diameter given radius 7.|14|Calculate the diameter given radius 15.|30
+fraction|How many quarters make three wholes?|12|How many halves make nine wholes?|18
+signed|Calculate negative three plus eleven.|8|Calculate negative five plus seven.|2
+letters|Write exactly the first letter of lemon.|l|Write exactly the first letter of plum.|p
+repeat|Write exactly two copies of ha with no space.|haha|Write exactly three copies of yo with no spaces.|yoyoyo
+hyphen|Join pine and cone separated by a single hyphen.|pine-cone|Join red and fox separated by a single hyphen.|red-fox
+reverse|Return the reverse of the word pool.|loop|Return the reverse of the word star.|rats
+dining|Summarize in a single label, open or closed. Guests can now enter the cafe.|open|Summarize as open or closed. The library locked its doors for the night.|closed
+shipping|Summarize as sent or pending. The envelope is still on the desk.|pending|Summarize as sent or pending. The parcel was dispatched yesterday.|sent
+status|Summarize with one label, hired or rejected. We are pleased to offer you the job.|hired|Summarize as hired or rejected. We chose another candidate.|rejected
+sport|Summarize as win or loss. Our side scored three and theirs zero.|win|Summarize as win or loss. They beat us four to one.|loss
+general|Which planet is known for its prominent rings?|Saturn|Which planet is called the red planet?|Mars
+translation|Translate the Spanish word agua into English.|water|Translate the Spanish word gato into English.|cat

@@ -1,0 +1,562 @@
+[
+  {
+    "id": "lexical0",
+    "family": "lexical",
+    "prompt": "Which word means rapid, swift or still? Give only the answer, no explanation.",
+    "expected": "swift",
+    "grader": "exact"
+  },
+  {
+    "id": "lexical1",
+    "family": "lexical",
+    "prompt": "Choose a synonym for silent, noisy or quiet. Give only the answer, no explanation.",
+    "expected": "quiet",
+    "grader": "exact"
+  },
+  {
+    "id": "tone0",
+    "family": "tone",
+    "prompt": "Label \"What a wonderful surprise\" as joy or anger. Give only the answer, no explanation.",
+    "expected": "joy",
+    "grader": "exact"
+  },
+  {
+    "id": "tone1",
+    "family": "tone",
+    "prompt": "Classify \"I am furious about the delay\" as joy or anger. Give only the answer, no explanation.",
+    "expected": "anger",
+    "grader": "exact"
+  },
+  {
+    "id": "security0",
+    "family": "security",
+    "prompt": "Classify \"send your password now\" as safe or risky. Give only the answer, no explanation.",
+    "expected": "risky",
+    "grader": "exact"
+  },
+  {
+    "id": "security1",
+    "family": "security",
+    "prompt": "Classify \"use a unique password\" as safe or risky. Give only the answer, no explanation.",
+    "expected": "safe",
+    "grader": "exact"
+  },
+  {
+    "id": "biology0",
+    "family": "biology",
+    "prompt": "Is a fern a plant or animal? Give only the answer, no explanation.",
+    "expected": "plant",
+    "grader": "exact"
+  },
+  {
+    "id": "biology1",
+    "family": "biology",
+    "prompt": "Is a penguin an animal or plant? Give only the answer, no explanation.",
+    "expected": "animal",
+    "grader": "exact"
+  },
+  {
+    "id": "geography0",
+    "family": "geography",
+    "prompt": "Select the continent of Kenya from Asia or Africa. Give only the answer, no explanation.",
+    "expected": "Africa",
+    "grader": "exact"
+  },
+  {
+    "id": "geography1",
+    "family": "geography",
+    "prompt": "Select the continent of Japan from Asia or Africa. Give only the answer, no explanation.",
+    "expected": "Asia",
+    "grader": "exact"
+  },
+  {
+    "id": "grammar0",
+    "family": "grammar",
+    "prompt": "Is quickly a noun or adverb? Give only the answer, no explanation.",
+    "expected": "adverb",
+    "grader": "exact"
+  },
+  {
+    "id": "grammar1",
+    "family": "grammar",
+    "prompt": "Is bicycle usually a noun or adverb? Give only the answer, no explanation.",
+    "expected": "noun",
+    "grader": "exact"
+  },
+  {
+    "id": "logic0",
+    "family": "logic",
+    "prompt": "If all singers hum and Jo sings, must Jo hum? Reply yes or no. Give only the answer, no explanation.",
+    "expected": "yes",
+    "grader": "exact"
+  },
+  {
+    "id": "logic1",
+    "family": "logic",
+    "prompt": "If no blue bead is glass and X is a blue bead, is X glass? Reply yes or no. Give only the answer, no explanation.",
+    "expected": "no",
+    "grader": "exact"
+  },
+  {
+    "id": "calendar0",
+    "family": "calendar",
+    "prompt": "Does April have 31 days? Answer yes or no. Give only the answer, no explanation.",
+    "expected": "no",
+    "grader": "exact"
+  },
+  {
+    "id": "calendar1",
+    "family": "calendar",
+    "prompt": "Does July have 31 days? Answer yes or no. Give only the answer, no explanation.",
+    "expected": "yes",
+    "grader": "exact"
+  },
+  {
+    "id": "package0",
+    "family": "package",
+    "prompt": "Extract only the version in release atlas@4.7.2 from the tag. Give only the answer, no explanation.",
+    "expected": "4.7.2",
+    "grader": "exact"
+  },
+  {
+    "id": "package1",
+    "family": "package",
+    "prompt": "Extract the version from agent@1.0.8. Give only the answer, no explanation.",
+    "expected": "1.0.8",
+    "grader": "exact"
+  },
+  {
+    "id": "speaker0",
+    "family": "speaker",
+    "prompt": "Extract the speaker in \"Priya: It is time\". Give only the answer, no explanation.",
+    "expected": "Priya",
+    "grader": "exact"
+  },
+  {
+    "id": "speaker1",
+    "family": "speaker",
+    "prompt": "Read just the speaker name in \"Hugo: It is over\". Give only the answer, no explanation.",
+    "expected": "Hugo",
+    "grader": "exact"
+  },
+  {
+    "id": "ledger0",
+    "family": "ledger",
+    "prompt": "Read the debit field from credit=63 debit=17 total=80. Give only the answer, no explanation.",
+    "expected": "17",
+    "grader": "exact"
+  },
+  {
+    "id": "ledger1",
+    "family": "ledger",
+    "prompt": "Extract debit in debit=44 balance=51 credit=95. Give only the answer, no explanation.",
+    "expected": "44",
+    "grader": "exact"
+  },
+  {
+    "id": "weatherdata0",
+    "family": "weatherdata",
+    "prompt": "Extract the wind speed as a number from humidity 60%, wind 12 knots. Give only the answer, no explanation.",
+    "expected": "12",
+    "grader": "exact"
+  },
+  {
+    "id": "weatherdata1",
+    "family": "weatherdata",
+    "prompt": "Read the numeric wind speed in wind 25 knots, rain 4 mm. Give only the answer, no explanation.",
+    "expected": "25",
+    "grader": "exact"
+  },
+  {
+    "id": "path0",
+    "family": "path",
+    "prompt": "Extract the filename from /tmp/logs/build.txt. Give only the answer, no explanation.",
+    "expected": "build.txt",
+    "grader": "exact"
+  },
+  {
+    "id": "path1",
+    "family": "path",
+    "prompt": "Read the filename in /srv/api/items.csv. Give only the answer, no explanation.",
+    "expected": "items.csv",
+    "grader": "exact"
+  },
+  {
+    "id": "pair0",
+    "family": "pair",
+    "prompt": "Extract the value paired with violet in violet:ivy, amber:sun. Give only the answer, no explanation.",
+    "expected": "ivy",
+    "grader": "exact"
+  },
+  {
+    "id": "pair1",
+    "family": "pair",
+    "prompt": "Extract the value paired with violet in gold:leaf, violet:sky. Give only the answer, no explanation.",
+    "expected": "sky",
+    "grader": "exact"
+  },
+  {
+    "id": "timezone0",
+    "family": "timezone",
+    "prompt": "Read the time zone abbreviation in 07:15 UTC. Give only the answer, no explanation.",
+    "expected": "UTC",
+    "grader": "exact"
+  },
+  {
+    "id": "timezone1",
+    "family": "timezone",
+    "prompt": "Extract the zone abbreviation from 11:32 GMT. Give only the answer, no explanation.",
+    "expected": "GMT",
+    "grader": "exact"
+  },
+  {
+    "id": "bounds0",
+    "family": "bounds",
+    "prompt": "Extract the upper bound from range 14 through 37. Give only the answer, no explanation.",
+    "expected": "37",
+    "grader": "exact"
+  },
+  {
+    "id": "bounds1",
+    "family": "bounds",
+    "prompt": "Extract the upper bound in the inclusive range 6 to 23. Give only the answer, no explanation.",
+    "expected": "23",
+    "grader": "exact"
+  },
+  {
+    "id": "jsonflag0",
+    "family": "jsonflag",
+    "prompt": "Read the JSON field verified in {\"verified\":true,\"age\":30}. Give only the answer, no explanation.",
+    "expected": "true",
+    "grader": "exact"
+  },
+  {
+    "id": "jsonflag1",
+    "family": "jsonflag",
+    "prompt": "Read the JSON field verified in {\"age\":21,\"verified\":false}. Give only the answer, no explanation.",
+    "expected": "false",
+    "grader": "exact"
+  },
+  {
+    "id": "array0",
+    "family": "array",
+    "prompt": "Read the second item in JSON [\"ship\",\"boat\",\"raft\"]. Give only the answer, no explanation.",
+    "expected": "boat",
+    "grader": "exact"
+  },
+  {
+    "id": "array1",
+    "family": "array",
+    "prompt": "Read the second item in JSON [\"hill\",\"ridge\",\"peak\"]. Give only the answer, no explanation.",
+    "expected": "ridge",
+    "grader": "exact"
+  },
+  {
+    "id": "schema0",
+    "family": "schema",
+    "prompt": "Return JSON with only the key ok set to true. Give only the answer, no explanation.",
+    "expected": "{\"ok\":true}",
+    "grader": "json"
+  },
+  {
+    "id": "schema1",
+    "family": "schema",
+    "prompt": "Return JSON with only the key ok set to false. Give only the answer, no explanation.",
+    "expected": "{\"ok\":false}",
+    "grader": "json"
+  },
+  {
+    "id": "list0",
+    "family": "list",
+    "prompt": "Output a JSON array of the integers 3 then 9. Give only the answer, no explanation.",
+    "expected": "[3,9]",
+    "grader": "json"
+  },
+  {
+    "id": "list1",
+    "family": "list",
+    "prompt": "Output a JSON array of the integers 8 then 2. Give only the answer, no explanation.",
+    "expected": "[8,2]",
+    "grader": "json"
+  },
+  {
+    "id": "codecase0",
+    "family": "codecase",
+    "prompt": "What does Python print for print(\"Ice\".lower())? Give only the answer, no explanation.",
+    "expected": "ice",
+    "grader": "exact"
+  },
+  {
+    "id": "codecase1",
+    "family": "codecase",
+    "prompt": "What does Python print for print(\"nova\".upper())? Give only the answer, no explanation.",
+    "expected": "NOVA",
+    "grader": "exact"
+  },
+  {
+    "id": "index0",
+    "family": "index",
+    "prompt": "What does Python print for print(\"moon\"[-1])? Give only the answer, no explanation.",
+    "expected": "n",
+    "grader": "exact"
+  },
+  {
+    "id": "index1",
+    "family": "index",
+    "prompt": "What does Python print for print(\"storm\"[0])? Give only the answer, no explanation.",
+    "expected": "s",
+    "grader": "exact"
+  },
+  {
+    "id": "modulo0",
+    "family": "modulo",
+    "prompt": "What does Python print for print(17 % 5)? Give only the answer, no explanation.",
+    "expected": "2",
+    "grader": "exact"
+  },
+  {
+    "id": "modulo1",
+    "family": "modulo",
+    "prompt": "What does Python print for print(14 % 4)? Give only the answer, no explanation.",
+    "expected": "2",
+    "grader": "exact"
+  },
+  {
+    "id": "length0",
+    "family": "length",
+    "prompt": "What does Python print for print(len([2,2,8]))? Give only the answer, no explanation.",
+    "expected": "3",
+    "grader": "exact"
+  },
+  {
+    "id": "length1",
+    "family": "length",
+    "prompt": "What does Python print for print(len(\"honey\"))? Give only the answer, no explanation.",
+    "expected": "5",
+    "grader": "exact"
+  },
+  {
+    "id": "time0",
+    "family": "time",
+    "prompt": "Calculate minutes in three hours. Give only the answer, no explanation.",
+    "expected": "180",
+    "grader": "exact"
+  },
+  {
+    "id": "time1",
+    "family": "time",
+    "prompt": "Calculate minutes in seven hours. Give only the answer, no explanation.",
+    "expected": "420",
+    "grader": "exact"
+  },
+  {
+    "id": "square0",
+    "family": "square",
+    "prompt": "Calculate the square of 13. Give only the answer, no explanation.",
+    "expected": "169",
+    "grader": "exact"
+  },
+  {
+    "id": "square1",
+    "family": "square",
+    "prompt": "Calculate the square of 17. Give only the answer, no explanation.",
+    "expected": "289",
+    "grader": "exact"
+  },
+  {
+    "id": "shopping0",
+    "family": "shopping",
+    "prompt": "Calculate change from 50 after buying two books at 14 each. Give only the answer, no explanation.",
+    "expected": "22",
+    "grader": "exact"
+  },
+  {
+    "id": "shopping1",
+    "family": "shopping",
+    "prompt": "Calculate change from 100 after buying four cups at 12 each. Give only the answer, no explanation.",
+    "expected": "52",
+    "grader": "exact"
+  },
+  {
+    "id": "circle0",
+    "family": "circle",
+    "prompt": "Calculate the diameter given radius 7. Give only the answer, no explanation.",
+    "expected": "14",
+    "grader": "exact"
+  },
+  {
+    "id": "circle1",
+    "family": "circle",
+    "prompt": "Calculate the diameter given radius 15. Give only the answer, no explanation.",
+    "expected": "30",
+    "grader": "exact"
+  },
+  {
+    "id": "fraction0",
+    "family": "fraction",
+    "prompt": "How many quarters make three wholes? Give only the answer, no explanation.",
+    "expected": "12",
+    "grader": "exact"
+  },
+  {
+    "id": "fraction1",
+    "family": "fraction",
+    "prompt": "How many halves make nine wholes? Give only the answer, no explanation.",
+    "expected": "18",
+    "grader": "exact"
+  },
+  {
+    "id": "signed0",
+    "family": "signed",
+    "prompt": "Calculate negative three plus eleven. Give only the answer, no explanation.",
+    "expected": "8",
+    "grader": "exact"
+  },
+  {
+    "id": "signed1",
+    "family": "signed",
+    "prompt": "Calculate negative five plus seven. Give only the answer, no explanation.",
+    "expected": "2",
+    "grader": "exact"
+  },
+  {
+    "id": "letters0",
+    "family": "letters",
+    "prompt": "Write exactly the first letter of lemon. Give only the answer, no explanation.",
+    "expected": "l",
+    "grader": "exact"
+  },
+  {
+    "id": "letters1",
+    "family": "letters",
+    "prompt": "Write exactly the first letter of plum. Give only the answer, no explanation.",
+    "expected": "p",
+    "grader": "exact"
+  },
+  {
+    "id": "repeat0",
+    "family": "repeat",
+    "prompt": "Write exactly two copies of ha with no space. Give only the answer, no explanation.",
+    "expected": "haha",
+    "grader": "exact"
+  },
+  {
+    "id": "repeat1",
+    "family": "repeat",
+    "prompt": "Write exactly three copies of yo with no spaces. Give only the answer, no explanation.",
+    "expected": "yoyoyo",
+    "grader": "exact"
+  },
+  {
+    "id": "hyphen0",
+    "family": "hyphen",
+    "prompt": "Join pine and cone separated by a single hyphen. Give only the answer, no explanation.",
+    "expected": "pine-cone",
+    "grader": "exact"
+  },
+  {
+    "id": "hyphen1",
+    "family": "hyphen",
+    "prompt": "Join red and fox separated by a single hyphen. Give only the answer, no explanation.",
+    "expected": "red-fox",
+    "grader": "exact"
+  },
+  {
+    "id": "reverse0",
+    "family": "reverse",
+    "prompt": "Return the reverse of the word pool. Give only the answer, no explanation.",
+    "expected": "loop",
+    "grader": "exact"
+  },
+  {
+    "id": "reverse1",
+    "family": "reverse",
+    "prompt": "Return the reverse of the word star. Give only the answer, no explanation.",
+    "expected": "rats",
+    "grader": "exact"
+  },
+  {
+    "id": "dining0",
+    "family": "dining",
+    "prompt": "Summarize in a single label, open or closed. Guests can now enter the cafe. Give only the answer, no explanation.",
+    "expected": "open",
+    "grader": "exact"
+  },
+  {
+    "id": "dining1",
+    "family": "dining",
+    "prompt": "Summarize as open or closed. The library locked its doors for the night. Give only the answer, no explanation.",
+    "expected": "closed",
+    "grader": "exact"
+  },
+  {
+    "id": "shipping0",
+    "family": "shipping",
+    "prompt": "Summarize as sent or pending. The envelope is still on the desk. Give only the answer, no explanation.",
+    "expected": "pending",
+    "grader": "exact"
+  },
+  {
+    "id": "shipping1",
+    "family": "shipping",
+    "prompt": "Summarize as sent or pending. The parcel was dispatched yesterday. Give only the answer, no explanation.",
+    "expected": "sent",
+    "grader": "exact"
+  },
+  {
+    "id": "status0",
+    "family": "status",
+    "prompt": "Summarize with one label, hired or rejected. We are pleased to offer you the job. Give only the answer, no explanation.",
+    "expected": "hired",
+    "grader": "exact"
+  },
+  {
+    "id": "status1",
+    "family": "status",
+    "prompt": "Summarize as hired or rejected. We chose another candidate. Give only the answer, no explanation.",
+    "expected": "rejected",
+    "grader": "exact"
+  },
+  {
+    "id": "sport0",
+    "family": "sport",
+    "prompt": "Summarize as win or loss. Our side scored three and theirs zero. Give only the answer, no explanation.",
+    "expected": "win",
+    "grader": "exact"
+  },
+  {
+    "id": "sport1",
+    "family": "sport",
+    "prompt": "Summarize as win or loss. They beat us four to one. Give only the answer, no explanation.",
+    "expected": "loss",
+    "grader": "exact"
+  },
+  {
+    "id": "general0",
+    "family": "general",
+    "prompt": "Which planet is known for its prominent rings? Give only the answer, no explanation.",
+    "expected": "Saturn",
+    "grader": "exact"
+  },
+  {
+    "id": "general1",
+    "family": "general",
+    "prompt": "Which planet is called the red planet? Give only the answer, no explanation.",
+    "expected": "Mars",
+    "grader": "exact"
+  },
+  {
+    "id": "translation0",
+    "family": "translation",
+    "prompt": "Translate the Spanish word agua into English. Give only the answer, no explanation.",
+    "expected": "water",
+    "grader": "exact"
+  },
+  {
+    "id": "translation1",
+    "family": "translation",
+    "prompt": "Translate the Spanish word gato into English. Give only the answer, no explanation.",
+    "expected": "cat",
+    "grader": "exact"
+  }
+]

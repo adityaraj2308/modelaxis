@@ -1,0 +1,242 @@
+[
+  {
+    "group_id": "duration",
+    "prompt": "Calculate elapsed minutes from 09:13 to 10:05. Return only the answer.",
+    "expected": "52"
+  },
+  {
+    "group_id": "units",
+    "prompt": "Convert 13 kilobytes to bytes using decimal SI. Return only the answer.",
+    "expected": "13000"
+  },
+  {
+    "group_id": "ticket",
+    "prompt": "Extract the ticket code from 'closed [MX-13Z] by ops at noon'. Return only the answer.",
+    "expected": "MX-13Z"
+  },
+  {
+    "group_id": "record",
+    "prompt": "Given JSON {\"old\":13,\"new\":5}, read the new field. Return only the answer.",
+    "expected": "5"
+  },
+  {
+    "group_id": "parity",
+    "prompt": "Classify 13 as odd or even. Return only the answer.",
+    "expected": "odd"
+  },
+  {
+    "group_id": "copy",
+    "prompt": "Write exactly LIME13AX. Return only the answer.",
+    "expected": "LIME13AX"
+  },
+  {
+    "group_id": "suffix",
+    "prompt": "Extract the domain from contact0@box13.test. Return only the answer.",
+    "expected": "box13.test"
+  },
+  {
+    "group_id": "stock",
+    "prompt": "Calculate remaining stock after 5 of 13 packs ship. Return only the answer.",
+    "expected": "8"
+  },
+  {
+    "group_id": "duration",
+    "prompt": "Calculate elapsed minutes from 09:14 to 10:06. Return only the answer.",
+    "expected": "52"
+  },
+  {
+    "group_id": "units",
+    "prompt": "Convert 14 kilobytes to bytes using decimal SI. Return only the answer.",
+    "expected": "14000"
+  },
+  {
+    "group_id": "ticket",
+    "prompt": "Extract the ticket code from 'closed [MX-14Z] by ops at noon'. Return only the answer.",
+    "expected": "MX-14Z"
+  },
+  {
+    "group_id": "record",
+    "prompt": "Given JSON {\"old\":14,\"new\":6}, read the new field. Return only the answer.",
+    "expected": "6"
+  },
+  {
+    "group_id": "parity",
+    "prompt": "Classify 14 as odd or even. Return only the answer.",
+    "expected": "even"
+  },
+  {
+    "group_id": "copy",
+    "prompt": "Write exactly LIME14AX. Return only the answer.",
+    "expected": "LIME14AX"
+  },
+  {
+    "group_id": "suffix",
+    "prompt": "Extract the domain from contact1@box14.test. Return only the answer.",
+    "expected": "box14.test"
+  },
+  {
+    "group_id": "stock",
+    "prompt": "Calculate remaining stock after 6 of 14 packs ship. Return only the answer.",
+    "expected": "8"
+  },
+  {
+    "group_id": "duration",
+    "prompt": "Calculate elapsed minutes from 09:15 to 10:07. Return only the answer.",
+    "expected": "52"
+  },
+  {
+    "group_id": "units",
+    "prompt": "Convert 15 kilobytes to bytes using decimal SI. Return only the answer.",
+    "expected": "15000"
+  },
+  {
+    "group_id": "ticket",
+    "prompt": "Extract the ticket code from 'closed [MX-15Z] by ops at noon'. Return only the answer.",
+    "expected": "MX-15Z"
+  },
+  {
+    "group_id": "record",
+    "prompt": "Given JSON {\"old\":15,\"new\":7}, read the new field. Return only the answer.",
+    "expected": "7"
+  },
+  {
+    "group_id": "parity",
+    "prompt": "Classify 15 as odd or even. Return only the answer.",
+    "expected": "odd"
+  },
+  {
+    "group_id": "copy",
+    "prompt": "Write exactly LIME15AX. Return only the answer.",
+    "expected": "LIME15AX"
+  },
+  {
+    "group_id": "suffix",
+    "prompt": "Extract the domain from contact2@box15.test. Return only the answer.",
+    "expected": "box15.test"
+  },
+  {
+    "group_id": "stock",
+    "prompt": "Calculate remaining stock after 7 of 15 packs ship. Return only the answer.",
+    "expected": "8"
+  },
+  {
+    "group_id": "duration",
+    "prompt": "Calculate elapsed minutes from 09:16 to 10:08. Return only the answer.",
+    "expected": "52"
+  },
+  {
+    "group_id": "units",
+    "prompt": "Convert 16 kilobytes to bytes using decimal SI. Return only the answer.",
+    "expected": "16000"
+  },
+  {
+    "group_id": "ticket",
+    "prompt": "Extract the ticket code from 'closed [MX-16Z] by ops at noon'. Return only the answer.",
+    "expected": "MX-16Z"
+  },
+  {
+    "group_id": "record",
+    "prompt": "Given JSON {\"old\":16,\"new\":8}, read the new field. Return only the answer.",
+    "expected": "8"
+  },
+  {
+    "group_id": "parity",
+    "prompt": "Classify 16 as odd or even. Return only the answer.",
+    "expected": "even"
+  },
+  {
+    "group_id": "copy",
+    "prompt": "Write exactly LIME16AX. Return only the answer.",
+    "expected": "LIME16AX"
+  },
+  {
+    "group_id": "suffix",
+    "prompt": "Extract the domain from contact3@box16.test. Return only the answer.",
+    "expected": "box16.test"
+  },
+  {
+    "group_id": "stock",
+    "prompt": "Calculate remaining stock after 8 of 16 packs ship. Return only the answer.",
+    "expected": "8"
+  },
+  {
+    "group_id": "duration",
+    "prompt": "Calculate elapsed minutes from 09:17 to 10:09. Return only the answer.",
+    "expected": "52"
+  },
+  {
+    "group_id": "units",
+    "prompt": "Convert 17 kilobytes to bytes using decimal SI. Return only the answer.",
+    "expected": "17000"
+  },
+  {
+    "group_id": "ticket",
+    "prompt": "Extract the ticket code from 'closed [MX-17Z] by ops at noon'. Return only the answer.",
+    "expected": "MX-17Z"
+  },
+  {
+    "group_id": "record",
+    "prompt": "Given JSON {\"old\":17,\"new\":9}, read the new field. Return only the answer.",
+    "expected": "9"
+  },
+  {
+    "group_id": "parity",
+    "prompt": "Classify 17 as odd or even. Return only the answer.",
+    "expected": "odd"
+  },
+  {
+    "group_id": "copy",
+    "prompt": "Write exactly LIME17AX. Return only the answer.",
+    "expected": "LIME17AX"
+  },
+  {
+    "group_id": "suffix",
+    "prompt": "Extract the domain from contact4@box17.test. Return only the answer.",
+    "expected": "box17.test"
+  },
+  {
+    "group_id": "stock",
+    "prompt": "Calculate remaining stock after 9 of 17 packs ship. Return only the answer.",
+    "expected": "8"
+  },
+  {
+    "group_id": "duration",
+    "prompt": "Calculate elapsed minutes from 09:18 to 10:10. Return only the answer.",
+    "expected": "52"
+  },
+  {
+    "group_id": "units",
+    "prompt": "Convert 18 kilobytes to bytes using decimal SI. Return only the answer.",
+    "expected": "18000"
+  },
+  {
+    "group_id": "ticket",
+    "prompt": "Extract the ticket code from 'closed [MX-18Z] by ops at noon'. Return only the answer.",
+    "expected": "MX-18Z"
+  },
+  {
+    "group_id": "record",
+    "prompt": "Given JSON {\"old\":18,\"new\":10}, read the new field. Return only the answer.",
+    "expected": "10"
+  },
+  {
+    "group_id": "parity",
+    "prompt": "Classify 18 as odd or even. Return only the answer.",
+    "expected": "even"
+  },
+  {
+    "group_id": "copy",
+    "prompt": "Write exactly LIME18AX. Return only the answer.",
+    "expected": "LIME18AX"
+  },
+  {
+    "group_id": "suffix",
+    "prompt": "Extract the domain from contact5@box18.test. Return only the answer.",
+    "expected": "box18.test"
+  },
+  {
+    "group_id": "stock",
+    "prompt": "Calculate remaining stock after 10 of 18 packs ship. Return only the answer.",
+    "expected": "8"
+  }
+]

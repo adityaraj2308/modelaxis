@@ -1,0 +1,28 @@
+# Merge with compose.yaml. Isolated database, Redis DB, API port and provider fixture.
+services:
+  simulator:
+    image: modelaxis-api
+    profiles: [load]
+    volumes: ['./benchmarks:/benchmarks:ro']
+    command: [uvicorn, simulator:app, --app-dir, /benchmarks, --host, 0.0.0.0, --port, '9100']
+  load-migrate:
+    image: modelaxis-api
+    profiles: [load]
+    environment:
+      DATABASE_URL: postgresql+psycopg://modelaxis:${POSTGRES_PASSWORD}@database:5432/modelaxis_load
+    command: [alembic, upgrade, head]
+  load-api:
+    image: modelaxis-api
+    profiles: [load]
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://modelaxis:${POSTGRES_PASSWORD}@database:5432/modelaxis_load
+      REDIS_URL: redis://redis:6379/4
+      OLLAMA_URL: http://simulator:9100/v1
+      OLLAMA_MODELS: stable,outage
+      OPENAI_MODELS: ''
+      RATE_LIMIT: '100000'
+    ports: ['127.0.0.1:8002:8000']
+    depends_on:
+      load-migrate: {condition: service_completed_successfully}
+      simulator: {condition: service_started}

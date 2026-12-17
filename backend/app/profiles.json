@@ -1,0 +1,64 @@
+{
+  "ollama/qwen2.5:1.5b": {
+    "tasks": {
+      "general": [
+        34,
+        60
+      ],
+      "binary": [
+        28,
+        30
+      ]
+    },
+    "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+    "context": 2048,
+    "qualified": true,
+    "median_ms": 632.7376999979606,
+    "p95_ms": 1595.5555550008285,
+    "binary_ms": [
+      700.145650000195,
+      2442.9880049945423
+    ],
+    "evidence": "runs/summary.json + runs/qualify.jsonl",
+    "reliability": null
+  },
+  "ollama/qwen3:4b-instruct-2507-q4_K_M": {
+    "tasks": {
+      "general": [
+        55,
+        60
+      ],
+      "binary": [
+        26,
+        30
+      ]
+    },
+    "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+    "context": 2048,
+    "qualified": true,
+    "median_ms": 1885.7912000003125,
+    "p95_ms": 7926.876669998268,
+    "binary_ms": [
+      1125.1028000006045,
+      2229.1414450010025
+    ],
+    "evidence": "runs/summary.json + runs/qualify.jsonl",
+    "reliability": null
+  },
+  "ollama/llama3.2:3b": {
+    "tasks": {
+      "general": [
+        46,
+        60
+      ]
+    },
+    "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "context": 2048,
+    "qualified": true,
+    "median_ms": 1248.812599998928,
+    "p95_ms": 2987.6329900016567,
+    "binary_ms": null,
+    "evidence": "runs/summary.json + runs/qualify.jsonl",
+    "reliability": null
+  }
+}

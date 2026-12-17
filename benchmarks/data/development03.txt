@@ -1,0 +1,40 @@
+Classify a whale as mammal or fish.|mammal
+Which category fits a piano: instrument, vehicle or fruit?|instrument
+Label this review positive or negative: utterly disappointing.|negative
+Does Monday represent a weekday or weekend?|weekday
+Choose a topic label for a soccer match: art, sport or economics.|sport
+Classify Mars as planet or star.|planet
+Which season follows spring, winter or summer?|summer
+Select one of metal, plastic or wood for copper.|metal
+Is the language of bonjour French or German?|French
+Classify a sparrow as bird, insect or reptile.|bird
+Which direction is opposite east, north or west?|west
+Label the intent of "I want my money back" as refund or purchase.|refund
+Classify seven as prime or composite.|prime
+Is cotton a natural or synthetic fiber?|natural
+Does a thermometer measure speed, time or temperature?|temperature
+Select the larger unit, meter or centimeter.|meter
+Extract the city from 'Venue: Lisbon, Portugal'.|Lisbon
+Return the word inside brackets in a [navy] coat.|navy
+Extract only the month from March 16, 2020.|March
+Read the last token in red blue amber.|amber
+Extract the name after Dr. in Dr. Lin arrived.|Lin
+What is the first item of the list pear, peach, grape?|pear
+Extract port from host=box port=8080.|8080
+Read key x from JSON {"x":"ruby","y":"salt"}.|ruby
+Extract the currency code in 900 EUR.|EUR
+Return the word before river in green river valley.|green
+Extract the number of votes from Alice has 21 votes.|21
+Read the middle element of [ant, bee, fly].|bee
+Calculate 37 plus 8.|45
+Multiply 4 by 9.|36
+What is 16 divided by 2?|8
+How many wheels on three bicycles?|6
+Calculate the remainder of 11 divided by 5.|1
+A shop has 12 apples and sells 3. How many remain?|9
+What is twice nineteen?|38
+Calculate half of 48.|24
+Solve for x if x - 7 = 5.|12
+Calculate the area of a rectangle with sides 3 and 7.|21
+What is the average of 2 and 8?|5
+Calculate 30 percent of 100.|30

@@ -1,0 +1,25 @@
+{
+  "dataset_sha256": "8d7eeb4a632873c7b106e7b81fbc8679eb93015612b12f4f0f2c513038c4e10c",
+  "split_policy": "Previous families used for development training only; new families preassigned to validation/calibration/test before inference. No holdout-driven tuning.",
+  "sample_counts": {
+    "train": 100,
+    "validation": 20,
+    "calibration": 60,
+    "test": 80
+  },
+  "models": [
+    "ollama/qwen2.5:0.5b",
+    "ollama/qwen2.5:1.5b",
+    "ollama/qwen2.5:3b"
+  ],
+  "max_tokens": 128,
+  "temperature": 0,
+  "thresholds": [
+    0.3,
+    0.5,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "seed": 42
+}

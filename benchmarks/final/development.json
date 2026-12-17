@@ -1,0 +1,1378 @@
+[
+  {
+    "id": "prior-0",
+    "prompt": "Calculate elapsed minutes from 09:13 to 10:05. Return only the answer.",
+    "expected": "52",
+    "grader": "exact",
+    "family": "duration",
+    "partition": "train"
+  },
+  {
+    "id": "prior-1",
+    "prompt": "Convert 13 kilobytes to bytes using decimal SI. Return only the answer.",
+    "expected": "13000",
+    "grader": "exact",
+    "family": "units",
+    "partition": "train"
+  },
+  {
+    "id": "prior-2",
+    "prompt": "Extract the ticket code from 'closed [MX-13Z] by ops at noon'. Return only the answer.",
+    "expected": "MX-13Z",
+    "grader": "exact",
+    "family": "ticket",
+    "partition": "calibration"
+  },
+  {
+    "id": "prior-3",
+    "prompt": "Given JSON {\"old\":13,\"new\":5}, read the new field. Return only the answer.",
+    "expected": "5",
+    "grader": "exact",
+    "family": "record",
+    "partition": "validation"
+  },
+  {
+    "id": "prior-4",
+    "prompt": "Classify 13 as odd or even. Return only the answer.",
+    "expected": "odd",
+    "grader": "exact",
+    "family": "parity",
+    "partition": "validation"
+  },
+  {
+    "id": "prior-5",
+    "prompt": "Write exactly LIME13AX. Return only the answer.",
+    "expected": "LIME13AX",
+    "grader": "exact",
+    "family": "copy",
+    "partition": "test"
+  },
+  {
+    "id": "prior-6",
+    "prompt": "Extract the domain from contact0@box13.test. Return only the answer.",
+    "expected": "box13.test",
+    "grader": "exact",
+    "family": "suffix",
+    "partition": "train"
+  },
+  {
+    "id": "prior-7",
+    "prompt": "Calculate remaining stock after 5 of 13 packs ship. Return only the answer.",
+    "expected": "8",
+    "grader": "exact",
+    "family": "stock",
+    "partition": "calibration"
+  },
+  {
+    "id": "prior-8",
+    "prompt": "Calculate elapsed minutes from 09:14 to 10:06. Return only the answer.",
+    "expected": "52",
+    "grader": "exact",
+    "family": "duration",
+    "partition": "train"
+  },
+  {
+    "id": "prior-9",
+    "prompt": "Convert 14 kilobytes to bytes using decimal SI. Return only the answer.",
+    "expected": "14000",
+    "grader": "exact",
+    "family": "units",
+    "partition": "train"
+  },
+  {
+    "id": "prior-10",
+    "prompt": "Extract the ticket code from 'closed [MX-14Z] by ops at noon'. Return only the answer.",
+    "expected": "MX-14Z",
+    "grader": "exact",
+    "family": "ticket",
+    "partition": "calibration"
+  },
+  {
+    "id": "prior-11",
+    "prompt": "Given JSON {\"old\":14,\"new\":6}, read the new field. Return only the answer.",
+    "expected": "6",
+    "grader": "exact",
+    "family": "record",
+    "partition": "validation"
+  },
+  {
+    "id": "prior-12",
+    "prompt": "Classify 14 as odd or even. Return only the answer.",
+    "expected": "even",
+    "grader": "exact",
+    "family": "parity",
+    "partition": "validation"
+  },
+  {
+    "id": "prior-13",
+    "prompt": "Write exactly LIME14AX. Return only the answer.",
+    "expected": "LIME14AX",
+    "grader": "exact",
+    "family": "copy",
+    "partition": "test"
+  },
+  {
+    "id": "prior-14",
+    "prompt": "Extract the domain from contact1@box14.test. Return only the answer.",
+    "expected": "box14.test",
+    "grader": "exact",
+    "family": "suffix",
+    "partition": "train"
+  },
+  {
+    "id": "prior-15",
+    "prompt": "Calculate remaining stock after 6 of 14 packs ship. Return only the answer.",
+    "expected": "8",
+    "grader": "exact",
+    "family": "stock",
+    "partition": "calibration"
+  },
+  {
+    "id": "prior-16",
+    "prompt": "Calculate elapsed minutes from 09:15 to 10:07. Return only the answer.",
+    "expected": "52",
+    "grader": "exact",
+    "family": "duration",
+    "partition": "train"
+  },
+  {
+    "id": "prior-17",
+    "prompt": "Convert 15 kilobytes to bytes using decimal SI. Return only the answer.",
+    "expected": "15000",
+    "grader": "exact",
+    "family": "units",
+    "partition": "train"
+  },
+  {
+    "id": "prior-18",
+    "prompt": "Extract the ticket code from 'closed [MX-15Z] by ops at noon'. Return only the answer.",
+    "expected": "MX-15Z",
+    "grader": "exact",
+    "family": "ticket",
+    "partition": "calibration"
+  },
+  {
+    "id": "prior-19",
+    "prompt": "Given JSON {\"old\":15,\"new\":7}, read the new field. Return only the answer.",
+    "expected": "7",
+    "grader": "exact",
+    "family": "record",
+    "partition": "validation"
+  },
+  {
+    "id": "prior-20",
+    "prompt": "Classify 15 as odd or even. Return only the answer.",
+    "expected": "odd",
+    "grader": "exact",
+    "family": "parity",
+    "partition": "validation"
+  },
+  {
+    "id": "prior-21",
+    "prompt": "Write exactly LIME15AX. Return only the answer.",
+    "expected": "LIME15AX",
+    "grader": "exact",
+    "family": "copy",
+    "partition": "test"
+  },
+  {
+    "id": "prior-22",
+    "prompt": "Extract the domain from contact2@box15.test. Return only the answer.",
+    "expected": "box15.test",
+    "grader": "exact",
+    "family": "suffix",
+    "partition": "train"
+  },
+  {
+    "id": "prior-23",
+    "prompt": "Calculate remaining stock after 7 of 15 packs ship. Return only the answer.",
+    "expected": "8",
+    "grader": "exact",
+    "family": "stock",
+    "partition": "calibration"
+  },
+  {
+    "id": "prior-24",
+    "prompt": "Calculate elapsed minutes from 09:16 to 10:08. Return only the answer.",
+    "expected": "52",
+    "grader": "exact",
+    "family": "duration",
+    "partition": "train"
+  },
+  {
+    "id": "prior-25",
+    "prompt": "Convert 16 kilobytes to bytes using decimal SI. Return only the answer.",
+    "expected": "16000",
+    "grader": "exact",
+    "family": "units",
+    "partition": "train"
+  },
+  {
+    "id": "prior-26",
+    "prompt": "Extract the ticket code from 'closed [MX-16Z] by ops at noon'. Return only the answer.",
+    "expected": "MX-16Z",
+    "grader": "exact",
+    "family": "ticket",
+    "partition": "calibration"
+  },
+  {
+    "id": "prior-27",
+    "prompt": "Given JSON {\"old\":16,\"new\":8}, read the new field. Return only the answer.",
+    "expected": "8",
+    "grader": "exact",
+    "family": "record",
+    "partition": "validation"
+  },
+  {
+    "id": "prior-28",
+    "prompt": "Classify 16 as odd or even. Return only the answer.",
+    "expected": "even",
+    "grader": "exact",
+    "family": "parity",
+    "partition": "validation"
+  },
+  {
+    "id": "prior-29",
+    "prompt": "Write exactly LIME16AX. Return only the answer.",
+    "expected": "LIME16AX",
+    "grader": "exact",
+    "family": "copy",
+    "partition": "test"
+  },
+  {
+    "id": "prior-30",
+    "prompt": "Extract the domain from contact3@box16.test. Return only the answer.",
+    "expected": "box16.test",
+    "grader": "exact",
+    "family": "suffix",
+    "partition": "train"
+  },
+  {
+    "id": "prior-31",
+    "prompt": "Calculate remaining stock after 8 of 16 packs ship. Return only the answer.",
+    "expected": "8",
+    "grader": "exact",
+    "family": "stock",
+    "partition": "calibration"
+  },
+  {
+    "id": "prior-32",
+    "prompt": "Calculate elapsed minutes from 09:17 to 10:09. Return only the answer.",
+    "expected": "52",
+    "grader": "exact",
+    "family": "duration",
+    "partition": "train"
+  },
+  {
+    "id": "prior-33",
+    "prompt": "Convert 17 kilobytes to bytes using decimal SI. Return only the answer.",
+    "expected": "17000",
+    "grader": "exact",
+    "family": "units",
+    "partition": "train"
+  },
+  {
+    "id": "prior-34",
+    "prompt": "Extract the ticket code from 'closed [MX-17Z] by ops at noon'. Return only the answer.",
+    "expected": "MX-17Z",
+    "grader": "exact",
+    "family": "ticket",
+    "partition": "calibration"
+  },
+  {
+    "id": "prior-35",
+    "prompt": "Given JSON {\"old\":17,\"new\":9}, read the new field. Return only the answer.",
+    "expected": "9",
+    "grader": "exact",
+    "family": "record",
+    "partition": "validation"
+  },
+  {
+    "id": "prior-36",
+    "prompt": "Classify 17 as odd or even. Return only the answer.",
+    "expected": "odd",
+    "grader": "exact",
+    "family": "parity",
+    "partition": "validation"
+  },
+  {
+    "id": "prior-37",
+    "prompt": "Write exactly LIME17AX. Return only the answer.",
+    "expected": "LIME17AX",
+    "grader": "exact",
+    "family": "copy",
+    "partition": "test"
+  },
+  {
+    "id": "prior-38",
+    "prompt": "Extract the domain from contact4@box17.test. Return only the answer.",
+    "expected": "box17.test",
+    "grader": "exact",
+    "family": "suffix",
+    "partition": "train"
+  },
+  {
+    "id": "prior-39",
+    "prompt": "Calculate remaining stock after 9 of 17 packs ship. Return only the answer.",
+    "expected": "8",
+    "grader": "exact",
+    "family": "stock",
+    "partition": "calibration"
+  },
+  {
+    "id": "prior-40",
+    "prompt": "Calculate elapsed minutes from 09:18 to 10:10. Return only the answer.",
+    "expected": "52",
+    "grader": "exact",
+    "family": "duration",
+    "partition": "train"
+  },
+  {
+    "id": "prior-41",
+    "prompt": "Convert 18 kilobytes to bytes using decimal SI. Return only the answer.",
+    "expected": "18000",
+    "grader": "exact",
+    "family": "units",
+    "partition": "train"
+  },
+  {
+    "id": "prior-42",
+    "prompt": "Extract the ticket code from 'closed [MX-18Z] by ops at noon'. Return only the answer.",
+    "expected": "MX-18Z",
+    "grader": "exact",
+    "family": "ticket",
+    "partition": "calibration"
+  },
+  {
+    "id": "prior-43",
+    "prompt": "Given JSON {\"old\":18,\"new\":10}, read the new field. Return only the answer.",
+    "expected": "10",
+    "grader": "exact",
+    "family": "record",
+    "partition": "validation"
+  },
+  {
+    "id": "prior-44",
+    "prompt": "Classify 18 as odd or even. Return only the answer.",
+    "expected": "even",
+    "grader": "exact",
+    "family": "parity",
+    "partition": "validation"
+  },
+  {
+    "id": "prior-45",
+    "prompt": "Write exactly LIME18AX. Return only the answer.",
+    "expected": "LIME18AX",
+    "grader": "exact",
+    "family": "copy",
+    "partition": "test"
+  },
+  {
+    "id": "prior-46",
+    "prompt": "Extract the domain from contact5@box18.test. Return only the answer.",
+    "expected": "box18.test",
+    "grader": "exact",
+    "family": "suffix",
+    "partition": "train"
+  },
+  {
+    "id": "prior-47",
+    "prompt": "Calculate remaining stock after 10 of 18 packs ship. Return only the answer.",
+    "expected": "8",
+    "grader": "exact",
+    "family": "stock",
+    "partition": "calibration"
+  },
+  {
+    "id": "prior-48",
+    "prompt": "Classify a whale as mammal or fish. Output the answer only, without punctuation.",
+    "expected": "mammal",
+    "grader": "exact",
+    "family": "unit-0",
+    "partition": "train"
+  },
+  {
+    "id": "prior-49",
+    "prompt": "Which category fits a piano: instrument, vehicle or fruit? Output the answer only, without punctuation.",
+    "expected": "instrument",
+    "grader": "exact",
+    "family": "unit-1",
+    "partition": "validation"
+  },
+  {
+    "id": "prior-50",
+    "prompt": "Label this review positive or negative: utterly disappointing. Output the answer only, without punctuation.",
+    "expected": "negative",
+    "grader": "exact",
+    "family": "unit-2",
+    "partition": "calibration"
+  },
+  {
+    "id": "prior-51",
+    "prompt": "Does Monday represent a weekday or weekend? Output the answer only, without punctuation.",
+    "expected": "weekday",
+    "grader": "exact",
+    "family": "unit-3",
+    "partition": "train"
+  },
+  {
+    "id": "prior-52",
+    "prompt": "Choose a topic label for a soccer match: art, sport or economics. Output the answer only, without punctuation.",
+    "expected": "sport",
+    "grader": "exact",
+    "family": "unit-4",
+    "partition": "validation"
+  },
+  {
+    "id": "prior-53",
+    "prompt": "Classify Mars as planet or star. Output the answer only, without punctuation.",
+    "expected": "planet",
+    "grader": "exact",
+    "family": "unit-5",
+    "partition": "calibration"
+  },
+  {
+    "id": "prior-54",
+    "prompt": "Which season follows spring, winter or summer? Output the answer only, without punctuation.",
+    "expected": "summer",
+    "grader": "exact",
+    "family": "unit-6",
+    "partition": "train"
+  },
+  {
+    "id": "prior-55",
+    "prompt": "Select one of metal, plastic or wood for copper. Output the answer only, without punctuation.",
+    "expected": "metal",
+    "grader": "exact",
+    "family": "unit-7",
+    "partition": "validation"
+  },
+  {
+    "id": "prior-56",
+    "prompt": "Is the language of bonjour French or German? Output the answer only, without punctuation.",
+    "expected": "French",
+    "grader": "exact",
+    "family": "unit-8",
+    "partition": "calibration"
+  },
+  {
+    "id": "prior-57",
+    "prompt": "Classify a sparrow as bird, insect or reptile. Output the answer only, without punctuation.",
+    "expected": "bird",
+    "grader": "exact",
+    "family": "unit-9",
+    "partition": "train"
+  },
+  {
+    "id": "prior-58",
+    "prompt": "Which direction is opposite east, north or west? Output the answer only, without punctuation.",
+    "expected": "west",
+    "grader": "exact",
+    "family": "unit-10",
+    "partition": "validation"
+  },
+  {
+    "id": "prior-59",
+    "prompt": "Label the intent of \"I want my money back\" as refund or purchase. Output the answer only, without punctuation.",
+    "expected": "refund",
+    "grader": "exact",
+    "family": "unit-11",
+    "partition": "calibration"
+  },
+  {
+    "id": "prior-60",
+    "prompt": "Classify seven as prime or composite. Output the answer only, without punctuation.",
+    "expected": "prime",
+    "grader": "exact",
+    "family": "unit-12",
+    "partition": "train"
+  },
+  {
+    "id": "prior-61",
+    "prompt": "Is cotton a natural or synthetic fiber? Output the answer only, without punctuation.",
+    "expected": "natural",
+    "grader": "exact",
+    "family": "unit-13",
+    "partition": "validation"
+  },
+  {
+    "id": "prior-62",
+    "prompt": "Does a thermometer measure speed, time or temperature? Output the answer only, without punctuation.",
+    "expected": "temperature",
+    "grader": "exact",
+    "family": "unit-14",
+    "partition": "calibration"
+  },
+  {
+    "id": "prior-63",
+    "prompt": "Select the larger unit, meter or centimeter. Output the answer only, without punctuation.",
+    "expected": "meter",
+    "grader": "exact",
+    "family": "unit-15",
+    "partition": "train"
+  },
+  {
+    "id": "prior-64",
+    "prompt": "Extract the city from 'Venue: Lisbon, Portugal'. Output the answer only, without punctuation.",
+    "expected": "Lisbon",
+    "grader": "exact",
+    "family": "unit-16",
+    "partition": "validation"
+  },
+  {
+    "id": "prior-65",
+    "prompt": "Return the word inside brackets in a [navy] coat. Output the answer only, without punctuation.",
+    "expected": "navy",
+    "grader": "exact",
+    "family": "unit-17",
+    "partition": "calibration"
+  },
+  {
+    "id": "prior-66",
+    "prompt": "Extract only the month from March 16, 2020. Output the answer only, without punctuation.",
+    "expected": "March",
+    "grader": "exact",
+    "family": "unit-18",
+    "partition": "train"
+  },
+  {
+    "id": "prior-67",
+    "prompt": "Read the last token in red blue amber. Output the answer only, without punctuation.",
+    "expected": "amber",
+    "grader": "exact",
+    "family": "unit-19",
+    "partition": "validation"
+  },
+  {
+    "id": "prior-68",
+    "prompt": "Extract the name after Dr. in Dr. Lin arrived. Output the answer only, without punctuation.",
+    "expected": "Lin",
+    "grader": "exact",
+    "family": "unit-20",
+    "partition": "calibration"
+  },
+  {
+    "id": "prior-69",
+    "prompt": "What is the first item of the list pear, peach, grape? Output the answer only, without punctuation.",
+    "expected": "pear",
+    "grader": "exact",
+    "family": "unit-21",
+    "partition": "train"
+  },
+  {
+    "id": "prior-70",
+    "prompt": "Extract port from host=box port=8080. Output the answer only, without punctuation.",
+    "expected": "8080",
+    "grader": "exact",
+    "family": "unit-22",
+    "partition": "validation"
+  },
+  {
+    "id": "prior-71",
+    "prompt": "Read key x from JSON {\"x\":\"ruby\",\"y\":\"salt\"}. Output the answer only, without punctuation.",
+    "expected": "ruby",
+    "grader": "exact",
+    "family": "unit-23",
+    "partition": "calibration"
+  },
+  {
+    "id": "prior-72",
+    "prompt": "Extract the currency code in 900 EUR. Output the answer only, without punctuation.",
+    "expected": "EUR",
+    "grader": "exact",
+    "family": "unit-24",
+    "partition": "train"
+  },
+  {
+    "id": "prior-73",
+    "prompt": "Return the word before river in green river valley. Output the answer only, without punctuation.",
+    "expected": "green",
+    "grader": "exact",
+    "family": "unit-25",
+    "partition": "validation"
+  },
+  {
+    "id": "prior-74",
+    "prompt": "Extract the number of votes from Alice has 21 votes. Output the answer only, without punctuation.",
+    "expected": "21",
+    "grader": "exact",
+    "family": "unit-26",
+    "partition": "calibration"
+  },
+  {
+    "id": "prior-75",
+    "prompt": "Read the middle element of [ant, bee, fly]. Output the answer only, without punctuation.",
+    "expected": "bee",
+    "grader": "exact",
+    "family": "unit-27",
+    "partition": "train"
+  },
+  {
+    "id": "prior-76",
+    "prompt": "Calculate 37 plus 8. Output the answer only, without punctuation.",
+    "expected": "45",
+    "grader": "exact",
+    "family": "unit-28",
+    "partition": "validation"
+  },
+  {
+    "id": "prior-77",
+    "prompt": "Multiply 4 by 9. Output the answer only, without punctuation.",
+    "expected": "36",
+    "grader": "exact",
+    "family": "unit-29",
+    "partition": "calibration"
+  },
+  {
+    "id": "prior-78",
+    "prompt": "What is 16 divided by 2? Output the answer only, without punctuation.",
+    "expected": "8",
+    "grader": "exact",
+    "family": "unit-30",
+    "partition": "train"
+  },
+  {
+    "id": "prior-79",
+    "prompt": "How many wheels on three bicycles? Output the answer only, without punctuation.",
+    "expected": "6",
+    "grader": "exact",
+    "family": "unit-31",
+    "partition": "validation"
+  },
+  {
+    "id": "prior-80",
+    "prompt": "Calculate the remainder of 11 divided by 5. Output the answer only, without punctuation.",
+    "expected": "1",
+    "grader": "exact",
+    "family": "unit-32",
+    "partition": "calibration"
+  },
+  {
+    "id": "prior-81",
+    "prompt": "A shop has 12 apples and sells 3. How many remain? Output the answer only, without punctuation.",
+    "expected": "9",
+    "grader": "exact",
+    "family": "unit-33",
+    "partition": "train"
+  },
+  {
+    "id": "prior-82",
+    "prompt": "What is twice nineteen? Output the answer only, without punctuation.",
+    "expected": "38",
+    "grader": "exact",
+    "family": "unit-34",
+    "partition": "validation"
+  },
+  {
+    "id": "prior-83",
+    "prompt": "Calculate half of 48. Output the answer only, without punctuation.",
+    "expected": "24",
+    "grader": "exact",
+    "family": "unit-35",
+    "partition": "calibration"
+  },
+  {
+    "id": "prior-84",
+    "prompt": "Solve for x if x - 7 = 5. Output the answer only, without punctuation.",
+    "expected": "12",
+    "grader": "exact",
+    "family": "unit-36",
+    "partition": "train"
+  },
+  {
+    "id": "prior-85",
+    "prompt": "Calculate the area of a rectangle with sides 3 and 7. Output the answer only, without punctuation.",
+    "expected": "21",
+    "grader": "exact",
+    "family": "unit-37",
+    "partition": "validation"
+  },
+  {
+    "id": "prior-86",
+    "prompt": "What is the average of 2 and 8? Output the answer only, without punctuation.",
+    "expected": "5",
+    "grader": "exact",
+    "family": "unit-38",
+    "partition": "calibration"
+  },
+  {
+    "id": "prior-87",
+    "prompt": "Calculate 30 percent of 100. Output the answer only, without punctuation.",
+    "expected": "30",
+    "grader": "exact",
+    "family": "unit-39",
+    "partition": "train"
+  },
+  {
+    "id": "change-0",
+    "family": "setB-change",
+    "prompt": "A fare costs 17 coins. A passenger gives 21. How many coins are due back? Output the answer only, without punctuation.",
+    "expected": "4",
+    "grader": "exact",
+    "partition": "train"
+  },
+  {
+    "id": "capacity-0",
+    "family": "setB-capacity",
+    "prompt": "Calculate the number of full 4-seat cars needed to carry 17 riders. Include a partially filled last car. Output the answer only, without punctuation.",
+    "expected": "5",
+    "grader": "exact",
+    "partition": "validation"
+  },
+  {
+    "id": "queue-0",
+    "family": "setB-queue",
+    "prompt": "A batch starts with 17 builds. 4 finish and 6 more arrive. How many are outstanding? Output the answer only, without punctuation.",
+    "expected": "19",
+    "grader": "exact",
+    "partition": "calibration"
+  },
+  {
+    "id": "grid-0",
+    "family": "setB-grid",
+    "prompt": "Calculate seats in 4 rows of 6 after blocking 1 seats. Output the answer only, without punctuation.",
+    "expected": "23",
+    "grader": "exact",
+    "partition": "train"
+  },
+  {
+    "id": "routing-0",
+    "family": "setB-routing",
+    "prompt": "Classify this support ticket as invoice, login or delivery: My parcel arrived broken. Output the answer only, without punctuation.",
+    "expected": "delivery",
+    "grader": "exact",
+    "partition": "validation"
+  },
+  {
+    "id": "priority-0",
+    "family": "setB-priority",
+    "prompt": "Label an alert red if failures exceed 4, otherwise blue. There were 6 failures. Output the answer only, without punctuation.",
+    "expected": "red",
+    "grader": "exact",
+    "partition": "calibration"
+  },
+  {
+    "id": "material-0",
+    "family": "setB-material",
+    "prompt": "Classify granite at room temperature as liquid, solid or gas. Output the answer only, without punctuation.",
+    "expected": "solid",
+    "grader": "exact",
+    "partition": "train"
+  },
+  {
+    "id": "intent-0",
+    "family": "setB-intent",
+    "prompt": "Which speech act fits this line, request, apology or thanks? Much appreciated! Output the answer only, without punctuation.",
+    "expected": "thanks",
+    "grader": "exact",
+    "partition": "validation"
+  },
+  {
+    "id": "prefix-0",
+    "family": "setB-prefix",
+    "prompt": "Extract the letters before the slash in ox/17-4. Output the answer only, without punctuation.",
+    "expected": "ox",
+    "grader": "exact",
+    "partition": "calibration"
+  },
+  {
+    "id": "record-0",
+    "family": "setB-record",
+    "prompt": "Read the active alias in this registry: old=North, active=Aster, next=Vale. Output the answer only, without punctuation.",
+    "expected": "Aster",
+    "grader": "exact",
+    "partition": "train"
+  },
+  {
+    "id": "header-0",
+    "family": "setB-header",
+    "prompt": "Extract the value of retry from 'limit=17;retry=4;wait=6'. Output the answer only, without punctuation.",
+    "expected": "4",
+    "grader": "exact",
+    "partition": "validation"
+  },
+  {
+    "id": "nested-0",
+    "family": "setB-nested",
+    "prompt": "In JSON {\"team\":\"Aster\",\"job\":{\"owner\":\"ox\"}}, who owns the job? Output the answer only, without punctuation.",
+    "expected": "ox",
+    "grader": "exact",
+    "partition": "calibration"
+  },
+  {
+    "id": "incident-0",
+    "family": "setB-incident",
+    "prompt": "Summarize with one label: restored, ongoing or planned. Service has resumed after a restart. Output the answer only, without punctuation.",
+    "expected": "restored",
+    "grader": "exact",
+    "partition": "train"
+  },
+  {
+    "id": "trend-0",
+    "family": "setB-trend",
+    "prompt": "Condense this report to one word: falling, rising or flat. Shipments changed from 4 to 6. Output the answer only, without punctuation.",
+    "expected": "rising",
+    "grader": "exact",
+    "partition": "validation"
+  },
+  {
+    "id": "decision-0",
+    "family": "setB-decision",
+    "prompt": "Give a one-word summary using approved, delayed or denied. The board voted against the plan. Output the answer only, without punctuation.",
+    "expected": "denied",
+    "grader": "exact",
+    "partition": "calibration"
+  },
+  {
+    "id": "weather-0",
+    "family": "setB-weather",
+    "prompt": "Summarize with rain, snow or fog: Drizzle dampened the pavement. Output the answer only, without punctuation.",
+    "expected": "rain",
+    "grader": "exact",
+    "partition": "train"
+  },
+  {
+    "id": "change-1",
+    "family": "setB-change",
+    "prompt": "A fare costs 24 coins. A passenger gives 31. How many coins are due back? Output the answer only, without punctuation.",
+    "expected": "7",
+    "grader": "exact",
+    "partition": "train"
+  },
+  {
+    "id": "capacity-1",
+    "family": "setB-capacity",
+    "prompt": "Calculate the number of full 7-seat cars needed to carry 24 riders. Include a partially filled last car. Output the answer only, without punctuation.",
+    "expected": "4",
+    "grader": "exact",
+    "partition": "validation"
+  },
+  {
+    "id": "queue-1",
+    "family": "setB-queue",
+    "prompt": "A batch starts with 24 builds. 7 finish and 3 more arrive. How many are outstanding? Output the answer only, without punctuation.",
+    "expected": "20",
+    "grader": "exact",
+    "partition": "calibration"
+  },
+  {
+    "id": "grid-1",
+    "family": "setB-grid",
+    "prompt": "Calculate seats in 7 rows of 3 after blocking 2 seats. Output the answer only, without punctuation.",
+    "expected": "19",
+    "grader": "exact",
+    "partition": "train"
+  },
+  {
+    "id": "routing-1",
+    "family": "setB-routing",
+    "prompt": "Classify this support ticket as invoice, login or delivery: I cannot sign in. Output the answer only, without punctuation.",
+    "expected": "login",
+    "grader": "exact",
+    "partition": "validation"
+  },
+  {
+    "id": "priority-1",
+    "family": "setB-priority",
+    "prompt": "Label an alert red if failures exceed 7, otherwise blue. There were 3 failures. Output the answer only, without punctuation.",
+    "expected": "blue",
+    "grader": "exact",
+    "partition": "calibration"
+  },
+  {
+    "id": "material-1",
+    "family": "setB-material",
+    "prompt": "Classify oxygen at room temperature as liquid, solid or gas. Output the answer only, without punctuation.",
+    "expected": "gas",
+    "grader": "exact",
+    "partition": "train"
+  },
+  {
+    "id": "intent-1",
+    "family": "setB-intent",
+    "prompt": "Which speech act fits this line, request, apology or thanks? Please call again. Output the answer only, without punctuation.",
+    "expected": "request",
+    "grader": "exact",
+    "partition": "validation"
+  },
+  {
+    "id": "prefix-1",
+    "family": "setB-prefix",
+    "prompt": "Extract the letters before the slash in kiwi/24-7. Output the answer only, without punctuation.",
+    "expected": "kiwi",
+    "grader": "exact",
+    "partition": "calibration"
+  },
+  {
+    "id": "record-1",
+    "family": "setB-record",
+    "prompt": "Read the active alias in this registry: old=North, active=Beacon, next=Vale. Output the answer only, without punctuation.",
+    "expected": "Beacon",
+    "grader": "exact",
+    "partition": "train"
+  },
+  {
+    "id": "header-1",
+    "family": "setB-header",
+    "prompt": "Extract the value of retry from 'limit=24;retry=7;wait=3'. Output the answer only, without punctuation.",
+    "expected": "7",
+    "grader": "exact",
+    "partition": "validation"
+  },
+  {
+    "id": "nested-1",
+    "family": "setB-nested",
+    "prompt": "In JSON {\"team\":\"Beacon\",\"job\":{\"owner\":\"kiwi\"}}, who owns the job? Output the answer only, without punctuation.",
+    "expected": "kiwi",
+    "grader": "exact",
+    "partition": "calibration"
+  },
+  {
+    "id": "incident-1",
+    "family": "setB-incident",
+    "prompt": "Summarize with one label: restored, ongoing or planned. A restart is scheduled next week. Output the answer only, without punctuation.",
+    "expected": "planned",
+    "grader": "exact",
+    "partition": "train"
+  },
+  {
+    "id": "trend-1",
+    "family": "setB-trend",
+    "prompt": "Condense this report to one word: falling, rising or flat. Shipments changed from 7 to 3. Output the answer only, without punctuation.",
+    "expected": "falling",
+    "grader": "exact",
+    "partition": "validation"
+  },
+  {
+    "id": "decision-1",
+    "family": "setB-decision",
+    "prompt": "Give a one-word summary using approved, delayed or denied. The committee gave the green light. Output the answer only, without punctuation.",
+    "expected": "approved",
+    "grader": "exact",
+    "partition": "calibration"
+  },
+  {
+    "id": "weather-1",
+    "family": "setB-weather",
+    "prompt": "Summarize with rain, snow or fog: Flakes piled up on rooftops. Output the answer only, without punctuation.",
+    "expected": "snow",
+    "grader": "exact",
+    "partition": "train"
+  },
+  {
+    "id": "change-2",
+    "family": "setB-change",
+    "prompt": "A fare costs 39 coins. A passenger gives 47. How many coins are due back? Output the answer only, without punctuation.",
+    "expected": "8",
+    "grader": "exact",
+    "partition": "train"
+  },
+  {
+    "id": "capacity-2",
+    "family": "setB-capacity",
+    "prompt": "Calculate the number of full 8-seat cars needed to carry 39 riders. Include a partially filled last car. Output the answer only, without punctuation.",
+    "expected": "5",
+    "grader": "exact",
+    "partition": "validation"
+  },
+  {
+    "id": "queue-2",
+    "family": "setB-queue",
+    "prompt": "A batch starts with 39 builds. 8 finish and 5 more arrive. How many are outstanding? Output the answer only, without punctuation.",
+    "expected": "36",
+    "grader": "exact",
+    "partition": "calibration"
+  },
+  {
+    "id": "grid-2",
+    "family": "setB-grid",
+    "prompt": "Calculate seats in 8 rows of 5 after blocking 3 seats. Output the answer only, without punctuation.",
+    "expected": "37",
+    "grader": "exact",
+    "partition": "train"
+  },
+  {
+    "id": "routing-2",
+    "family": "setB-routing",
+    "prompt": "Classify this support ticket as invoice, login or delivery: There is a duplicate charge. Output the answer only, without punctuation.",
+    "expected": "invoice",
+    "grader": "exact",
+    "partition": "validation"
+  },
+  {
+    "id": "priority-2",
+    "family": "setB-priority",
+    "prompt": "Label an alert red if failures exceed 8, otherwise blue. There were 5 failures. Output the answer only, without punctuation.",
+    "expected": "blue",
+    "grader": "exact",
+    "partition": "calibration"
+  },
+  {
+    "id": "material-2",
+    "family": "setB-material",
+    "prompt": "Classify honey at room temperature as liquid, solid or gas. Output the answer only, without punctuation.",
+    "expected": "liquid",
+    "grader": "exact",
+    "partition": "train"
+  },
+  {
+    "id": "intent-2",
+    "family": "setB-intent",
+    "prompt": "Which speech act fits this line, request, apology or thanks? I regret my mistake. Output the answer only, without punctuation.",
+    "expected": "apology",
+    "grader": "exact",
+    "partition": "validation"
+  },
+  {
+    "id": "prefix-2",
+    "family": "setB-prefix",
+    "prompt": "Extract the letters before the slash in elm/39-8. Output the answer only, without punctuation.",
+    "expected": "elm",
+    "grader": "exact",
+    "partition": "calibration"
+  },
+  {
+    "id": "record-2",
+    "family": "setB-record",
+    "prompt": "Read the active alias in this registry: old=North, active=Cedar, next=Vale. Output the answer only, without punctuation.",
+    "expected": "Cedar",
+    "grader": "exact",
+    "partition": "train"
+  },
+  {
+    "id": "header-2",
+    "family": "setB-header",
+    "prompt": "Extract the value of retry from 'limit=39;retry=8;wait=5'. Output the answer only, without punctuation.",
+    "expected": "8",
+    "grader": "exact",
+    "partition": "validation"
+  },
+  {
+    "id": "nested-2",
+    "family": "setB-nested",
+    "prompt": "In JSON {\"team\":\"Cedar\",\"job\":{\"owner\":\"elm\"}}, who owns the job? Output the answer only, without punctuation.",
+    "expected": "elm",
+    "grader": "exact",
+    "partition": "calibration"
+  },
+  {
+    "id": "incident-2",
+    "family": "setB-incident",
+    "prompt": "Summarize with one label: restored, ongoing or planned. Users still see failures. Output the answer only, without punctuation.",
+    "expected": "ongoing",
+    "grader": "exact",
+    "partition": "train"
+  },
+  {
+    "id": "trend-2",
+    "family": "setB-trend",
+    "prompt": "Condense this report to one word: falling, rising or flat. Shipments changed from 8 to 5. Output the answer only, without punctuation.",
+    "expected": "falling",
+    "grader": "exact",
+    "partition": "validation"
+  },
+  {
+    "id": "decision-2",
+    "family": "setB-decision",
+    "prompt": "Give a one-word summary using approved, delayed or denied. A vote was pushed to July. Output the answer only, without punctuation.",
+    "expected": "delayed",
+    "grader": "exact",
+    "partition": "calibration"
+  },
+  {
+    "id": "weather-2",
+    "family": "setB-weather",
+    "prompt": "Summarize with rain, snow or fog: Mist obscured the entire road. Output the answer only, without punctuation.",
+    "expected": "fog",
+    "grader": "exact",
+    "partition": "train"
+  },
+  {
+    "id": "extra-0",
+    "family": "extra-0",
+    "prompt": "What does Python print for print(2+3)? Answer only.",
+    "expected": "5",
+    "grader": "exact",
+    "partition": "train"
+  },
+  {
+    "id": "extra-1",
+    "family": "extra-1",
+    "prompt": "In Python what is the output of print(max(6,9))? Answer only.",
+    "expected": "9",
+    "grader": "exact",
+    "partition": "validation"
+  },
+  {
+    "id": "extra-2",
+    "family": "extra-2",
+    "prompt": "Python output of print(int('12'))? Answer only.",
+    "expected": "12",
+    "grader": "exact",
+    "partition": "calibration"
+  },
+  {
+    "id": "extra-3",
+    "family": "extra-3",
+    "prompt": "In Python, give the output of print('abc'.count('a')). Answer only.",
+    "expected": "1",
+    "grader": "exact",
+    "partition": "train"
+  },
+  {
+    "id": "extra-4",
+    "family": "extra-4",
+    "prompt": "What does this Python code output: print(sum([4,5]))? Answer only.",
+    "expected": "9",
+    "grader": "exact",
+    "partition": "validation"
+  },
+  {
+    "id": "extra-5",
+    "family": "extra-5",
+    "prompt": "Predict Python output for print(2**4). Answer only.",
+    "expected": "16",
+    "grader": "exact",
+    "partition": "calibration"
+  },
+  {
+    "id": "extra-6",
+    "family": "extra-6",
+    "prompt": "Python output of print(sorted([3,1])[0])? Answer only.",
+    "expected": "1",
+    "grader": "exact",
+    "partition": "train"
+  },
+  {
+    "id": "extra-7",
+    "family": "extra-7",
+    "prompt": "What does Python evaluate 7 // 2 to? Answer only.",
+    "expected": "3",
+    "grader": "exact",
+    "partition": "validation"
+  },
+  {
+    "id": "extra-8",
+    "family": "extra-8",
+    "prompt": "In Python give the output of print(min([8,4])). Answer only.",
+    "expected": "4",
+    "grader": "exact",
+    "partition": "calibration"
+  },
+  {
+    "id": "extra-9",
+    "family": "extra-9",
+    "prompt": "Python prints what for print('ax'.replace('a','b'))? Answer only.",
+    "expected": "bx",
+    "grader": "exact",
+    "partition": "train"
+  },
+  {
+    "id": "extra-10",
+    "family": "extra-10",
+    "prompt": "Python output: print(abs(-3)) Answer only.",
+    "expected": "3",
+    "grader": "exact",
+    "partition": "validation"
+  },
+  {
+    "id": "extra-11",
+    "family": "extra-11",
+    "prompt": "What is printed by Python print(round(1.2))? Answer only.",
+    "expected": "1",
+    "grader": "exact",
+    "partition": "calibration"
+  },
+  {
+    "id": "extra-12",
+    "family": "extra-12",
+    "prompt": "Produce a JSON object containing name set to Max. Answer only.",
+    "expected": "{\"name\":\"Max\"}",
+    "grader": "json",
+    "partition": "train"
+  },
+  {
+    "id": "extra-13",
+    "family": "extra-13",
+    "prompt": "Serialize the single number 6 inside a JSON array. Answer only.",
+    "expected": "[6]",
+    "grader": "json",
+    "partition": "validation"
+  },
+  {
+    "id": "extra-14",
+    "family": "extra-14",
+    "prompt": "Respond with a JSON object whose field age is 32. Answer only.",
+    "expected": "{\"age\":32}",
+    "grader": "json",
+    "partition": "calibration"
+  },
+  {
+    "id": "extra-15",
+    "family": "extra-15",
+    "prompt": "Wrap the word ice inside a one-item JSON list. Answer only.",
+    "expected": "[\"ice\"]",
+    "grader": "json",
+    "partition": "train"
+  },
+  {
+    "id": "extra-16",
+    "family": "extra-16",
+    "prompt": "As JSON give a mapping of count to 10. Answer only.",
+    "expected": "{\"count\":10}",
+    "grader": "json",
+    "partition": "validation"
+  },
+  {
+    "id": "extra-17",
+    "family": "extra-17",
+    "prompt": "Output JSON for an empty dictionary. Answer only.",
+    "expected": "{}",
+    "grader": "json",
+    "partition": "calibration"
+  },
+  {
+    "id": "extra-18",
+    "family": "extra-18",
+    "prompt": "Write JSON representing a list with apple and pear in order. Answer only.",
+    "expected": "[\"apple\",\"pear\"]",
+    "grader": "json",
+    "partition": "train"
+  },
+  {
+    "id": "extra-19",
+    "family": "extra-19",
+    "prompt": "Encode the pair x equals 9 as JSON. Answer only.",
+    "expected": "{\"x\":9}",
+    "grader": "json",
+    "partition": "validation"
+  },
+  {
+    "id": "extra-20",
+    "family": "extra-20",
+    "prompt": "Return a JSON object with city equal to Oslo. Answer only.",
+    "expected": "{\"city\":\"Oslo\"}",
+    "grader": "json",
+    "partition": "calibration"
+  },
+  {
+    "id": "extra-21",
+    "family": "extra-21",
+    "prompt": "Give an empty array as JSON. Answer only.",
+    "expected": "[]",
+    "grader": "json",
+    "partition": "train"
+  },
+  {
+    "id": "extra-22",
+    "family": "extra-22",
+    "prompt": "Represent a status of ready as a JSON object using key status. Answer only.",
+    "expected": "{\"status\":\"ready\"}",
+    "grader": "json",
+    "partition": "validation"
+  },
+  {
+    "id": "extra-23",
+    "family": "extra-23",
+    "prompt": "Format a single boolean true inside a JSON array. Answer only.",
+    "expected": "[true]",
+    "grader": "json",
+    "partition": "calibration"
+  },
+  {
+    "id": "extra-24",
+    "family": "extra-24",
+    "prompt": "Write exactly sun. Answer only.",
+    "expected": "sun",
+    "grader": "exact",
+    "partition": "train"
+  },
+  {
+    "id": "extra-25",
+    "family": "extra-25",
+    "prompt": "Return the word following ice in ice cream. Answer only.",
+    "expected": "cream",
+    "grader": "exact",
+    "partition": "validation"
+  },
+  {
+    "id": "extra-26",
+    "family": "extra-26",
+    "prompt": "Reply with uppercase form of fox. Answer only.",
+    "expected": "FOX",
+    "grader": "exact",
+    "partition": "calibration"
+  },
+  {
+    "id": "extra-27",
+    "family": "extra-27",
+    "prompt": "Output exactly token blue. Answer only.",
+    "expected": "blue",
+    "grader": "exact",
+    "partition": "train"
+  },
+  {
+    "id": "extra-28",
+    "family": "extra-28",
+    "prompt": "Remove all spaces in b o o k. Answer only.",
+    "expected": "book",
+    "grader": "exact",
+    "partition": "validation"
+  },
+  {
+    "id": "extra-29",
+    "family": "extra-29",
+    "prompt": "What is the third word of long summer days? Answer only.",
+    "expected": "days",
+    "grader": "exact",
+    "partition": "calibration"
+  },
+  {
+    "id": "extra-30",
+    "family": "extra-30",
+    "prompt": "Return the word that comes after river in slow river runs. Answer only.",
+    "expected": "runs",
+    "grader": "exact",
+    "partition": "train"
+  },
+  {
+    "id": "extra-31",
+    "family": "extra-31",
+    "prompt": "Write exactly ZED without quotes. Answer only.",
+    "expected": "ZED",
+    "grader": "exact",
+    "partition": "validation"
+  },
+  {
+    "id": "extra-32",
+    "family": "extra-32",
+    "prompt": "Give the first letter of kite. Answer only.",
+    "expected": "k",
+    "grader": "exact",
+    "partition": "calibration"
+  },
+  {
+    "id": "extra-33",
+    "family": "extra-33",
+    "prompt": "Output exactly the word mint in lowercase. Answer only.",
+    "expected": "mint",
+    "grader": "exact",
+    "partition": "train"
+  },
+  {
+    "id": "extra-34",
+    "family": "extra-34",
+    "prompt": "Give the uppercase spelling of sea. Answer only.",
+    "expected": "SEA",
+    "grader": "exact",
+    "partition": "validation"
+  },
+  {
+    "id": "extra-35",
+    "family": "extra-35",
+    "prompt": "Write exactly 999. Answer only.",
+    "expected": "999",
+    "grader": "exact",
+    "partition": "calibration"
+  }
+]

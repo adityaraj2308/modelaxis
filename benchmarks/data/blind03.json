@@ -1,0 +1,290 @@
+[
+  {
+    "id": "change-0",
+    "family": "change",
+    "prompt": "A fare costs 17 coins. A passenger gives 21. How many coins are due back? Output the answer only, without punctuation.",
+    "expected": "4"
+  },
+  {
+    "id": "capacity-0",
+    "family": "capacity",
+    "prompt": "Calculate the number of full 4-seat cars needed to carry 17 riders. Include a partially filled last car. Output the answer only, without punctuation.",
+    "expected": "5"
+  },
+  {
+    "id": "queue-0",
+    "family": "queue",
+    "prompt": "A batch starts with 17 builds. 4 finish and 6 more arrive. How many are outstanding? Output the answer only, without punctuation.",
+    "expected": "19"
+  },
+  {
+    "id": "grid-0",
+    "family": "grid",
+    "prompt": "Calculate seats in 4 rows of 6 after blocking 1 seats. Output the answer only, without punctuation.",
+    "expected": "23"
+  },
+  {
+    "id": "routing-0",
+    "family": "routing",
+    "prompt": "Classify this support ticket as invoice, login or delivery: My parcel arrived broken. Output the answer only, without punctuation.",
+    "expected": "delivery"
+  },
+  {
+    "id": "priority-0",
+    "family": "priority",
+    "prompt": "Label an alert red if failures exceed 4, otherwise blue. There were 6 failures. Output the answer only, without punctuation.",
+    "expected": "red"
+  },
+  {
+    "id": "material-0",
+    "family": "material",
+    "prompt": "Classify granite at room temperature as liquid, solid or gas. Output the answer only, without punctuation.",
+    "expected": "solid"
+  },
+  {
+    "id": "intent-0",
+    "family": "intent",
+    "prompt": "Which speech act fits this line, request, apology or thanks? Much appreciated! Output the answer only, without punctuation.",
+    "expected": "thanks"
+  },
+  {
+    "id": "prefix-0",
+    "family": "prefix",
+    "prompt": "Extract the letters before the slash in ox/17-4. Output the answer only, without punctuation.",
+    "expected": "ox"
+  },
+  {
+    "id": "record-0",
+    "family": "record",
+    "prompt": "Read the active alias in this registry: old=North, active=Aster, next=Vale. Output the answer only, without punctuation.",
+    "expected": "Aster"
+  },
+  {
+    "id": "header-0",
+    "family": "header",
+    "prompt": "Extract the value of retry from 'limit=17;retry=4;wait=6'. Output the answer only, without punctuation.",
+    "expected": "4"
+  },
+  {
+    "id": "nested-0",
+    "family": "nested",
+    "prompt": "In JSON {\"team\":\"Aster\",\"job\":{\"owner\":\"ox\"}}, who owns the job? Output the answer only, without punctuation.",
+    "expected": "ox"
+  },
+  {
+    "id": "incident-0",
+    "family": "incident",
+    "prompt": "Summarize with one label: restored, ongoing or planned. Service has resumed after a restart. Output the answer only, without punctuation.",
+    "expected": "restored"
+  },
+  {
+    "id": "trend-0",
+    "family": "trend",
+    "prompt": "Condense this report to one word: falling, rising or flat. Shipments changed from 4 to 6. Output the answer only, without punctuation.",
+    "expected": "rising"
+  },
+  {
+    "id": "decision-0",
+    "family": "decision",
+    "prompt": "Give a one-word summary using approved, delayed or denied. The board voted against the plan. Output the answer only, without punctuation.",
+    "expected": "denied"
+  },
+  {
+    "id": "weather-0",
+    "family": "weather",
+    "prompt": "Summarize with rain, snow or fog: Drizzle dampened the pavement. Output the answer only, without punctuation.",
+    "expected": "rain"
+  },
+  {
+    "id": "change-1",
+    "family": "change",
+    "prompt": "A fare costs 24 coins. A passenger gives 31. How many coins are due back? Output the answer only, without punctuation.",
+    "expected": "7"
+  },
+  {
+    "id": "capacity-1",
+    "family": "capacity",
+    "prompt": "Calculate the number of full 7-seat cars needed to carry 24 riders. Include a partially filled last car. Output the answer only, without punctuation.",
+    "expected": "4"
+  },
+  {
+    "id": "queue-1",
+    "family": "queue",
+    "prompt": "A batch starts with 24 builds. 7 finish and 3 more arrive. How many are outstanding? Output the answer only, without punctuation.",
+    "expected": "20"
+  },
+  {
+    "id": "grid-1",
+    "family": "grid",
+    "prompt": "Calculate seats in 7 rows of 3 after blocking 2 seats. Output the answer only, without punctuation.",
+    "expected": "19"
+  },
+  {
+    "id": "routing-1",
+    "family": "routing",
+    "prompt": "Classify this support ticket as invoice, login or delivery: I cannot sign in. Output the answer only, without punctuation.",
+    "expected": "login"
+  },
+  {
+    "id": "priority-1",
+    "family": "priority",
+    "prompt": "Label an alert red if failures exceed 7, otherwise blue. There were 3 failures. Output the answer only, without punctuation.",
+    "expected": "blue"
+  },
+  {
+    "id": "material-1",
+    "family": "material",
+    "prompt": "Classify oxygen at room temperature as liquid, solid or gas. Output the answer only, without punctuation.",
+    "expected": "gas"
+  },
+  {
+    "id": "intent-1",
+    "family": "intent",
+    "prompt": "Which speech act fits this line, request, apology or thanks? Please call again. Output the answer only, without punctuation.",
+    "expected": "request"
+  },
+  {
+    "id": "prefix-1",
+    "family": "prefix",
+    "prompt": "Extract the letters before the slash in kiwi/24-7. Output the answer only, without punctuation.",
+    "expected": "kiwi"
+  },
+  {
+    "id": "record-1",
+    "family": "record",
+    "prompt": "Read the active alias in this registry: old=North, active=Beacon, next=Vale. Output the answer only, without punctuation.",
+    "expected": "Beacon"
+  },
+  {
+    "id": "header-1",
+    "family": "header",
+    "prompt": "Extract the value of retry from 'limit=24;retry=7;wait=3'. Output the answer only, without punctuation.",
+    "expected": "7"
+  },
+  {
+    "id": "nested-1",
+    "family": "nested",
+    "prompt": "In JSON {\"team\":\"Beacon\",\"job\":{\"owner\":\"kiwi\"}}, who owns the job? Output the answer only, without punctuation.",
+    "expected": "kiwi"
+  },
+  {
+    "id": "incident-1",
+    "family": "incident",
+    "prompt": "Summarize with one label: restored, ongoing or planned. A restart is scheduled next week. Output the answer only, without punctuation.",
+    "expected": "planned"
+  },
+  {
+    "id": "trend-1",
+    "family": "trend",
+    "prompt": "Condense this report to one word: falling, rising or flat. Shipments changed from 7 to 3. Output the answer only, without punctuation.",
+    "expected": "falling"
+  },
+  {
+    "id": "decision-1",
+    "family": "decision",
+    "prompt": "Give a one-word summary using approved, delayed or denied. The committee gave the green light. Output the answer only, without punctuation.",
+    "expected": "approved"
+  },
+  {
+    "id": "weather-1",
+    "family": "weather",
+    "prompt": "Summarize with rain, snow or fog: Flakes piled up on rooftops. Output the answer only, without punctuation.",
+    "expected": "snow"
+  },
+  {
+    "id": "change-2",
+    "family": "change",
+    "prompt": "A fare costs 39 coins. A passenger gives 47. How many coins are due back? Output the answer only, without punctuation.",
+    "expected": "8"
+  },
+  {
+    "id": "capacity-2",
+    "family": "capacity",
+    "prompt": "Calculate the number of full 8-seat cars needed to carry 39 riders. Include a partially filled last car. Output the answer only, without punctuation.",
+    "expected": "5"
+  },
+  {
+    "id": "queue-2",
+    "family": "queue",
+    "prompt": "A batch starts with 39 builds. 8 finish and 5 more arrive. How many are outstanding? Output the answer only, without punctuation.",
+    "expected": "36"
+  },
+  {
+    "id": "grid-2",
+    "family": "grid",
+    "prompt": "Calculate seats in 8 rows of 5 after blocking 3 seats. Output the answer only, without punctuation.",
+    "expected": "37"
+  },
+  {
+    "id": "routing-2",
+    "family": "routing",
+    "prompt": "Classify this support ticket as invoice, login or delivery: There is a duplicate charge. Output the answer only, without punctuation.",
+    "expected": "invoice"
+  },
+  {
+    "id": "priority-2",
+    "family": "priority",
+    "prompt": "Label an alert red if failures exceed 8, otherwise blue. There were 5 failures. Output the answer only, without punctuation.",
+    "expected": "blue"
+  },
+  {
+    "id": "material-2",
+    "family": "material",
+    "prompt": "Classify honey at room temperature as liquid, solid or gas. Output the answer only, without punctuation.",
+    "expected": "liquid"
+  },
+  {
+    "id": "intent-2",
+    "family": "intent",
+    "prompt": "Which speech act fits this line, request, apology or thanks? I regret my mistake. Output the answer only, without punctuation.",
+    "expected": "apology"
+  },
+  {
+    "id": "prefix-2",
+    "family": "prefix",
+    "prompt": "Extract the letters before the slash in elm/39-8. Output the answer only, without punctuation.",
+    "expected": "elm"
+  },
+  {
+    "id": "record-2",
+    "family": "record",
+    "prompt": "Read the active alias in this registry: old=North, active=Cedar, next=Vale. Output the answer only, without punctuation.",
+    "expected": "Cedar"
+  },
+  {
+    "id": "header-2",
+    "family": "header",
+    "prompt": "Extract the value of retry from 'limit=39;retry=8;wait=5'. Output the answer only, without punctuation.",
+    "expected": "8"
+  },
+  {
+    "id": "nested-2",
+    "family": "nested",
+    "prompt": "In JSON {\"team\":\"Cedar\",\"job\":{\"owner\":\"elm\"}}, who owns the job? Output the answer only, without punctuation.",
+    "expected": "elm"
+  },
+  {
+    "id": "incident-2",
+    "family": "incident",
+    "prompt": "Summarize with one label: restored, ongoing or planned. Users still see failures. Output the answer only, without punctuation.",
+    "expected": "ongoing"
+  },
+  {
+    "id": "trend-2",
+    "family": "trend",
+    "prompt": "Condense this report to one word: falling, rising or flat. Shipments changed from 8 to 5. Output the answer only, without punctuation.",
+    "expected": "falling"
+  },
+  {
+    "id": "decision-2",
+    "family": "decision",
+    "prompt": "Give a one-word summary using approved, delayed or denied. A vote was pushed to July. Output the answer only, without punctuation.",
+    "expected": "delayed"
+  },
+  {
+    "id": "weather-2",
+    "family": "weather",
+    "prompt": "Summarize with rain, snow or fog: Mist obscured the entire road. Output the answer only, without punctuation.",
+    "expected": "fog"
+  }
+]

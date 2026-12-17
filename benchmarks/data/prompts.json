@@ -1,0 +1,4517 @@
+[
+  {
+    "id": "knowledge-000",
+    "category": "knowledge",
+    "group_id": "knowledge-family-0",
+    "prompt": "What is the capital city of France? Answer with the city name only.",
+    "expected": "Paris",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-001",
+    "category": "knowledge",
+    "group_id": "knowledge-family-0",
+    "prompt": "What is the capital city of Japan? Answer with the city name only.",
+    "expected": "Tokyo",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-002",
+    "category": "knowledge",
+    "group_id": "knowledge-family-0",
+    "prompt": "What is the capital city of Italy? Answer with the city name only.",
+    "expected": "Rome",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-003",
+    "category": "knowledge",
+    "group_id": "knowledge-family-0",
+    "prompt": "What is the capital city of India? Answer with the city name only.",
+    "expected": "New Delhi",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-004",
+    "category": "knowledge",
+    "group_id": "knowledge-family-0",
+    "prompt": "What is the capital city of Canada? Answer with the city name only.",
+    "expected": "Ottawa",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-005",
+    "category": "knowledge",
+    "group_id": "knowledge-family-0",
+    "prompt": "What is the capital city of Spain? Answer with the city name only.",
+    "expected": "Madrid",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-006",
+    "category": "knowledge",
+    "group_id": "knowledge-family-0",
+    "prompt": "What is the capital city of Germany? Answer with the city name only.",
+    "expected": "Berlin",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-007",
+    "category": "knowledge",
+    "group_id": "knowledge-family-0",
+    "prompt": "What is the capital city of Brazil? Answer with the city name only.",
+    "expected": "Brasilia",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-008",
+    "category": "knowledge",
+    "group_id": "knowledge-family-0",
+    "prompt": "What is the capital city of Egypt? Answer with the city name only.",
+    "expected": "Cairo",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-009",
+    "category": "knowledge",
+    "group_id": "knowledge-family-0",
+    "prompt": "What is the capital city of Kenya? Answer with the city name only.",
+    "expected": "Nairobi",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-010",
+    "category": "knowledge",
+    "group_id": "knowledge-family-1",
+    "prompt": "Name the chemical symbol for this element: hydrogen. Reply with the symbol.",
+    "expected": "H",
+    "rubric": "exact_case"
+  },
+  {
+    "id": "knowledge-011",
+    "category": "knowledge",
+    "group_id": "knowledge-family-1",
+    "prompt": "Name the chemical symbol for this element: oxygen. Reply with the symbol.",
+    "expected": "O",
+    "rubric": "exact_case"
+  },
+  {
+    "id": "knowledge-012",
+    "category": "knowledge",
+    "group_id": "knowledge-family-1",
+    "prompt": "Name the chemical symbol for this element: carbon. Reply with the symbol.",
+    "expected": "C",
+    "rubric": "exact_case"
+  },
+  {
+    "id": "knowledge-013",
+    "category": "knowledge",
+    "group_id": "knowledge-family-1",
+    "prompt": "Name the chemical symbol for this element: nitrogen. Reply with the symbol.",
+    "expected": "N",
+    "rubric": "exact_case"
+  },
+  {
+    "id": "knowledge-014",
+    "category": "knowledge",
+    "group_id": "knowledge-family-1",
+    "prompt": "Name the chemical symbol for this element: helium. Reply with the symbol.",
+    "expected": "He",
+    "rubric": "exact_case"
+  },
+  {
+    "id": "knowledge-015",
+    "category": "knowledge",
+    "group_id": "knowledge-family-1",
+    "prompt": "Name the chemical symbol for this element: iron. Reply with the symbol.",
+    "expected": "Fe",
+    "rubric": "exact_case"
+  },
+  {
+    "id": "knowledge-016",
+    "category": "knowledge",
+    "group_id": "knowledge-family-1",
+    "prompt": "Name the chemical symbol for this element: gold. Reply with the symbol.",
+    "expected": "Au",
+    "rubric": "exact_case"
+  },
+  {
+    "id": "knowledge-017",
+    "category": "knowledge",
+    "group_id": "knowledge-family-1",
+    "prompt": "Name the chemical symbol for this element: silver. Reply with the symbol.",
+    "expected": "Ag",
+    "rubric": "exact_case"
+  },
+  {
+    "id": "knowledge-018",
+    "category": "knowledge",
+    "group_id": "knowledge-family-1",
+    "prompt": "Name the chemical symbol for this element: sodium. Reply with the symbol.",
+    "expected": "Na",
+    "rubric": "exact_case"
+  },
+  {
+    "id": "knowledge-019",
+    "category": "knowledge",
+    "group_id": "knowledge-family-1",
+    "prompt": "Name the chemical symbol for this element: calcium. Reply with the symbol.",
+    "expected": "Ca",
+    "rubric": "exact_case"
+  },
+  {
+    "id": "knowledge-020",
+    "category": "knowledge",
+    "group_id": "knowledge-family-2",
+    "prompt": "Name the planet described as closest to the Sun. Reply with its name.",
+    "expected": "Mercury",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-021",
+    "category": "knowledge",
+    "group_id": "knowledge-family-2",
+    "prompt": "Name the planet described as second from the Sun. Reply with its name.",
+    "expected": "Venus",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-022",
+    "category": "knowledge",
+    "group_id": "knowledge-family-2",
+    "prompt": "Name the planet described as third from the Sun. Reply with its name.",
+    "expected": "Earth",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-023",
+    "category": "knowledge",
+    "group_id": "knowledge-family-2",
+    "prompt": "Name the planet described as fourth from the Sun. Reply with its name.",
+    "expected": "Mars",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-024",
+    "category": "knowledge",
+    "group_id": "knowledge-family-2",
+    "prompt": "Name the planet described as fifth from the Sun. Reply with its name.",
+    "expected": "Jupiter",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-025",
+    "category": "knowledge",
+    "group_id": "knowledge-family-2",
+    "prompt": "Name the planet described as sixth from the Sun. Reply with its name.",
+    "expected": "Saturn",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-026",
+    "category": "knowledge",
+    "group_id": "knowledge-family-2",
+    "prompt": "Name the planet described as seventh from the Sun. Reply with its name.",
+    "expected": "Uranus",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-027",
+    "category": "knowledge",
+    "group_id": "knowledge-family-2",
+    "prompt": "Name the planet described as eighth from the Sun. Reply with its name.",
+    "expected": "Neptune",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-028",
+    "category": "knowledge",
+    "group_id": "knowledge-family-2",
+    "prompt": "Name the planet described as the largest in the solar system. Reply with its name.",
+    "expected": "Jupiter",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-029",
+    "category": "knowledge",
+    "group_id": "knowledge-family-2",
+    "prompt": "Name the planet described as the hottest on average. Reply with its name.",
+    "expected": "Venus",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-030",
+    "category": "knowledge",
+    "group_id": "knowledge-family-3",
+    "prompt": "Convert the binary number 11 to decimal. Answer only the number.",
+    "expected": "3",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-031",
+    "category": "knowledge",
+    "group_id": "knowledge-family-3",
+    "prompt": "Convert the binary number 100 to decimal. Answer only the number.",
+    "expected": "4",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-032",
+    "category": "knowledge",
+    "group_id": "knowledge-family-3",
+    "prompt": "Convert the binary number 101 to decimal. Answer only the number.",
+    "expected": "5",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-033",
+    "category": "knowledge",
+    "group_id": "knowledge-family-3",
+    "prompt": "Convert the binary number 110 to decimal. Answer only the number.",
+    "expected": "6",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-034",
+    "category": "knowledge",
+    "group_id": "knowledge-family-3",
+    "prompt": "Convert the binary number 111 to decimal. Answer only the number.",
+    "expected": "7",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-035",
+    "category": "knowledge",
+    "group_id": "knowledge-family-3",
+    "prompt": "Convert the binary number 1000 to decimal. Answer only the number.",
+    "expected": "8",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-036",
+    "category": "knowledge",
+    "group_id": "knowledge-family-3",
+    "prompt": "Convert the binary number 1001 to decimal. Answer only the number.",
+    "expected": "9",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-037",
+    "category": "knowledge",
+    "group_id": "knowledge-family-3",
+    "prompt": "Convert the binary number 1010 to decimal. Answer only the number.",
+    "expected": "10",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-038",
+    "category": "knowledge",
+    "group_id": "knowledge-family-3",
+    "prompt": "Convert the binary number 1011 to decimal. Answer only the number.",
+    "expected": "11",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-039",
+    "category": "knowledge",
+    "group_id": "knowledge-family-3",
+    "prompt": "Convert the binary number 1100 to decimal. Answer only the number.",
+    "expected": "12",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-040",
+    "category": "knowledge",
+    "group_id": "knowledge-family-4",
+    "prompt": "Name the opposite direction to north. Reply with one word.",
+    "expected": "south",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-041",
+    "category": "knowledge",
+    "group_id": "knowledge-family-4",
+    "prompt": "Name the opposite direction to south. Reply with one word.",
+    "expected": "north",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-042",
+    "category": "knowledge",
+    "group_id": "knowledge-family-4",
+    "prompt": "Name the opposite direction to east. Reply with one word.",
+    "expected": "west",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-043",
+    "category": "knowledge",
+    "group_id": "knowledge-family-4",
+    "prompt": "Name the opposite direction to west. Reply with one word.",
+    "expected": "east",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-044",
+    "category": "knowledge",
+    "group_id": "knowledge-family-4",
+    "prompt": "Name the opposite direction to northeast. Reply with one word.",
+    "expected": "southwest",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-045",
+    "category": "knowledge",
+    "group_id": "knowledge-family-4",
+    "prompt": "Name the opposite direction to northwest. Reply with one word.",
+    "expected": "southeast",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-046",
+    "category": "knowledge",
+    "group_id": "knowledge-family-4",
+    "prompt": "Name the opposite direction to southeast. Reply with one word.",
+    "expected": "northwest",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-047",
+    "category": "knowledge",
+    "group_id": "knowledge-family-4",
+    "prompt": "Name the opposite direction to southwest. Reply with one word.",
+    "expected": "northeast",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-048",
+    "category": "knowledge",
+    "group_id": "knowledge-family-4",
+    "prompt": "Name the opposite direction to up. Reply with one word.",
+    "expected": "down",
+    "rubric": "exact"
+  },
+  {
+    "id": "knowledge-049",
+    "category": "knowledge",
+    "group_id": "knowledge-family-4",
+    "prompt": "Name the opposite direction to down. Reply with one word.",
+    "expected": "up",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-000",
+    "category": "math",
+    "group_id": "math-family-0",
+    "prompt": "Calculate 11 + 20. Return only the integer.",
+    "expected": "31",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-001",
+    "category": "math",
+    "group_id": "math-family-0",
+    "prompt": "Calculate 18 + 8. Return only the integer.",
+    "expected": "26",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-002",
+    "category": "math",
+    "group_id": "math-family-0",
+    "prompt": "Calculate 25 + 4. Return only the integer.",
+    "expected": "29",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-003",
+    "category": "math",
+    "group_id": "math-family-0",
+    "prompt": "Calculate 32 + 3. Return only the integer.",
+    "expected": "35",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-004",
+    "category": "math",
+    "group_id": "math-family-0",
+    "prompt": "Calculate 39 + 9. Return only the integer.",
+    "expected": "48",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-005",
+    "category": "math",
+    "group_id": "math-family-0",
+    "prompt": "Calculate 46 + 11. Return only the integer.",
+    "expected": "57",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-006",
+    "category": "math",
+    "group_id": "math-family-0",
+    "prompt": "Calculate 53 + 4. Return only the integer.",
+    "expected": "57",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-007",
+    "category": "math",
+    "group_id": "math-family-0",
+    "prompt": "Calculate 60 + 9. Return only the integer.",
+    "expected": "69",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-008",
+    "category": "math",
+    "group_id": "math-family-0",
+    "prompt": "Calculate 67 + 5. Return only the integer.",
+    "expected": "72",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-009",
+    "category": "math",
+    "group_id": "math-family-0",
+    "prompt": "Calculate 74 + 14. Return only the integer.",
+    "expected": "88",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-010",
+    "category": "math",
+    "group_id": "math-family-1",
+    "prompt": "Multiply 12 by 10. Return only the result.",
+    "expected": "120",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-011",
+    "category": "math",
+    "group_id": "math-family-1",
+    "prompt": "Multiply 19 by 16. Return only the result.",
+    "expected": "304",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-012",
+    "category": "math",
+    "group_id": "math-family-1",
+    "prompt": "Multiply 26 by 13. Return only the result.",
+    "expected": "338",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-013",
+    "category": "math",
+    "group_id": "math-family-1",
+    "prompt": "Multiply 33 by 7. Return only the result.",
+    "expected": "231",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-014",
+    "category": "math",
+    "group_id": "math-family-1",
+    "prompt": "Multiply 40 by 13. Return only the result.",
+    "expected": "520",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-015",
+    "category": "math",
+    "group_id": "math-family-1",
+    "prompt": "Multiply 47 by 13. Return only the result.",
+    "expected": "611",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-016",
+    "category": "math",
+    "group_id": "math-family-1",
+    "prompt": "Multiply 54 by 8. Return only the result.",
+    "expected": "432",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-017",
+    "category": "math",
+    "group_id": "math-family-1",
+    "prompt": "Multiply 61 by 10. Return only the result.",
+    "expected": "610",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-018",
+    "category": "math",
+    "group_id": "math-family-1",
+    "prompt": "Multiply 68 by 4. Return only the result.",
+    "expected": "272",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-019",
+    "category": "math",
+    "group_id": "math-family-1",
+    "prompt": "Multiply 75 by 7. Return only the result.",
+    "expected": "525",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-020",
+    "category": "math",
+    "group_id": "math-family-2",
+    "prompt": "A shop has 32 items and sells 19. How many remain? Only the number.",
+    "expected": "13",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-021",
+    "category": "math",
+    "group_id": "math-family-2",
+    "prompt": "A shop has 29 items and sells 9. How many remain? Only the number.",
+    "expected": "20",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-022",
+    "category": "math",
+    "group_id": "math-family-2",
+    "prompt": "A shop has 34 items and sells 7. How many remain? Only the number.",
+    "expected": "27",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-023",
+    "category": "math",
+    "group_id": "math-family-2",
+    "prompt": "A shop has 50 items and sells 16. How many remain? Only the number.",
+    "expected": "34",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-024",
+    "category": "math",
+    "group_id": "math-family-2",
+    "prompt": "A shop has 55 items and sells 14. How many remain? Only the number.",
+    "expected": "41",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-025",
+    "category": "math",
+    "group_id": "math-family-2",
+    "prompt": "A shop has 58 items and sells 10. How many remain? Only the number.",
+    "expected": "48",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-026",
+    "category": "math",
+    "group_id": "math-family-2",
+    "prompt": "A shop has 74 items and sells 19. How many remain? Only the number.",
+    "expected": "55",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-027",
+    "category": "math",
+    "group_id": "math-family-2",
+    "prompt": "A shop has 71 items and sells 9. How many remain? Only the number.",
+    "expected": "62",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-028",
+    "category": "math",
+    "group_id": "math-family-2",
+    "prompt": "A shop has 81 items and sells 12. How many remain? Only the number.",
+    "expected": "69",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-029",
+    "category": "math",
+    "group_id": "math-family-2",
+    "prompt": "A shop has 79 items and sells 3. How many remain? Only the number.",
+    "expected": "76",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-030",
+    "category": "math",
+    "group_id": "math-family-3",
+    "prompt": "What is the remainder of 14 divided by 9? Only the number.",
+    "expected": "5",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-031",
+    "category": "math",
+    "group_id": "math-family-3",
+    "prompt": "What is the remainder of 21 divided by 3? Only the number.",
+    "expected": "0",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-032",
+    "category": "math",
+    "group_id": "math-family-3",
+    "prompt": "What is the remainder of 28 divided by 12? Only the number.",
+    "expected": "4",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-033",
+    "category": "math",
+    "group_id": "math-family-3",
+    "prompt": "What is the remainder of 35 divided by 14? Only the number.",
+    "expected": "7",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-034",
+    "category": "math",
+    "group_id": "math-family-3",
+    "prompt": "What is the remainder of 42 divided by 10? Only the number.",
+    "expected": "2",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-035",
+    "category": "math",
+    "group_id": "math-family-3",
+    "prompt": "What is the remainder of 49 divided by 4? Only the number.",
+    "expected": "1",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-036",
+    "category": "math",
+    "group_id": "math-family-3",
+    "prompt": "What is the remainder of 56 divided by 8? Only the number.",
+    "expected": "0",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-037",
+    "category": "math",
+    "group_id": "math-family-3",
+    "prompt": "What is the remainder of 63 divided by 20? Only the number.",
+    "expected": "3",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-038",
+    "category": "math",
+    "group_id": "math-family-3",
+    "prompt": "What is the remainder of 70 divided by 12? Only the number.",
+    "expected": "10",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-039",
+    "category": "math",
+    "group_id": "math-family-3",
+    "prompt": "What is the remainder of 77 divided by 8? Only the number.",
+    "expected": "5",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-040",
+    "category": "math",
+    "group_id": "math-family-4",
+    "prompt": "A rectangle has width 15 and height 17. Find its perimeter. Only the number.",
+    "expected": "64",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-041",
+    "category": "math",
+    "group_id": "math-family-4",
+    "prompt": "A rectangle has width 22 and height 14. Find its perimeter. Only the number.",
+    "expected": "72",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-042",
+    "category": "math",
+    "group_id": "math-family-4",
+    "prompt": "A rectangle has width 29 and height 16. Find its perimeter. Only the number.",
+    "expected": "90",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-043",
+    "category": "math",
+    "group_id": "math-family-4",
+    "prompt": "A rectangle has width 36 and height 6. Find its perimeter. Only the number.",
+    "expected": "84",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-044",
+    "category": "math",
+    "group_id": "math-family-4",
+    "prompt": "A rectangle has width 43 and height 10. Find its perimeter. Only the number.",
+    "expected": "106",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-045",
+    "category": "math",
+    "group_id": "math-family-4",
+    "prompt": "A rectangle has width 50 and height 6. Find its perimeter. Only the number.",
+    "expected": "112",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-046",
+    "category": "math",
+    "group_id": "math-family-4",
+    "prompt": "A rectangle has width 57 and height 9. Find its perimeter. Only the number.",
+    "expected": "132",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-047",
+    "category": "math",
+    "group_id": "math-family-4",
+    "prompt": "A rectangle has width 64 and height 19. Find its perimeter. Only the number.",
+    "expected": "166",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-048",
+    "category": "math",
+    "group_id": "math-family-4",
+    "prompt": "A rectangle has width 71 and height 19. Find its perimeter. Only the number.",
+    "expected": "180",
+    "rubric": "exact"
+  },
+  {
+    "id": "math-049",
+    "category": "math",
+    "group_id": "math-family-4",
+    "prompt": "A rectangle has width 78 and height 10. Find its perimeter. Only the number.",
+    "expected": "176",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-000",
+    "category": "logic",
+    "group_id": "logic-family-0",
+    "prompt": "All 11 daxes are green. Some green objects are round. Must every dax be round? Answer yes or no.",
+    "expected": "no",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-001",
+    "category": "logic",
+    "group_id": "logic-family-0",
+    "prompt": "All 18 daxes are green. Some green objects are round. Must every dax be round? Answer yes or no.",
+    "expected": "no",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-002",
+    "category": "logic",
+    "group_id": "logic-family-0",
+    "prompt": "All 25 daxes are green. Some green objects are round. Must every dax be round? Answer yes or no.",
+    "expected": "no",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-003",
+    "category": "logic",
+    "group_id": "logic-family-0",
+    "prompt": "All 32 daxes are green. Some green objects are round. Must every dax be round? Answer yes or no.",
+    "expected": "no",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-004",
+    "category": "logic",
+    "group_id": "logic-family-0",
+    "prompt": "All 39 daxes are green. Some green objects are round. Must every dax be round? Answer yes or no.",
+    "expected": "no",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-005",
+    "category": "logic",
+    "group_id": "logic-family-0",
+    "prompt": "All 46 daxes are green. Some green objects are round. Must every dax be round? Answer yes or no.",
+    "expected": "no",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-006",
+    "category": "logic",
+    "group_id": "logic-family-0",
+    "prompt": "All 53 daxes are green. Some green objects are round. Must every dax be round? Answer yes or no.",
+    "expected": "no",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-007",
+    "category": "logic",
+    "group_id": "logic-family-0",
+    "prompt": "All 60 daxes are green. Some green objects are round. Must every dax be round? Answer yes or no.",
+    "expected": "no",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-008",
+    "category": "logic",
+    "group_id": "logic-family-0",
+    "prompt": "All 67 daxes are green. Some green objects are round. Must every dax be round? Answer yes or no.",
+    "expected": "no",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-009",
+    "category": "logic",
+    "group_id": "logic-family-0",
+    "prompt": "All 74 daxes are green. Some green objects are round. Must every dax be round? Answer yes or no.",
+    "expected": "no",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-010",
+    "category": "logic",
+    "group_id": "logic-family-1",
+    "prompt": "If a lamp is on then a sensor reads high. The sensor reads low at minute 12. Can the lamp be on? Answer yes or no.",
+    "expected": "no",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-011",
+    "category": "logic",
+    "group_id": "logic-family-1",
+    "prompt": "If a lamp is on then a sensor reads high. The sensor reads low at minute 19. Can the lamp be on? Answer yes or no.",
+    "expected": "no",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-012",
+    "category": "logic",
+    "group_id": "logic-family-1",
+    "prompt": "If a lamp is on then a sensor reads high. The sensor reads low at minute 26. Can the lamp be on? Answer yes or no.",
+    "expected": "no",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-013",
+    "category": "logic",
+    "group_id": "logic-family-1",
+    "prompt": "If a lamp is on then a sensor reads high. The sensor reads low at minute 33. Can the lamp be on? Answer yes or no.",
+    "expected": "no",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-014",
+    "category": "logic",
+    "group_id": "logic-family-1",
+    "prompt": "If a lamp is on then a sensor reads high. The sensor reads low at minute 40. Can the lamp be on? Answer yes or no.",
+    "expected": "no",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-015",
+    "category": "logic",
+    "group_id": "logic-family-1",
+    "prompt": "If a lamp is on then a sensor reads high. The sensor reads low at minute 47. Can the lamp be on? Answer yes or no.",
+    "expected": "no",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-016",
+    "category": "logic",
+    "group_id": "logic-family-1",
+    "prompt": "If a lamp is on then a sensor reads high. The sensor reads low at minute 54. Can the lamp be on? Answer yes or no.",
+    "expected": "no",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-017",
+    "category": "logic",
+    "group_id": "logic-family-1",
+    "prompt": "If a lamp is on then a sensor reads high. The sensor reads low at minute 61. Can the lamp be on? Answer yes or no.",
+    "expected": "no",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-018",
+    "category": "logic",
+    "group_id": "logic-family-1",
+    "prompt": "If a lamp is on then a sensor reads high. The sensor reads low at minute 68. Can the lamp be on? Answer yes or no.",
+    "expected": "no",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-019",
+    "category": "logic",
+    "group_id": "logic-family-1",
+    "prompt": "If a lamp is on then a sensor reads high. The sensor reads low at minute 75. Can the lamp be on? Answer yes or no.",
+    "expected": "no",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-020",
+    "category": "logic",
+    "group_id": "logic-family-2",
+    "prompt": "Order these integers from smallest to largest: 13, 10, 23. Return a comma-separated list.",
+    "expected": "10,13,23",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-021",
+    "category": "logic",
+    "group_id": "logic-family-2",
+    "prompt": "Order these integers from smallest to largest: 20, 19, 39. Return a comma-separated list.",
+    "expected": "19,20,39",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-022",
+    "category": "logic",
+    "group_id": "logic-family-2",
+    "prompt": "Order these integers from smallest to largest: 27, 2, 29. Return a comma-separated list.",
+    "expected": "2,27,29",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-023",
+    "category": "logic",
+    "group_id": "logic-family-2",
+    "prompt": "Order these integers from smallest to largest: 34, 5, 39. Return a comma-separated list.",
+    "expected": "5,34,39",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-024",
+    "category": "logic",
+    "group_id": "logic-family-2",
+    "prompt": "Order these integers from smallest to largest: 41, 19, 60. Return a comma-separated list.",
+    "expected": "19,41,60",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-025",
+    "category": "logic",
+    "group_id": "logic-family-2",
+    "prompt": "Order these integers from smallest to largest: 48, 10, 58. Return a comma-separated list.",
+    "expected": "10,48,58",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-026",
+    "category": "logic",
+    "group_id": "logic-family-2",
+    "prompt": "Order these integers from smallest to largest: 55, 12, 67. Return a comma-separated list.",
+    "expected": "12,55,67",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-027",
+    "category": "logic",
+    "group_id": "logic-family-2",
+    "prompt": "Order these integers from smallest to largest: 62, 5, 67. Return a comma-separated list.",
+    "expected": "5,62,67",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-028",
+    "category": "logic",
+    "group_id": "logic-family-2",
+    "prompt": "Order these integers from smallest to largest: 69, 11, 80. Return a comma-separated list.",
+    "expected": "11,69,80",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-029",
+    "category": "logic",
+    "group_id": "logic-family-2",
+    "prompt": "Order these integers from smallest to largest: 76, 15, 91. Return a comma-separated list.",
+    "expected": "15,76,91",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-030",
+    "category": "logic",
+    "group_id": "logic-family-3",
+    "prompt": "A queue has 14 people before Lee and 7 after Lee. How many people are in the queue? Only the integer.",
+    "expected": "22",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-031",
+    "category": "logic",
+    "group_id": "logic-family-3",
+    "prompt": "A queue has 21 people before Lee and 16 after Lee. How many people are in the queue? Only the integer.",
+    "expected": "38",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-032",
+    "category": "logic",
+    "group_id": "logic-family-3",
+    "prompt": "A queue has 28 people before Lee and 2 after Lee. How many people are in the queue? Only the integer.",
+    "expected": "31",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-033",
+    "category": "logic",
+    "group_id": "logic-family-3",
+    "prompt": "A queue has 35 people before Lee and 10 after Lee. How many people are in the queue? Only the integer.",
+    "expected": "46",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-034",
+    "category": "logic",
+    "group_id": "logic-family-3",
+    "prompt": "A queue has 42 people before Lee and 18 after Lee. How many people are in the queue? Only the integer.",
+    "expected": "61",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-035",
+    "category": "logic",
+    "group_id": "logic-family-3",
+    "prompt": "A queue has 49 people before Lee and 7 after Lee. How many people are in the queue? Only the integer.",
+    "expected": "57",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-036",
+    "category": "logic",
+    "group_id": "logic-family-3",
+    "prompt": "A queue has 56 people before Lee and 18 after Lee. How many people are in the queue? Only the integer.",
+    "expected": "75",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-037",
+    "category": "logic",
+    "group_id": "logic-family-3",
+    "prompt": "A queue has 63 people before Lee and 5 after Lee. How many people are in the queue? Only the integer.",
+    "expected": "69",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-038",
+    "category": "logic",
+    "group_id": "logic-family-3",
+    "prompt": "A queue has 70 people before Lee and 11 after Lee. How many people are in the queue? Only the integer.",
+    "expected": "82",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-039",
+    "category": "logic",
+    "group_id": "logic-family-3",
+    "prompt": "A queue has 77 people before Lee and 18 after Lee. How many people are in the queue? Only the integer.",
+    "expected": "96",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-040",
+    "category": "logic",
+    "group_id": "logic-family-4",
+    "prompt": "The sequence doubles each time: 15, 30, 60. What comes next? Only the integer.",
+    "expected": "120",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-041",
+    "category": "logic",
+    "group_id": "logic-family-4",
+    "prompt": "The sequence doubles each time: 22, 44, 88. What comes next? Only the integer.",
+    "expected": "176",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-042",
+    "category": "logic",
+    "group_id": "logic-family-4",
+    "prompt": "The sequence doubles each time: 29, 58, 116. What comes next? Only the integer.",
+    "expected": "232",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-043",
+    "category": "logic",
+    "group_id": "logic-family-4",
+    "prompt": "The sequence doubles each time: 36, 72, 144. What comes next? Only the integer.",
+    "expected": "288",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-044",
+    "category": "logic",
+    "group_id": "logic-family-4",
+    "prompt": "The sequence doubles each time: 43, 86, 172. What comes next? Only the integer.",
+    "expected": "344",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-045",
+    "category": "logic",
+    "group_id": "logic-family-4",
+    "prompt": "The sequence doubles each time: 50, 100, 200. What comes next? Only the integer.",
+    "expected": "400",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-046",
+    "category": "logic",
+    "group_id": "logic-family-4",
+    "prompt": "The sequence doubles each time: 57, 114, 228. What comes next? Only the integer.",
+    "expected": "456",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-047",
+    "category": "logic",
+    "group_id": "logic-family-4",
+    "prompt": "The sequence doubles each time: 64, 128, 256. What comes next? Only the integer.",
+    "expected": "512",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-048",
+    "category": "logic",
+    "group_id": "logic-family-4",
+    "prompt": "The sequence doubles each time: 71, 142, 284. What comes next? Only the integer.",
+    "expected": "568",
+    "rubric": "exact"
+  },
+  {
+    "id": "logic-049",
+    "category": "logic",
+    "group_id": "logic-family-4",
+    "prompt": "The sequence doubles each time: 78, 156, 312. What comes next? Only the integer.",
+    "expected": "624",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-000",
+    "category": "programming",
+    "group_id": "programming-family-0",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(sum([11, 5]))",
+    "expected": "16",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-001",
+    "category": "programming",
+    "group_id": "programming-family-0",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(sum([18, 13]))",
+    "expected": "31",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-002",
+    "category": "programming",
+    "group_id": "programming-family-0",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(sum([25, 11]))",
+    "expected": "36",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-003",
+    "category": "programming",
+    "group_id": "programming-family-0",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(sum([32, 9]))",
+    "expected": "41",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-004",
+    "category": "programming",
+    "group_id": "programming-family-0",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(sum([39, 3]))",
+    "expected": "42",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-005",
+    "category": "programming",
+    "group_id": "programming-family-0",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(sum([46, 9]))",
+    "expected": "55",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-006",
+    "category": "programming",
+    "group_id": "programming-family-0",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(sum([53, 20]))",
+    "expected": "73",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-007",
+    "category": "programming",
+    "group_id": "programming-family-0",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(sum([60, 4]))",
+    "expected": "64",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-008",
+    "category": "programming",
+    "group_id": "programming-family-0",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(sum([67, 4]))",
+    "expected": "71",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-009",
+    "category": "programming",
+    "group_id": "programming-family-0",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(sum([74, 17]))",
+    "expected": "91",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-010",
+    "category": "programming",
+    "group_id": "programming-family-1",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(len(\"xx\"))",
+    "expected": "2",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-011",
+    "category": "programming",
+    "group_id": "programming-family-1",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(len(\"xxx\"))",
+    "expected": "3",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-012",
+    "category": "programming",
+    "group_id": "programming-family-1",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(len(\"xxxx\"))",
+    "expected": "4",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-013",
+    "category": "programming",
+    "group_id": "programming-family-1",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(len(\"xxxxx\"))",
+    "expected": "5",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-014",
+    "category": "programming",
+    "group_id": "programming-family-1",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(len(\"xxxxxx\"))",
+    "expected": "6",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-015",
+    "category": "programming",
+    "group_id": "programming-family-1",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(len(\"xxxxxxx\"))",
+    "expected": "7",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-016",
+    "category": "programming",
+    "group_id": "programming-family-1",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(len(\"xxxxxxxx\"))",
+    "expected": "8",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-017",
+    "category": "programming",
+    "group_id": "programming-family-1",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(len(\"xxxxxxxxx\"))",
+    "expected": "9",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-018",
+    "category": "programming",
+    "group_id": "programming-family-1",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(len(\"xxxxxxxxxx\"))",
+    "expected": "10",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-019",
+    "category": "programming",
+    "group_id": "programming-family-1",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(len(\"xxxxxxxxxxx\"))",
+    "expected": "11",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-020",
+    "category": "programming",
+    "group_id": "programming-family-2",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(sorted([13, 8])[0])",
+    "expected": "8",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-021",
+    "category": "programming",
+    "group_id": "programming-family-2",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(sorted([20, 19])[0])",
+    "expected": "19",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-022",
+    "category": "programming",
+    "group_id": "programming-family-2",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(sorted([27, 8])[0])",
+    "expected": "8",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-023",
+    "category": "programming",
+    "group_id": "programming-family-2",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(sorted([34, 11])[0])",
+    "expected": "11",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-024",
+    "category": "programming",
+    "group_id": "programming-family-2",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(sorted([41, 14])[0])",
+    "expected": "14",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-025",
+    "category": "programming",
+    "group_id": "programming-family-2",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(sorted([48, 13])[0])",
+    "expected": "13",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-026",
+    "category": "programming",
+    "group_id": "programming-family-2",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(sorted([55, 16])[0])",
+    "expected": "16",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-027",
+    "category": "programming",
+    "group_id": "programming-family-2",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(sorted([62, 18])[0])",
+    "expected": "18",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-028",
+    "category": "programming",
+    "group_id": "programming-family-2",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(sorted([69, 16])[0])",
+    "expected": "16",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-029",
+    "category": "programming",
+    "group_id": "programming-family-2",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(sorted([76, 5])[0])",
+    "expected": "5",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-030",
+    "category": "programming",
+    "group_id": "programming-family-3",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(14 // 9)",
+    "expected": "1",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-031",
+    "category": "programming",
+    "group_id": "programming-family-3",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(21 // 9)",
+    "expected": "2",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-032",
+    "category": "programming",
+    "group_id": "programming-family-3",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(28 // 4)",
+    "expected": "7",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-033",
+    "category": "programming",
+    "group_id": "programming-family-3",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(35 // 12)",
+    "expected": "2",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-034",
+    "category": "programming",
+    "group_id": "programming-family-3",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(42 // 2)",
+    "expected": "21",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-035",
+    "category": "programming",
+    "group_id": "programming-family-3",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(49 // 20)",
+    "expected": "2",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-036",
+    "category": "programming",
+    "group_id": "programming-family-3",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(56 // 19)",
+    "expected": "2",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-037",
+    "category": "programming",
+    "group_id": "programming-family-3",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(63 // 9)",
+    "expected": "7",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-038",
+    "category": "programming",
+    "group_id": "programming-family-3",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(70 // 20)",
+    "expected": "3",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-039",
+    "category": "programming",
+    "group_id": "programming-family-3",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(77 // 9)",
+    "expected": "8",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-040",
+    "category": "programming",
+    "group_id": "programming-family-4",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(list(range(2))[-1])",
+    "expected": "1",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-041",
+    "category": "programming",
+    "group_id": "programming-family-4",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(list(range(3))[-1])",
+    "expected": "2",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-042",
+    "category": "programming",
+    "group_id": "programming-family-4",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(list(range(4))[-1])",
+    "expected": "3",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-043",
+    "category": "programming",
+    "group_id": "programming-family-4",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(list(range(5))[-1])",
+    "expected": "4",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-044",
+    "category": "programming",
+    "group_id": "programming-family-4",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(list(range(6))[-1])",
+    "expected": "5",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-045",
+    "category": "programming",
+    "group_id": "programming-family-4",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(list(range(7))[-1])",
+    "expected": "6",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-046",
+    "category": "programming",
+    "group_id": "programming-family-4",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(list(range(8))[-1])",
+    "expected": "7",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-047",
+    "category": "programming",
+    "group_id": "programming-family-4",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(list(range(9))[-1])",
+    "expected": "8",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-048",
+    "category": "programming",
+    "group_id": "programming-family-4",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(list(range(10))[-1])",
+    "expected": "9",
+    "rubric": "exact"
+  },
+  {
+    "id": "programming-049",
+    "category": "programming",
+    "group_id": "programming-family-4",
+    "prompt": "What does this Python code print? Return only the printed output.\nprint(list(range(11))[-1])",
+    "expected": "10",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-000",
+    "category": "debugging",
+    "group_id": "debugging-family-0",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nfor i in range(11)\n    print(i)",
+    "expected": "SyntaxError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-001",
+    "category": "debugging",
+    "group_id": "debugging-family-0",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nfor i in range(18)\n    print(i)",
+    "expected": "SyntaxError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-002",
+    "category": "debugging",
+    "group_id": "debugging-family-0",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nfor i in range(25)\n    print(i)",
+    "expected": "SyntaxError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-003",
+    "category": "debugging",
+    "group_id": "debugging-family-0",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nfor i in range(32)\n    print(i)",
+    "expected": "SyntaxError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-004",
+    "category": "debugging",
+    "group_id": "debugging-family-0",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nfor i in range(39)\n    print(i)",
+    "expected": "SyntaxError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-005",
+    "category": "debugging",
+    "group_id": "debugging-family-0",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nfor i in range(46)\n    print(i)",
+    "expected": "SyntaxError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-006",
+    "category": "debugging",
+    "group_id": "debugging-family-0",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nfor i in range(53)\n    print(i)",
+    "expected": "SyntaxError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-007",
+    "category": "debugging",
+    "group_id": "debugging-family-0",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nfor i in range(60)\n    print(i)",
+    "expected": "SyntaxError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-008",
+    "category": "debugging",
+    "group_id": "debugging-family-0",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nfor i in range(67)\n    print(i)",
+    "expected": "SyntaxError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-009",
+    "category": "debugging",
+    "group_id": "debugging-family-0",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nfor i in range(74)\n    print(i)",
+    "expected": "SyntaxError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-010",
+    "category": "debugging",
+    "group_id": "debugging-family-1",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nx = 12 / 0",
+    "expected": "ZeroDivisionError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-011",
+    "category": "debugging",
+    "group_id": "debugging-family-1",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nx = 19 / 0",
+    "expected": "ZeroDivisionError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-012",
+    "category": "debugging",
+    "group_id": "debugging-family-1",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nx = 26 / 0",
+    "expected": "ZeroDivisionError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-013",
+    "category": "debugging",
+    "group_id": "debugging-family-1",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nx = 33 / 0",
+    "expected": "ZeroDivisionError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-014",
+    "category": "debugging",
+    "group_id": "debugging-family-1",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nx = 40 / 0",
+    "expected": "ZeroDivisionError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-015",
+    "category": "debugging",
+    "group_id": "debugging-family-1",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nx = 47 / 0",
+    "expected": "ZeroDivisionError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-016",
+    "category": "debugging",
+    "group_id": "debugging-family-1",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nx = 54 / 0",
+    "expected": "ZeroDivisionError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-017",
+    "category": "debugging",
+    "group_id": "debugging-family-1",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nx = 61 / 0",
+    "expected": "ZeroDivisionError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-018",
+    "category": "debugging",
+    "group_id": "debugging-family-1",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nx = 68 / 0",
+    "expected": "ZeroDivisionError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-019",
+    "category": "debugging",
+    "group_id": "debugging-family-1",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nx = 75 / 0",
+    "expected": "ZeroDivisionError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-020",
+    "category": "debugging",
+    "group_id": "debugging-family-2",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nxs = [13]; print(xs[5])",
+    "expected": "IndexError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-021",
+    "category": "debugging",
+    "group_id": "debugging-family-2",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nxs = [20]; print(xs[3])",
+    "expected": "IndexError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-022",
+    "category": "debugging",
+    "group_id": "debugging-family-2",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nxs = [27]; print(xs[14])",
+    "expected": "IndexError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-023",
+    "category": "debugging",
+    "group_id": "debugging-family-2",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nxs = [34]; print(xs[12])",
+    "expected": "IndexError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-024",
+    "category": "debugging",
+    "group_id": "debugging-family-2",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nxs = [41]; print(xs[5])",
+    "expected": "IndexError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-025",
+    "category": "debugging",
+    "group_id": "debugging-family-2",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nxs = [48]; print(xs[9])",
+    "expected": "IndexError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-026",
+    "category": "debugging",
+    "group_id": "debugging-family-2",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nxs = [55]; print(xs[8])",
+    "expected": "IndexError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-027",
+    "category": "debugging",
+    "group_id": "debugging-family-2",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nxs = [62]; print(xs[8])",
+    "expected": "IndexError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-028",
+    "category": "debugging",
+    "group_id": "debugging-family-2",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nxs = [69]; print(xs[19])",
+    "expected": "IndexError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-029",
+    "category": "debugging",
+    "group_id": "debugging-family-2",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nxs = [76]; print(xs[16])",
+    "expected": "IndexError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-030",
+    "category": "debugging",
+    "group_id": "debugging-family-3",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nprint(missing_variable_0)",
+    "expected": "NameError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-031",
+    "category": "debugging",
+    "group_id": "debugging-family-3",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nprint(missing_variable_1)",
+    "expected": "NameError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-032",
+    "category": "debugging",
+    "group_id": "debugging-family-3",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nprint(missing_variable_2)",
+    "expected": "NameError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-033",
+    "category": "debugging",
+    "group_id": "debugging-family-3",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nprint(missing_variable_3)",
+    "expected": "NameError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-034",
+    "category": "debugging",
+    "group_id": "debugging-family-3",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nprint(missing_variable_4)",
+    "expected": "NameError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-035",
+    "category": "debugging",
+    "group_id": "debugging-family-3",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nprint(missing_variable_5)",
+    "expected": "NameError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-036",
+    "category": "debugging",
+    "group_id": "debugging-family-3",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nprint(missing_variable_6)",
+    "expected": "NameError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-037",
+    "category": "debugging",
+    "group_id": "debugging-family-3",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nprint(missing_variable_7)",
+    "expected": "NameError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-038",
+    "category": "debugging",
+    "group_id": "debugging-family-3",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nprint(missing_variable_8)",
+    "expected": "NameError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-039",
+    "category": "debugging",
+    "group_id": "debugging-family-3",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nprint(missing_variable_9)",
+    "expected": "NameError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-040",
+    "category": "debugging",
+    "group_id": "debugging-family-4",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nint(\"invalid0\")",
+    "expected": "ValueError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-041",
+    "category": "debugging",
+    "group_id": "debugging-family-4",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nint(\"invalid1\")",
+    "expected": "ValueError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-042",
+    "category": "debugging",
+    "group_id": "debugging-family-4",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nint(\"invalid2\")",
+    "expected": "ValueError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-043",
+    "category": "debugging",
+    "group_id": "debugging-family-4",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nint(\"invalid3\")",
+    "expected": "ValueError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-044",
+    "category": "debugging",
+    "group_id": "debugging-family-4",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nint(\"invalid4\")",
+    "expected": "ValueError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-045",
+    "category": "debugging",
+    "group_id": "debugging-family-4",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nint(\"invalid5\")",
+    "expected": "ValueError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-046",
+    "category": "debugging",
+    "group_id": "debugging-family-4",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nint(\"invalid6\")",
+    "expected": "ValueError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-047",
+    "category": "debugging",
+    "group_id": "debugging-family-4",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nint(\"invalid7\")",
+    "expected": "ValueError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-048",
+    "category": "debugging",
+    "group_id": "debugging-family-4",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nint(\"invalid8\")",
+    "expected": "ValueError",
+    "rubric": "exact"
+  },
+  {
+    "id": "debugging-049",
+    "category": "debugging",
+    "group_id": "debugging-family-4",
+    "prompt": "Debug this Python snippet. Which exception occurs? Return only its class name.\nint(\"invalid9\")",
+    "expected": "ValueError",
+    "rubric": "exact"
+  },
+  {
+    "id": "summarization-000",
+    "category": "summarization",
+    "group_id": "summarization-family-0",
+    "prompt": "Summarize in one sentence: On Monday, a library opened at 6:00 (24-hour clock). It served 11 visitors. The staff closed it at 12:00 after routine maintenance.",
+    "expected": [
+      "a library",
+      "6",
+      "11",
+      "12",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-001",
+    "category": "summarization",
+    "group_id": "summarization-family-0",
+    "prompt": "Summarize in one sentence: On Monday, a library opened at 7:00 (24-hour clock). It served 18 visitors. The staff closed it at 13:00 after routine maintenance.",
+    "expected": [
+      "a library",
+      "7",
+      "18",
+      "13",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-002",
+    "category": "summarization",
+    "group_id": "summarization-family-0",
+    "prompt": "Summarize in one sentence: On Monday, a library opened at 8:00 (24-hour clock). It served 25 visitors. The staff closed it at 14:00 after routine maintenance.",
+    "expected": [
+      "a library",
+      "8",
+      "25",
+      "14",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-003",
+    "category": "summarization",
+    "group_id": "summarization-family-0",
+    "prompt": "Summarize in one sentence: On Monday, a library opened at 9:00 (24-hour clock). It served 32 visitors. The staff closed it at 15:00 after routine maintenance.",
+    "expected": [
+      "a library",
+      "9",
+      "32",
+      "15",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-004",
+    "category": "summarization",
+    "group_id": "summarization-family-0",
+    "prompt": "Summarize in one sentence: On Monday, a library opened at 10:00 (24-hour clock). It served 39 visitors. The staff closed it at 16:00 after routine maintenance.",
+    "expected": [
+      "a library",
+      "10",
+      "39",
+      "16",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-005",
+    "category": "summarization",
+    "group_id": "summarization-family-0",
+    "prompt": "Summarize in one sentence: On Monday, a library opened at 11:00 (24-hour clock). It served 46 visitors. The staff closed it at 17:00 after routine maintenance.",
+    "expected": [
+      "a library",
+      "11",
+      "46",
+      "17",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-006",
+    "category": "summarization",
+    "group_id": "summarization-family-0",
+    "prompt": "Summarize in one sentence: On Monday, a library opened at 12:00 (24-hour clock). It served 53 visitors. The staff closed it at 18:00 after routine maintenance.",
+    "expected": [
+      "a library",
+      "12",
+      "53",
+      "18",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-007",
+    "category": "summarization",
+    "group_id": "summarization-family-0",
+    "prompt": "Summarize in one sentence: On Monday, a library opened at 13:00 (24-hour clock). It served 60 visitors. The staff closed it at 19:00 after routine maintenance.",
+    "expected": [
+      "a library",
+      "13",
+      "60",
+      "19",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-008",
+    "category": "summarization",
+    "group_id": "summarization-family-0",
+    "prompt": "Summarize in one sentence: On Monday, a library opened at 14:00 (24-hour clock). It served 67 visitors. The staff closed it at 20:00 after routine maintenance.",
+    "expected": [
+      "a library",
+      "14",
+      "67",
+      "20",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-009",
+    "category": "summarization",
+    "group_id": "summarization-family-0",
+    "prompt": "Summarize in one sentence: On Monday, a library opened at 15:00 (24-hour clock). It served 74 visitors. The staff closed it at 21:00 after routine maintenance.",
+    "expected": [
+      "a library",
+      "15",
+      "74",
+      "21",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-010",
+    "category": "summarization",
+    "group_id": "summarization-family-1",
+    "prompt": "Summarize in one sentence: On Monday, a clinic opened at 6:00 (24-hour clock). It served 12 visitors. The staff closed it at 12:00 after routine maintenance.",
+    "expected": [
+      "a clinic",
+      "6",
+      "12",
+      "12",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-011",
+    "category": "summarization",
+    "group_id": "summarization-family-1",
+    "prompt": "Summarize in one sentence: On Monday, a clinic opened at 7:00 (24-hour clock). It served 19 visitors. The staff closed it at 13:00 after routine maintenance.",
+    "expected": [
+      "a clinic",
+      "7",
+      "19",
+      "13",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-012",
+    "category": "summarization",
+    "group_id": "summarization-family-1",
+    "prompt": "Summarize in one sentence: On Monday, a clinic opened at 8:00 (24-hour clock). It served 26 visitors. The staff closed it at 14:00 after routine maintenance.",
+    "expected": [
+      "a clinic",
+      "8",
+      "26",
+      "14",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-013",
+    "category": "summarization",
+    "group_id": "summarization-family-1",
+    "prompt": "Summarize in one sentence: On Monday, a clinic opened at 9:00 (24-hour clock). It served 33 visitors. The staff closed it at 15:00 after routine maintenance.",
+    "expected": [
+      "a clinic",
+      "9",
+      "33",
+      "15",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-014",
+    "category": "summarization",
+    "group_id": "summarization-family-1",
+    "prompt": "Summarize in one sentence: On Monday, a clinic opened at 10:00 (24-hour clock). It served 40 visitors. The staff closed it at 16:00 after routine maintenance.",
+    "expected": [
+      "a clinic",
+      "10",
+      "40",
+      "16",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-015",
+    "category": "summarization",
+    "group_id": "summarization-family-1",
+    "prompt": "Summarize in one sentence: On Monday, a clinic opened at 11:00 (24-hour clock). It served 47 visitors. The staff closed it at 17:00 after routine maintenance.",
+    "expected": [
+      "a clinic",
+      "11",
+      "47",
+      "17",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-016",
+    "category": "summarization",
+    "group_id": "summarization-family-1",
+    "prompt": "Summarize in one sentence: On Monday, a clinic opened at 12:00 (24-hour clock). It served 54 visitors. The staff closed it at 18:00 after routine maintenance.",
+    "expected": [
+      "a clinic",
+      "12",
+      "54",
+      "18",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-017",
+    "category": "summarization",
+    "group_id": "summarization-family-1",
+    "prompt": "Summarize in one sentence: On Monday, a clinic opened at 13:00 (24-hour clock). It served 61 visitors. The staff closed it at 19:00 after routine maintenance.",
+    "expected": [
+      "a clinic",
+      "13",
+      "61",
+      "19",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-018",
+    "category": "summarization",
+    "group_id": "summarization-family-1",
+    "prompt": "Summarize in one sentence: On Monday, a clinic opened at 14:00 (24-hour clock). It served 68 visitors. The staff closed it at 20:00 after routine maintenance.",
+    "expected": [
+      "a clinic",
+      "14",
+      "68",
+      "20",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-019",
+    "category": "summarization",
+    "group_id": "summarization-family-1",
+    "prompt": "Summarize in one sentence: On Monday, a clinic opened at 15:00 (24-hour clock). It served 75 visitors. The staff closed it at 21:00 after routine maintenance.",
+    "expected": [
+      "a clinic",
+      "15",
+      "75",
+      "21",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-020",
+    "category": "summarization",
+    "group_id": "summarization-family-2",
+    "prompt": "Summarize in one sentence: On Monday, a school opened at 6:00 (24-hour clock). It served 13 visitors. The staff closed it at 12:00 after routine maintenance.",
+    "expected": [
+      "a school",
+      "6",
+      "13",
+      "12",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-021",
+    "category": "summarization",
+    "group_id": "summarization-family-2",
+    "prompt": "Summarize in one sentence: On Monday, a school opened at 7:00 (24-hour clock). It served 20 visitors. The staff closed it at 13:00 after routine maintenance.",
+    "expected": [
+      "a school",
+      "7",
+      "20",
+      "13",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-022",
+    "category": "summarization",
+    "group_id": "summarization-family-2",
+    "prompt": "Summarize in one sentence: On Monday, a school opened at 8:00 (24-hour clock). It served 27 visitors. The staff closed it at 14:00 after routine maintenance.",
+    "expected": [
+      "a school",
+      "8",
+      "27",
+      "14",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-023",
+    "category": "summarization",
+    "group_id": "summarization-family-2",
+    "prompt": "Summarize in one sentence: On Monday, a school opened at 9:00 (24-hour clock). It served 34 visitors. The staff closed it at 15:00 after routine maintenance.",
+    "expected": [
+      "a school",
+      "9",
+      "34",
+      "15",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-024",
+    "category": "summarization",
+    "group_id": "summarization-family-2",
+    "prompt": "Summarize in one sentence: On Monday, a school opened at 10:00 (24-hour clock). It served 41 visitors. The staff closed it at 16:00 after routine maintenance.",
+    "expected": [
+      "a school",
+      "10",
+      "41",
+      "16",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-025",
+    "category": "summarization",
+    "group_id": "summarization-family-2",
+    "prompt": "Summarize in one sentence: On Monday, a school opened at 11:00 (24-hour clock). It served 48 visitors. The staff closed it at 17:00 after routine maintenance.",
+    "expected": [
+      "a school",
+      "11",
+      "48",
+      "17",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-026",
+    "category": "summarization",
+    "group_id": "summarization-family-2",
+    "prompt": "Summarize in one sentence: On Monday, a school opened at 12:00 (24-hour clock). It served 55 visitors. The staff closed it at 18:00 after routine maintenance.",
+    "expected": [
+      "a school",
+      "12",
+      "55",
+      "18",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-027",
+    "category": "summarization",
+    "group_id": "summarization-family-2",
+    "prompt": "Summarize in one sentence: On Monday, a school opened at 13:00 (24-hour clock). It served 62 visitors. The staff closed it at 19:00 after routine maintenance.",
+    "expected": [
+      "a school",
+      "13",
+      "62",
+      "19",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-028",
+    "category": "summarization",
+    "group_id": "summarization-family-2",
+    "prompt": "Summarize in one sentence: On Monday, a school opened at 14:00 (24-hour clock). It served 69 visitors. The staff closed it at 20:00 after routine maintenance.",
+    "expected": [
+      "a school",
+      "14",
+      "69",
+      "20",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-029",
+    "category": "summarization",
+    "group_id": "summarization-family-2",
+    "prompt": "Summarize in one sentence: On Monday, a school opened at 15:00 (24-hour clock). It served 76 visitors. The staff closed it at 21:00 after routine maintenance.",
+    "expected": [
+      "a school",
+      "15",
+      "76",
+      "21",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-030",
+    "category": "summarization",
+    "group_id": "summarization-family-3",
+    "prompt": "Summarize in one sentence: On Monday, a train station opened at 6:00 (24-hour clock). It served 14 visitors. The staff closed it at 12:00 after routine maintenance.",
+    "expected": [
+      "a train station",
+      "6",
+      "14",
+      "12",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-031",
+    "category": "summarization",
+    "group_id": "summarization-family-3",
+    "prompt": "Summarize in one sentence: On Monday, a train station opened at 7:00 (24-hour clock). It served 21 visitors. The staff closed it at 13:00 after routine maintenance.",
+    "expected": [
+      "a train station",
+      "7",
+      "21",
+      "13",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-032",
+    "category": "summarization",
+    "group_id": "summarization-family-3",
+    "prompt": "Summarize in one sentence: On Monday, a train station opened at 8:00 (24-hour clock). It served 28 visitors. The staff closed it at 14:00 after routine maintenance.",
+    "expected": [
+      "a train station",
+      "8",
+      "28",
+      "14",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-033",
+    "category": "summarization",
+    "group_id": "summarization-family-3",
+    "prompt": "Summarize in one sentence: On Monday, a train station opened at 9:00 (24-hour clock). It served 35 visitors. The staff closed it at 15:00 after routine maintenance.",
+    "expected": [
+      "a train station",
+      "9",
+      "35",
+      "15",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-034",
+    "category": "summarization",
+    "group_id": "summarization-family-3",
+    "prompt": "Summarize in one sentence: On Monday, a train station opened at 10:00 (24-hour clock). It served 42 visitors. The staff closed it at 16:00 after routine maintenance.",
+    "expected": [
+      "a train station",
+      "10",
+      "42",
+      "16",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-035",
+    "category": "summarization",
+    "group_id": "summarization-family-3",
+    "prompt": "Summarize in one sentence: On Monday, a train station opened at 11:00 (24-hour clock). It served 49 visitors. The staff closed it at 17:00 after routine maintenance.",
+    "expected": [
+      "a train station",
+      "11",
+      "49",
+      "17",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-036",
+    "category": "summarization",
+    "group_id": "summarization-family-3",
+    "prompt": "Summarize in one sentence: On Monday, a train station opened at 12:00 (24-hour clock). It served 56 visitors. The staff closed it at 18:00 after routine maintenance.",
+    "expected": [
+      "a train station",
+      "12",
+      "56",
+      "18",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-037",
+    "category": "summarization",
+    "group_id": "summarization-family-3",
+    "prompt": "Summarize in one sentence: On Monday, a train station opened at 13:00 (24-hour clock). It served 63 visitors. The staff closed it at 19:00 after routine maintenance.",
+    "expected": [
+      "a train station",
+      "13",
+      "63",
+      "19",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-038",
+    "category": "summarization",
+    "group_id": "summarization-family-3",
+    "prompt": "Summarize in one sentence: On Monday, a train station opened at 14:00 (24-hour clock). It served 70 visitors. The staff closed it at 20:00 after routine maintenance.",
+    "expected": [
+      "a train station",
+      "14",
+      "70",
+      "20",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-039",
+    "category": "summarization",
+    "group_id": "summarization-family-3",
+    "prompt": "Summarize in one sentence: On Monday, a train station opened at 15:00 (24-hour clock). It served 77 visitors. The staff closed it at 21:00 after routine maintenance.",
+    "expected": [
+      "a train station",
+      "15",
+      "77",
+      "21",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-040",
+    "category": "summarization",
+    "group_id": "summarization-family-4",
+    "prompt": "Summarize in one sentence: On Monday, a museum opened at 6:00 (24-hour clock). It served 15 visitors. The staff closed it at 12:00 after routine maintenance.",
+    "expected": [
+      "a museum",
+      "6",
+      "15",
+      "12",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-041",
+    "category": "summarization",
+    "group_id": "summarization-family-4",
+    "prompt": "Summarize in one sentence: On Monday, a museum opened at 7:00 (24-hour clock). It served 22 visitors. The staff closed it at 13:00 after routine maintenance.",
+    "expected": [
+      "a museum",
+      "7",
+      "22",
+      "13",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-042",
+    "category": "summarization",
+    "group_id": "summarization-family-4",
+    "prompt": "Summarize in one sentence: On Monday, a museum opened at 8:00 (24-hour clock). It served 29 visitors. The staff closed it at 14:00 after routine maintenance.",
+    "expected": [
+      "a museum",
+      "8",
+      "29",
+      "14",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-043",
+    "category": "summarization",
+    "group_id": "summarization-family-4",
+    "prompt": "Summarize in one sentence: On Monday, a museum opened at 9:00 (24-hour clock). It served 36 visitors. The staff closed it at 15:00 after routine maintenance.",
+    "expected": [
+      "a museum",
+      "9",
+      "36",
+      "15",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-044",
+    "category": "summarization",
+    "group_id": "summarization-family-4",
+    "prompt": "Summarize in one sentence: On Monday, a museum opened at 10:00 (24-hour clock). It served 43 visitors. The staff closed it at 16:00 after routine maintenance.",
+    "expected": [
+      "a museum",
+      "10",
+      "43",
+      "16",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-045",
+    "category": "summarization",
+    "group_id": "summarization-family-4",
+    "prompt": "Summarize in one sentence: On Monday, a museum opened at 11:00 (24-hour clock). It served 50 visitors. The staff closed it at 17:00 after routine maintenance.",
+    "expected": [
+      "a museum",
+      "11",
+      "50",
+      "17",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-046",
+    "category": "summarization",
+    "group_id": "summarization-family-4",
+    "prompt": "Summarize in one sentence: On Monday, a museum opened at 12:00 (24-hour clock). It served 57 visitors. The staff closed it at 18:00 after routine maintenance.",
+    "expected": [
+      "a museum",
+      "12",
+      "57",
+      "18",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-047",
+    "category": "summarization",
+    "group_id": "summarization-family-4",
+    "prompt": "Summarize in one sentence: On Monday, a museum opened at 13:00 (24-hour clock). It served 64 visitors. The staff closed it at 19:00 after routine maintenance.",
+    "expected": [
+      "a museum",
+      "13",
+      "64",
+      "19",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-048",
+    "category": "summarization",
+    "group_id": "summarization-family-4",
+    "prompt": "Summarize in one sentence: On Monday, a museum opened at 14:00 (24-hour clock). It served 71 visitors. The staff closed it at 20:00 after routine maintenance.",
+    "expected": [
+      "a museum",
+      "14",
+      "71",
+      "20",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "summarization-049",
+    "category": "summarization",
+    "group_id": "summarization-family-4",
+    "prompt": "Summarize in one sentence: On Monday, a museum opened at 15:00 (24-hour clock). It served 78 visitors. The staff closed it at 21:00 after routine maintenance.",
+    "expected": [
+      "a museum",
+      "15",
+      "78",
+      "21",
+      "maintenance"
+    ],
+    "rubric": "key_facts"
+  },
+  {
+    "id": "classification-000",
+    "category": "classification",
+    "group_id": "classification-family-0",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 1 was excellent.\"",
+    "expected": "positive",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-001",
+    "category": "classification",
+    "group_id": "classification-family-0",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 2 was awful.\"",
+    "expected": "negative",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-002",
+    "category": "classification",
+    "group_id": "classification-family-0",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 3 was excellent.\"",
+    "expected": "positive",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-003",
+    "category": "classification",
+    "group_id": "classification-family-0",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 4 was awful.\"",
+    "expected": "negative",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-004",
+    "category": "classification",
+    "group_id": "classification-family-0",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 5 was excellent.\"",
+    "expected": "positive",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-005",
+    "category": "classification",
+    "group_id": "classification-family-0",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 6 was awful.\"",
+    "expected": "negative",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-006",
+    "category": "classification",
+    "group_id": "classification-family-0",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 7 was excellent.\"",
+    "expected": "positive",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-007",
+    "category": "classification",
+    "group_id": "classification-family-0",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 8 was awful.\"",
+    "expected": "negative",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-008",
+    "category": "classification",
+    "group_id": "classification-family-0",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 9 was excellent.\"",
+    "expected": "positive",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-009",
+    "category": "classification",
+    "group_id": "classification-family-0",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 10 was awful.\"",
+    "expected": "negative",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-010",
+    "category": "classification",
+    "group_id": "classification-family-1",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 1 was wonderful.\"",
+    "expected": "positive",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-011",
+    "category": "classification",
+    "group_id": "classification-family-1",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 2 was broken.\"",
+    "expected": "negative",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-012",
+    "category": "classification",
+    "group_id": "classification-family-1",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 3 was wonderful.\"",
+    "expected": "positive",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-013",
+    "category": "classification",
+    "group_id": "classification-family-1",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 4 was broken.\"",
+    "expected": "negative",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-014",
+    "category": "classification",
+    "group_id": "classification-family-1",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 5 was wonderful.\"",
+    "expected": "positive",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-015",
+    "category": "classification",
+    "group_id": "classification-family-1",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 6 was broken.\"",
+    "expected": "negative",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-016",
+    "category": "classification",
+    "group_id": "classification-family-1",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 7 was wonderful.\"",
+    "expected": "positive",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-017",
+    "category": "classification",
+    "group_id": "classification-family-1",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 8 was broken.\"",
+    "expected": "negative",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-018",
+    "category": "classification",
+    "group_id": "classification-family-1",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 9 was wonderful.\"",
+    "expected": "positive",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-019",
+    "category": "classification",
+    "group_id": "classification-family-1",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 10 was broken.\"",
+    "expected": "negative",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-020",
+    "category": "classification",
+    "group_id": "classification-family-2",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 1 was delightful.\"",
+    "expected": "positive",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-021",
+    "category": "classification",
+    "group_id": "classification-family-2",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 2 was terrible.\"",
+    "expected": "negative",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-022",
+    "category": "classification",
+    "group_id": "classification-family-2",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 3 was delightful.\"",
+    "expected": "positive",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-023",
+    "category": "classification",
+    "group_id": "classification-family-2",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 4 was terrible.\"",
+    "expected": "negative",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-024",
+    "category": "classification",
+    "group_id": "classification-family-2",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 5 was delightful.\"",
+    "expected": "positive",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-025",
+    "category": "classification",
+    "group_id": "classification-family-2",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 6 was terrible.\"",
+    "expected": "negative",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-026",
+    "category": "classification",
+    "group_id": "classification-family-2",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 7 was delightful.\"",
+    "expected": "positive",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-027",
+    "category": "classification",
+    "group_id": "classification-family-2",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 8 was terrible.\"",
+    "expected": "negative",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-028",
+    "category": "classification",
+    "group_id": "classification-family-2",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 9 was delightful.\"",
+    "expected": "positive",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-029",
+    "category": "classification",
+    "group_id": "classification-family-2",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 10 was terrible.\"",
+    "expected": "negative",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-030",
+    "category": "classification",
+    "group_id": "classification-family-3",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 1 was helpful.\"",
+    "expected": "positive",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-031",
+    "category": "classification",
+    "group_id": "classification-family-3",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 2 was useless.\"",
+    "expected": "negative",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-032",
+    "category": "classification",
+    "group_id": "classification-family-3",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 3 was helpful.\"",
+    "expected": "positive",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-033",
+    "category": "classification",
+    "group_id": "classification-family-3",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 4 was useless.\"",
+    "expected": "negative",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-034",
+    "category": "classification",
+    "group_id": "classification-family-3",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 5 was helpful.\"",
+    "expected": "positive",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-035",
+    "category": "classification",
+    "group_id": "classification-family-3",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 6 was useless.\"",
+    "expected": "negative",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-036",
+    "category": "classification",
+    "group_id": "classification-family-3",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 7 was helpful.\"",
+    "expected": "positive",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-037",
+    "category": "classification",
+    "group_id": "classification-family-3",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 8 was useless.\"",
+    "expected": "negative",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-038",
+    "category": "classification",
+    "group_id": "classification-family-3",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 9 was helpful.\"",
+    "expected": "positive",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-039",
+    "category": "classification",
+    "group_id": "classification-family-3",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 10 was useless.\"",
+    "expected": "negative",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-040",
+    "category": "classification",
+    "group_id": "classification-family-4",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 1 was reliable.\"",
+    "expected": "positive",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-041",
+    "category": "classification",
+    "group_id": "classification-family-4",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 2 was disappointing.\"",
+    "expected": "negative",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-042",
+    "category": "classification",
+    "group_id": "classification-family-4",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 3 was reliable.\"",
+    "expected": "positive",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-043",
+    "category": "classification",
+    "group_id": "classification-family-4",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 4 was disappointing.\"",
+    "expected": "negative",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-044",
+    "category": "classification",
+    "group_id": "classification-family-4",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 5 was reliable.\"",
+    "expected": "positive",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-045",
+    "category": "classification",
+    "group_id": "classification-family-4",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 6 was disappointing.\"",
+    "expected": "negative",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-046",
+    "category": "classification",
+    "group_id": "classification-family-4",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 7 was reliable.\"",
+    "expected": "positive",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-047",
+    "category": "classification",
+    "group_id": "classification-family-4",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 8 was disappointing.\"",
+    "expected": "negative",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-048",
+    "category": "classification",
+    "group_id": "classification-family-4",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 9 was reliable.\"",
+    "expected": "positive",
+    "rubric": "exact"
+  },
+  {
+    "id": "classification-049",
+    "category": "classification",
+    "group_id": "classification-family-4",
+    "prompt": "Classify the sentiment as positive or negative. Return one label. Text: \"The service on visit 10 was disappointing.\"",
+    "expected": "negative",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-000",
+    "category": "extraction",
+    "group_id": "extraction-family-0",
+    "prompt": "Extract only the invoice identifier from: \"Customer asked about invoice AX-1000, created on Tuesday.\"",
+    "expected": "AX-1000",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-001",
+    "category": "extraction",
+    "group_id": "extraction-family-0",
+    "prompt": "Extract only the invoice identifier from: \"Customer asked about invoice AX-1001, created on Tuesday.\"",
+    "expected": "AX-1001",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-002",
+    "category": "extraction",
+    "group_id": "extraction-family-0",
+    "prompt": "Extract only the invoice identifier from: \"Customer asked about invoice AX-1002, created on Tuesday.\"",
+    "expected": "AX-1002",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-003",
+    "category": "extraction",
+    "group_id": "extraction-family-0",
+    "prompt": "Extract only the invoice identifier from: \"Customer asked about invoice AX-1003, created on Tuesday.\"",
+    "expected": "AX-1003",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-004",
+    "category": "extraction",
+    "group_id": "extraction-family-0",
+    "prompt": "Extract only the invoice identifier from: \"Customer asked about invoice AX-1004, created on Tuesday.\"",
+    "expected": "AX-1004",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-005",
+    "category": "extraction",
+    "group_id": "extraction-family-0",
+    "prompt": "Extract only the invoice identifier from: \"Customer asked about invoice AX-1005, created on Tuesday.\"",
+    "expected": "AX-1005",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-006",
+    "category": "extraction",
+    "group_id": "extraction-family-0",
+    "prompt": "Extract only the invoice identifier from: \"Customer asked about invoice AX-1006, created on Tuesday.\"",
+    "expected": "AX-1006",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-007",
+    "category": "extraction",
+    "group_id": "extraction-family-0",
+    "prompt": "Extract only the invoice identifier from: \"Customer asked about invoice AX-1007, created on Tuesday.\"",
+    "expected": "AX-1007",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-008",
+    "category": "extraction",
+    "group_id": "extraction-family-0",
+    "prompt": "Extract only the invoice identifier from: \"Customer asked about invoice AX-1008, created on Tuesday.\"",
+    "expected": "AX-1008",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-009",
+    "category": "extraction",
+    "group_id": "extraction-family-0",
+    "prompt": "Extract only the invoice identifier from: \"Customer asked about invoice AX-1009, created on Tuesday.\"",
+    "expected": "AX-1009",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-010",
+    "category": "extraction",
+    "group_id": "extraction-family-1",
+    "prompt": "Extract only the ticket identifier from: \"Customer asked about ticket AX-1000, created on Tuesday.\"",
+    "expected": "AX-1000",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-011",
+    "category": "extraction",
+    "group_id": "extraction-family-1",
+    "prompt": "Extract only the ticket identifier from: \"Customer asked about ticket AX-1001, created on Tuesday.\"",
+    "expected": "AX-1001",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-012",
+    "category": "extraction",
+    "group_id": "extraction-family-1",
+    "prompt": "Extract only the ticket identifier from: \"Customer asked about ticket AX-1002, created on Tuesday.\"",
+    "expected": "AX-1002",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-013",
+    "category": "extraction",
+    "group_id": "extraction-family-1",
+    "prompt": "Extract only the ticket identifier from: \"Customer asked about ticket AX-1003, created on Tuesday.\"",
+    "expected": "AX-1003",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-014",
+    "category": "extraction",
+    "group_id": "extraction-family-1",
+    "prompt": "Extract only the ticket identifier from: \"Customer asked about ticket AX-1004, created on Tuesday.\"",
+    "expected": "AX-1004",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-015",
+    "category": "extraction",
+    "group_id": "extraction-family-1",
+    "prompt": "Extract only the ticket identifier from: \"Customer asked about ticket AX-1005, created on Tuesday.\"",
+    "expected": "AX-1005",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-016",
+    "category": "extraction",
+    "group_id": "extraction-family-1",
+    "prompt": "Extract only the ticket identifier from: \"Customer asked about ticket AX-1006, created on Tuesday.\"",
+    "expected": "AX-1006",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-017",
+    "category": "extraction",
+    "group_id": "extraction-family-1",
+    "prompt": "Extract only the ticket identifier from: \"Customer asked about ticket AX-1007, created on Tuesday.\"",
+    "expected": "AX-1007",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-018",
+    "category": "extraction",
+    "group_id": "extraction-family-1",
+    "prompt": "Extract only the ticket identifier from: \"Customer asked about ticket AX-1008, created on Tuesday.\"",
+    "expected": "AX-1008",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-019",
+    "category": "extraction",
+    "group_id": "extraction-family-1",
+    "prompt": "Extract only the ticket identifier from: \"Customer asked about ticket AX-1009, created on Tuesday.\"",
+    "expected": "AX-1009",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-020",
+    "category": "extraction",
+    "group_id": "extraction-family-2",
+    "prompt": "Extract only the order identifier from: \"Customer asked about order AX-1000, created on Tuesday.\"",
+    "expected": "AX-1000",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-021",
+    "category": "extraction",
+    "group_id": "extraction-family-2",
+    "prompt": "Extract only the order identifier from: \"Customer asked about order AX-1001, created on Tuesday.\"",
+    "expected": "AX-1001",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-022",
+    "category": "extraction",
+    "group_id": "extraction-family-2",
+    "prompt": "Extract only the order identifier from: \"Customer asked about order AX-1002, created on Tuesday.\"",
+    "expected": "AX-1002",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-023",
+    "category": "extraction",
+    "group_id": "extraction-family-2",
+    "prompt": "Extract only the order identifier from: \"Customer asked about order AX-1003, created on Tuesday.\"",
+    "expected": "AX-1003",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-024",
+    "category": "extraction",
+    "group_id": "extraction-family-2",
+    "prompt": "Extract only the order identifier from: \"Customer asked about order AX-1004, created on Tuesday.\"",
+    "expected": "AX-1004",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-025",
+    "category": "extraction",
+    "group_id": "extraction-family-2",
+    "prompt": "Extract only the order identifier from: \"Customer asked about order AX-1005, created on Tuesday.\"",
+    "expected": "AX-1005",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-026",
+    "category": "extraction",
+    "group_id": "extraction-family-2",
+    "prompt": "Extract only the order identifier from: \"Customer asked about order AX-1006, created on Tuesday.\"",
+    "expected": "AX-1006",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-027",
+    "category": "extraction",
+    "group_id": "extraction-family-2",
+    "prompt": "Extract only the order identifier from: \"Customer asked about order AX-1007, created on Tuesday.\"",
+    "expected": "AX-1007",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-028",
+    "category": "extraction",
+    "group_id": "extraction-family-2",
+    "prompt": "Extract only the order identifier from: \"Customer asked about order AX-1008, created on Tuesday.\"",
+    "expected": "AX-1008",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-029",
+    "category": "extraction",
+    "group_id": "extraction-family-2",
+    "prompt": "Extract only the order identifier from: \"Customer asked about order AX-1009, created on Tuesday.\"",
+    "expected": "AX-1009",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-030",
+    "category": "extraction",
+    "group_id": "extraction-family-3",
+    "prompt": "Extract only the parcel identifier from: \"Customer asked about parcel AX-1000, created on Tuesday.\"",
+    "expected": "AX-1000",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-031",
+    "category": "extraction",
+    "group_id": "extraction-family-3",
+    "prompt": "Extract only the parcel identifier from: \"Customer asked about parcel AX-1001, created on Tuesday.\"",
+    "expected": "AX-1001",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-032",
+    "category": "extraction",
+    "group_id": "extraction-family-3",
+    "prompt": "Extract only the parcel identifier from: \"Customer asked about parcel AX-1002, created on Tuesday.\"",
+    "expected": "AX-1002",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-033",
+    "category": "extraction",
+    "group_id": "extraction-family-3",
+    "prompt": "Extract only the parcel identifier from: \"Customer asked about parcel AX-1003, created on Tuesday.\"",
+    "expected": "AX-1003",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-034",
+    "category": "extraction",
+    "group_id": "extraction-family-3",
+    "prompt": "Extract only the parcel identifier from: \"Customer asked about parcel AX-1004, created on Tuesday.\"",
+    "expected": "AX-1004",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-035",
+    "category": "extraction",
+    "group_id": "extraction-family-3",
+    "prompt": "Extract only the parcel identifier from: \"Customer asked about parcel AX-1005, created on Tuesday.\"",
+    "expected": "AX-1005",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-036",
+    "category": "extraction",
+    "group_id": "extraction-family-3",
+    "prompt": "Extract only the parcel identifier from: \"Customer asked about parcel AX-1006, created on Tuesday.\"",
+    "expected": "AX-1006",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-037",
+    "category": "extraction",
+    "group_id": "extraction-family-3",
+    "prompt": "Extract only the parcel identifier from: \"Customer asked about parcel AX-1007, created on Tuesday.\"",
+    "expected": "AX-1007",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-038",
+    "category": "extraction",
+    "group_id": "extraction-family-3",
+    "prompt": "Extract only the parcel identifier from: \"Customer asked about parcel AX-1008, created on Tuesday.\"",
+    "expected": "AX-1008",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-039",
+    "category": "extraction",
+    "group_id": "extraction-family-3",
+    "prompt": "Extract only the parcel identifier from: \"Customer asked about parcel AX-1009, created on Tuesday.\"",
+    "expected": "AX-1009",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-040",
+    "category": "extraction",
+    "group_id": "extraction-family-4",
+    "prompt": "Extract only the record identifier from: \"Customer asked about record AX-1000, created on Tuesday.\"",
+    "expected": "AX-1000",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-041",
+    "category": "extraction",
+    "group_id": "extraction-family-4",
+    "prompt": "Extract only the record identifier from: \"Customer asked about record AX-1001, created on Tuesday.\"",
+    "expected": "AX-1001",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-042",
+    "category": "extraction",
+    "group_id": "extraction-family-4",
+    "prompt": "Extract only the record identifier from: \"Customer asked about record AX-1002, created on Tuesday.\"",
+    "expected": "AX-1002",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-043",
+    "category": "extraction",
+    "group_id": "extraction-family-4",
+    "prompt": "Extract only the record identifier from: \"Customer asked about record AX-1003, created on Tuesday.\"",
+    "expected": "AX-1003",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-044",
+    "category": "extraction",
+    "group_id": "extraction-family-4",
+    "prompt": "Extract only the record identifier from: \"Customer asked about record AX-1004, created on Tuesday.\"",
+    "expected": "AX-1004",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-045",
+    "category": "extraction",
+    "group_id": "extraction-family-4",
+    "prompt": "Extract only the record identifier from: \"Customer asked about record AX-1005, created on Tuesday.\"",
+    "expected": "AX-1005",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-046",
+    "category": "extraction",
+    "group_id": "extraction-family-4",
+    "prompt": "Extract only the record identifier from: \"Customer asked about record AX-1006, created on Tuesday.\"",
+    "expected": "AX-1006",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-047",
+    "category": "extraction",
+    "group_id": "extraction-family-4",
+    "prompt": "Extract only the record identifier from: \"Customer asked about record AX-1007, created on Tuesday.\"",
+    "expected": "AX-1007",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-048",
+    "category": "extraction",
+    "group_id": "extraction-family-4",
+    "prompt": "Extract only the record identifier from: \"Customer asked about record AX-1008, created on Tuesday.\"",
+    "expected": "AX-1008",
+    "rubric": "exact"
+  },
+  {
+    "id": "extraction-049",
+    "category": "extraction",
+    "group_id": "extraction-family-4",
+    "prompt": "Extract only the record identifier from: \"Customer asked about record AX-1009, created on Tuesday.\"",
+    "expected": "AX-1009",
+    "rubric": "exact"
+  },
+  {
+    "id": "json-000",
+    "category": "json",
+    "group_id": "json-family-0",
+    "prompt": "Return only a JSON object with keys \"count\" and \"active\". The count is 11, and active is true.",
+    "expected": {
+      "count": 11,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-001",
+    "category": "json",
+    "group_id": "json-family-0",
+    "prompt": "Return only a JSON object with keys \"count\" and \"active\". The count is 18, and active is true.",
+    "expected": {
+      "count": 18,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-002",
+    "category": "json",
+    "group_id": "json-family-0",
+    "prompt": "Return only a JSON object with keys \"count\" and \"active\". The count is 25, and active is true.",
+    "expected": {
+      "count": 25,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-003",
+    "category": "json",
+    "group_id": "json-family-0",
+    "prompt": "Return only a JSON object with keys \"count\" and \"active\". The count is 32, and active is true.",
+    "expected": {
+      "count": 32,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-004",
+    "category": "json",
+    "group_id": "json-family-0",
+    "prompt": "Return only a JSON object with keys \"count\" and \"active\". The count is 39, and active is true.",
+    "expected": {
+      "count": 39,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-005",
+    "category": "json",
+    "group_id": "json-family-0",
+    "prompt": "Return only a JSON object with keys \"count\" and \"active\". The count is 46, and active is true.",
+    "expected": {
+      "count": 46,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-006",
+    "category": "json",
+    "group_id": "json-family-0",
+    "prompt": "Return only a JSON object with keys \"count\" and \"active\". The count is 53, and active is true.",
+    "expected": {
+      "count": 53,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-007",
+    "category": "json",
+    "group_id": "json-family-0",
+    "prompt": "Return only a JSON object with keys \"count\" and \"active\". The count is 60, and active is true.",
+    "expected": {
+      "count": 60,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-008",
+    "category": "json",
+    "group_id": "json-family-0",
+    "prompt": "Return only a JSON object with keys \"count\" and \"active\". The count is 67, and active is true.",
+    "expected": {
+      "count": 67,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-009",
+    "category": "json",
+    "group_id": "json-family-0",
+    "prompt": "Return only a JSON object with keys \"count\" and \"active\". The count is 74, and active is true.",
+    "expected": {
+      "count": 74,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-010",
+    "category": "json",
+    "group_id": "json-family-1",
+    "prompt": "Return only a JSON object with keys \"quantity\" and \"active\". The quantity is 12, and active is true.",
+    "expected": {
+      "quantity": 12,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-011",
+    "category": "json",
+    "group_id": "json-family-1",
+    "prompt": "Return only a JSON object with keys \"quantity\" and \"active\". The quantity is 19, and active is true.",
+    "expected": {
+      "quantity": 19,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-012",
+    "category": "json",
+    "group_id": "json-family-1",
+    "prompt": "Return only a JSON object with keys \"quantity\" and \"active\". The quantity is 26, and active is true.",
+    "expected": {
+      "quantity": 26,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-013",
+    "category": "json",
+    "group_id": "json-family-1",
+    "prompt": "Return only a JSON object with keys \"quantity\" and \"active\". The quantity is 33, and active is true.",
+    "expected": {
+      "quantity": 33,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-014",
+    "category": "json",
+    "group_id": "json-family-1",
+    "prompt": "Return only a JSON object with keys \"quantity\" and \"active\". The quantity is 40, and active is true.",
+    "expected": {
+      "quantity": 40,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-015",
+    "category": "json",
+    "group_id": "json-family-1",
+    "prompt": "Return only a JSON object with keys \"quantity\" and \"active\". The quantity is 47, and active is true.",
+    "expected": {
+      "quantity": 47,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-016",
+    "category": "json",
+    "group_id": "json-family-1",
+    "prompt": "Return only a JSON object with keys \"quantity\" and \"active\". The quantity is 54, and active is true.",
+    "expected": {
+      "quantity": 54,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-017",
+    "category": "json",
+    "group_id": "json-family-1",
+    "prompt": "Return only a JSON object with keys \"quantity\" and \"active\". The quantity is 61, and active is true.",
+    "expected": {
+      "quantity": 61,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-018",
+    "category": "json",
+    "group_id": "json-family-1",
+    "prompt": "Return only a JSON object with keys \"quantity\" and \"active\". The quantity is 68, and active is true.",
+    "expected": {
+      "quantity": 68,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-019",
+    "category": "json",
+    "group_id": "json-family-1",
+    "prompt": "Return only a JSON object with keys \"quantity\" and \"active\". The quantity is 75, and active is true.",
+    "expected": {
+      "quantity": 75,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-020",
+    "category": "json",
+    "group_id": "json-family-2",
+    "prompt": "Return only a JSON object with keys \"visitors\" and \"active\". The visitors is 13, and active is true.",
+    "expected": {
+      "visitors": 13,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-021",
+    "category": "json",
+    "group_id": "json-family-2",
+    "prompt": "Return only a JSON object with keys \"visitors\" and \"active\". The visitors is 20, and active is true.",
+    "expected": {
+      "visitors": 20,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-022",
+    "category": "json",
+    "group_id": "json-family-2",
+    "prompt": "Return only a JSON object with keys \"visitors\" and \"active\". The visitors is 27, and active is true.",
+    "expected": {
+      "visitors": 27,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-023",
+    "category": "json",
+    "group_id": "json-family-2",
+    "prompt": "Return only a JSON object with keys \"visitors\" and \"active\". The visitors is 34, and active is true.",
+    "expected": {
+      "visitors": 34,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-024",
+    "category": "json",
+    "group_id": "json-family-2",
+    "prompt": "Return only a JSON object with keys \"visitors\" and \"active\". The visitors is 41, and active is true.",
+    "expected": {
+      "visitors": 41,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-025",
+    "category": "json",
+    "group_id": "json-family-2",
+    "prompt": "Return only a JSON object with keys \"visitors\" and \"active\". The visitors is 48, and active is true.",
+    "expected": {
+      "visitors": 48,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-026",
+    "category": "json",
+    "group_id": "json-family-2",
+    "prompt": "Return only a JSON object with keys \"visitors\" and \"active\". The visitors is 55, and active is true.",
+    "expected": {
+      "visitors": 55,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-027",
+    "category": "json",
+    "group_id": "json-family-2",
+    "prompt": "Return only a JSON object with keys \"visitors\" and \"active\". The visitors is 62, and active is true.",
+    "expected": {
+      "visitors": 62,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-028",
+    "category": "json",
+    "group_id": "json-family-2",
+    "prompt": "Return only a JSON object with keys \"visitors\" and \"active\". The visitors is 69, and active is true.",
+    "expected": {
+      "visitors": 69,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-029",
+    "category": "json",
+    "group_id": "json-family-2",
+    "prompt": "Return only a JSON object with keys \"visitors\" and \"active\". The visitors is 76, and active is true.",
+    "expected": {
+      "visitors": 76,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-030",
+    "category": "json",
+    "group_id": "json-family-3",
+    "prompt": "Return only a JSON object with keys \"items\" and \"active\". The items is 14, and active is true.",
+    "expected": {
+      "items": 14,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-031",
+    "category": "json",
+    "group_id": "json-family-3",
+    "prompt": "Return only a JSON object with keys \"items\" and \"active\". The items is 21, and active is true.",
+    "expected": {
+      "items": 21,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-032",
+    "category": "json",
+    "group_id": "json-family-3",
+    "prompt": "Return only a JSON object with keys \"items\" and \"active\". The items is 28, and active is true.",
+    "expected": {
+      "items": 28,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-033",
+    "category": "json",
+    "group_id": "json-family-3",
+    "prompt": "Return only a JSON object with keys \"items\" and \"active\". The items is 35, and active is true.",
+    "expected": {
+      "items": 35,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-034",
+    "category": "json",
+    "group_id": "json-family-3",
+    "prompt": "Return only a JSON object with keys \"items\" and \"active\". The items is 42, and active is true.",
+    "expected": {
+      "items": 42,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-035",
+    "category": "json",
+    "group_id": "json-family-3",
+    "prompt": "Return only a JSON object with keys \"items\" and \"active\". The items is 49, and active is true.",
+    "expected": {
+      "items": 49,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-036",
+    "category": "json",
+    "group_id": "json-family-3",
+    "prompt": "Return only a JSON object with keys \"items\" and \"active\". The items is 56, and active is true.",
+    "expected": {
+      "items": 56,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-037",
+    "category": "json",
+    "group_id": "json-family-3",
+    "prompt": "Return only a JSON object with keys \"items\" and \"active\". The items is 63, and active is true.",
+    "expected": {
+      "items": 63,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-038",
+    "category": "json",
+    "group_id": "json-family-3",
+    "prompt": "Return only a JSON object with keys \"items\" and \"active\". The items is 70, and active is true.",
+    "expected": {
+      "items": 70,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-039",
+    "category": "json",
+    "group_id": "json-family-3",
+    "prompt": "Return only a JSON object with keys \"items\" and \"active\". The items is 77, and active is true.",
+    "expected": {
+      "items": 77,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-040",
+    "category": "json",
+    "group_id": "json-family-4",
+    "prompt": "Return only a JSON object with keys \"seats\" and \"active\". The seats is 15, and active is true.",
+    "expected": {
+      "seats": 15,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-041",
+    "category": "json",
+    "group_id": "json-family-4",
+    "prompt": "Return only a JSON object with keys \"seats\" and \"active\". The seats is 22, and active is true.",
+    "expected": {
+      "seats": 22,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-042",
+    "category": "json",
+    "group_id": "json-family-4",
+    "prompt": "Return only a JSON object with keys \"seats\" and \"active\". The seats is 29, and active is true.",
+    "expected": {
+      "seats": 29,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-043",
+    "category": "json",
+    "group_id": "json-family-4",
+    "prompt": "Return only a JSON object with keys \"seats\" and \"active\". The seats is 36, and active is true.",
+    "expected": {
+      "seats": 36,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-044",
+    "category": "json",
+    "group_id": "json-family-4",
+    "prompt": "Return only a JSON object with keys \"seats\" and \"active\". The seats is 43, and active is true.",
+    "expected": {
+      "seats": 43,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-045",
+    "category": "json",
+    "group_id": "json-family-4",
+    "prompt": "Return only a JSON object with keys \"seats\" and \"active\". The seats is 50, and active is true.",
+    "expected": {
+      "seats": 50,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-046",
+    "category": "json",
+    "group_id": "json-family-4",
+    "prompt": "Return only a JSON object with keys \"seats\" and \"active\". The seats is 57, and active is true.",
+    "expected": {
+      "seats": 57,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-047",
+    "category": "json",
+    "group_id": "json-family-4",
+    "prompt": "Return only a JSON object with keys \"seats\" and \"active\". The seats is 64, and active is true.",
+    "expected": {
+      "seats": 64,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-048",
+    "category": "json",
+    "group_id": "json-family-4",
+    "prompt": "Return only a JSON object with keys \"seats\" and \"active\". The seats is 71, and active is true.",
+    "expected": {
+      "seats": 71,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "json-049",
+    "category": "json",
+    "group_id": "json-family-4",
+    "prompt": "Return only a JSON object with keys \"seats\" and \"active\". The seats is 78, and active is true.",
+    "expected": {
+      "seats": 78,
+      "active": true
+    },
+    "rubric": "json_fields"
+  },
+  {
+    "id": "instruction-000",
+    "category": "instruction",
+    "group_id": "instruction-family-0",
+    "prompt": "Return the word ready exactly 1 times separated by spaces.",
+    "expected": "ready",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-001",
+    "category": "instruction",
+    "group_id": "instruction-family-0",
+    "prompt": "Return the word ready exactly 2 times separated by spaces.",
+    "expected": "ready ready",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-002",
+    "category": "instruction",
+    "group_id": "instruction-family-0",
+    "prompt": "Return the word ready exactly 3 times separated by spaces.",
+    "expected": "ready ready ready",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-003",
+    "category": "instruction",
+    "group_id": "instruction-family-0",
+    "prompt": "Return the word ready exactly 4 times separated by spaces.",
+    "expected": "ready ready ready ready",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-004",
+    "category": "instruction",
+    "group_id": "instruction-family-0",
+    "prompt": "Return the word ready exactly 5 times separated by spaces.",
+    "expected": "ready ready ready ready ready",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-005",
+    "category": "instruction",
+    "group_id": "instruction-family-0",
+    "prompt": "Return the word ready exactly 6 times separated by spaces.",
+    "expected": "ready ready ready ready ready ready",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-006",
+    "category": "instruction",
+    "group_id": "instruction-family-0",
+    "prompt": "Return the word ready exactly 7 times separated by spaces.",
+    "expected": "ready ready ready ready ready ready ready",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-007",
+    "category": "instruction",
+    "group_id": "instruction-family-0",
+    "prompt": "Return the word ready exactly 8 times separated by spaces.",
+    "expected": "ready ready ready ready ready ready ready ready",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-008",
+    "category": "instruction",
+    "group_id": "instruction-family-0",
+    "prompt": "Return the word ready exactly 9 times separated by spaces.",
+    "expected": "ready ready ready ready ready ready ready ready ready",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-009",
+    "category": "instruction",
+    "group_id": "instruction-family-0",
+    "prompt": "Return the word ready exactly 10 times separated by spaces.",
+    "expected": "ready ready ready ready ready ready ready ready ready ready",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-010",
+    "category": "instruction",
+    "group_id": "instruction-family-1",
+    "prompt": "Write exactly 2 lowercase letter a characters with no spaces.",
+    "expected": "aa",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-011",
+    "category": "instruction",
+    "group_id": "instruction-family-1",
+    "prompt": "Write exactly 3 lowercase letter a characters with no spaces.",
+    "expected": "aaa",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-012",
+    "category": "instruction",
+    "group_id": "instruction-family-1",
+    "prompt": "Write exactly 4 lowercase letter a characters with no spaces.",
+    "expected": "aaaa",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-013",
+    "category": "instruction",
+    "group_id": "instruction-family-1",
+    "prompt": "Write exactly 5 lowercase letter a characters with no spaces.",
+    "expected": "aaaaa",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-014",
+    "category": "instruction",
+    "group_id": "instruction-family-1",
+    "prompt": "Write exactly 6 lowercase letter a characters with no spaces.",
+    "expected": "aaaaaa",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-015",
+    "category": "instruction",
+    "group_id": "instruction-family-1",
+    "prompt": "Write exactly 7 lowercase letter a characters with no spaces.",
+    "expected": "aaaaaaa",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-016",
+    "category": "instruction",
+    "group_id": "instruction-family-1",
+    "prompt": "Write exactly 8 lowercase letter a characters with no spaces.",
+    "expected": "aaaaaaaa",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-017",
+    "category": "instruction",
+    "group_id": "instruction-family-1",
+    "prompt": "Write exactly 9 lowercase letter a characters with no spaces.",
+    "expected": "aaaaaaaaa",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-018",
+    "category": "instruction",
+    "group_id": "instruction-family-1",
+    "prompt": "Write exactly 10 lowercase letter a characters with no spaces.",
+    "expected": "aaaaaaaaaa",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-019",
+    "category": "instruction",
+    "group_id": "instruction-family-1",
+    "prompt": "Write exactly 11 lowercase letter a characters with no spaces.",
+    "expected": "aaaaaaaaaaa",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-020",
+    "category": "instruction",
+    "group_id": "instruction-family-2",
+    "prompt": "Return only the reverse of this string: abc0z",
+    "expected": "z0cba",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-021",
+    "category": "instruction",
+    "group_id": "instruction-family-2",
+    "prompt": "Return only the reverse of this string: abc1z",
+    "expected": "z1cba",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-022",
+    "category": "instruction",
+    "group_id": "instruction-family-2",
+    "prompt": "Return only the reverse of this string: abc2z",
+    "expected": "z2cba",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-023",
+    "category": "instruction",
+    "group_id": "instruction-family-2",
+    "prompt": "Return only the reverse of this string: abc3z",
+    "expected": "z3cba",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-024",
+    "category": "instruction",
+    "group_id": "instruction-family-2",
+    "prompt": "Return only the reverse of this string: abc4z",
+    "expected": "z4cba",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-025",
+    "category": "instruction",
+    "group_id": "instruction-family-2",
+    "prompt": "Return only the reverse of this string: abc5z",
+    "expected": "z5cba",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-026",
+    "category": "instruction",
+    "group_id": "instruction-family-2",
+    "prompt": "Return only the reverse of this string: abc6z",
+    "expected": "z6cba",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-027",
+    "category": "instruction",
+    "group_id": "instruction-family-2",
+    "prompt": "Return only the reverse of this string: abc7z",
+    "expected": "z7cba",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-028",
+    "category": "instruction",
+    "group_id": "instruction-family-2",
+    "prompt": "Return only the reverse of this string: abc8z",
+    "expected": "z8cba",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-029",
+    "category": "instruction",
+    "group_id": "instruction-family-2",
+    "prompt": "Return only the reverse of this string: abc9z",
+    "expected": "z9cba",
+    "rubric": "exact"
+  },
+  {
+    "id": "instruction-030",
+    "category": "instruction",
+    "group_id": "instruction-family-3",
+    "prompt": "Convert this word to uppercase and return only it: item0",
+    "expected": "ITEM0",
+    "rubric": "exact_case"
+  },
+  {
+    "id": "instruction-031",
+    "category": "instruction",
+    "group_id": "instruction-family-3",
+    "prompt": "Convert this word to uppercase and return only it: item1",
+    "expected": "ITEM1",
+    "rubric": "exact_case"
+  },
+  {
+    "id": "instruction-032",
+    "category": "instruction",
+    "group_id": "instruction-family-3",
+    "prompt": "Convert this word to uppercase and return only it: item2",
+    "expected": "ITEM2",
+    "rubric": "exact_case"
+  },
+  {
+    "id": "instruction-033",
+    "category": "instruction",
+    "group_id": "instruction-family-3",
+    "prompt": "Convert this word to uppercase and return only it: item3",
+    "expected": "ITEM3",
+    "rubric": "exact_case"
+  },
+  {
+    "id": "instruction-034",
+    "category": "instruction",
+    "group_id": "instruction-family-3",
+    "prompt": "Convert this word to uppercase and return only it: item4",
+    "expected": "ITEM4",
+    "rubric": "exact_case"
+  },
+  {
+    "id": "instruction-035",
+    "category": "instruction",
+    "group_id": "instruction-family-3",
+    "prompt": "Convert this word to uppercase and return only it: item5",
+    "expected": "ITEM5",
+    "rubric": "exact_case"
+  },
+  {
+    "id": "instruction-036",
+    "category": "instruction",
+    "group_id": "instruction-family-3",
+    "prompt": "Convert this word to uppercase and return only it: item6",
+    "expected": "ITEM6",
+    "rubric": "exact_case"
+  },
+  {
+    "id": "instruction-037",
+    "category": "instruction",
+    "group_id": "instruction-family-3",
+    "prompt": "Convert this word to uppercase and return only it: item7",
+    "expected": "ITEM7",
+    "rubric": "exact_case"
+  },
+  {
+    "id": "instruction-038",
+    "category": "instruction",
+    "group_id": "instruction-family-3",
+    "prompt": "Convert this word to uppercase and return only it: item8",
+    "expected": "ITEM8",
+    "rubric": "exact_case"
+  },
+  {
+    "id": "instruction-039",
+    "category": "instruction",
+    "group_id": "instruction-family-3",
+    "prompt": "Convert this word to uppercase and return only it: item9",
+    "expected": "ITEM9",
+    "rubric": "exact_case"
+  },
+  {
+    "id": "instruction-040",
+    "category": "instruction",
+    "group_id": "instruction-family-4",
+    "prompt": "Return a JSON array of the first 1 positive integers.",
+    "expected": [
+      1
+    ],
+    "rubric": "json_fields"
+  },
+  {
+    "id": "instruction-041",
+    "category": "instruction",
+    "group_id": "instruction-family-4",
+    "prompt": "Return a JSON array of the first 2 positive integers.",
+    "expected": [
+      1,
+      2
+    ],
+    "rubric": "json_fields"
+  },
+  {
+    "id": "instruction-042",
+    "category": "instruction",
+    "group_id": "instruction-family-4",
+    "prompt": "Return a JSON array of the first 3 positive integers.",
+    "expected": [
+      1,
+      2,
+      3
+    ],
+    "rubric": "json_fields"
+  },
+  {
+    "id": "instruction-043",
+    "category": "instruction",
+    "group_id": "instruction-family-4",
+    "prompt": "Return a JSON array of the first 4 positive integers.",
+    "expected": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "rubric": "json_fields"
+  },
+  {
+    "id": "instruction-044",
+    "category": "instruction",
+    "group_id": "instruction-family-4",
+    "prompt": "Return a JSON array of the first 5 positive integers.",
+    "expected": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "rubric": "json_fields"
+  },
+  {
+    "id": "instruction-045",
+    "category": "instruction",
+    "group_id": "instruction-family-4",
+    "prompt": "Return a JSON array of the first 6 positive integers.",
+    "expected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "rubric": "json_fields"
+  },
+  {
+    "id": "instruction-046",
+    "category": "instruction",
+    "group_id": "instruction-family-4",
+    "prompt": "Return a JSON array of the first 7 positive integers.",
+    "expected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "rubric": "json_fields"
+  },
+  {
+    "id": "instruction-047",
+    "category": "instruction",
+    "group_id": "instruction-family-4",
+    "prompt": "Return a JSON array of the first 8 positive integers.",
+    "expected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "rubric": "json_fields"
+  },
+  {
+    "id": "instruction-048",
+    "category": "instruction",
+    "group_id": "instruction-family-4",
+    "prompt": "Return a JSON array of the first 9 positive integers.",
+    "expected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "rubric": "json_fields"
+  },
+  {
+    "id": "instruction-049",
+    "category": "instruction",
+    "group_id": "instruction-family-4",
+    "prompt": "Return a JSON array of the first 10 positive integers.",
+    "expected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "rubric": "json_fields"
+  }
+]
